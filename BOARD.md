@@ -15,5 +15,8 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 9 | Art and design | not started |
 | 10 | Checker, teacher guide, tests | not started |
 
+## Notes from account 1
+- 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
+
 ## Problems found by the checker
 (none yet)

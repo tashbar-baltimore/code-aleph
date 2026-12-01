@@ -32,6 +32,14 @@ Three story devices carry the Hebrew:
 
 Each book adds one new friend from the place it visits, such as Yechiel, a Yemenite boy in Book 3. Mothers and sisters appear in the text, warmly; pictures show boys and men only.
 
+## The Collector's secret (decided by account 1; every writer plants hints)
+
+The Collector is **Mr. Julian Thorne**: a rich, charming collector of old books and the generous donor of the Jewish Museum on Lloyd Street, who calls himself "a friend of the Jewish people." He appears in every book as a helpful stranger or expert: in Book 1 he gives the class trip its tour (Chapter 9) and lends the boys a flashlight; later he turns up as a donor at the bar mitzvah, an expert at the Yemenite shul, a visitor at the Kosel, and so on.
+
+Hints every writer plants (one or two per book, never obvious): a heavy silver ring with a dark stone (the Collector's ring heard or glimpsed on the phone-call scenes); he always appears soon after a Key is found; he knows a Hebrew word he should not know; the smell of old leather and peppermint in places the Gray Coat has been; he is never in the same room as the Collector's phone calls. Kivi notices one small detail in each book and dismisses it. Book 6 reveals him; a sharp reader can look back and see every clue.
+
+Mr. Thorne is not Jewish. No real person is the model for him.
+
 ## The 7 books
 
 The greatest treasure is **the Hidden Library**: sefarim and handwritten pages rescued from every exile, hidden by the Keepers. The Collector wants to own it, or burn it. The 7 Keys open it.
