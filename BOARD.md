@@ -4,7 +4,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 
 | Account | Job | Status |
 | --- | --- | --- |
-| 1 | Lead: word list, story bible, sample, sends picture orders, final check | Story bible done. Sample Ch 1 done (waiting for HoS approval). Word list being counted. Picture order 1 sent. |
+| 1 | Lead: word list, story bible, sample, sends picture orders, final check | Story bible done. Sample Ch 1 done (waiting for HoS approval). Word list done: words/core.csv (1,000 words, levels 1-7). Picture order 1 sent. |
 | 2 | Book 1, The Key in the Snow (Grade 2) | not started |
 | 3 | Book 2, The Tunnel under the Old City (Grade 3) | not started |
 | 4 | Book 3, On Wings of Eagles (Grade 4) | not started |

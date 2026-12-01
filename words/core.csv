@@ -1,0 +1,1001 @@
+id,level,order,hebrew,root,english,pos,tanach_count,modern_ok,picturable,notes,strongs,set
+W0001,1,1,הַ־,,the,prefix,23974,yes,no,"vowel can change: הָ, הֶ",,core
+W0002,1,2,וְ־,,and,prefix,50992,yes,no,"also וּ, וַ",,core
+W0003,1,3,מֶלֶךְ,מלך,king,noun,2522,yes,yes,,4428,core
+W0004,1,4,בַּיִת,,house,noun,2051,yes,yes,,1004 b,core
+W0005,1,5,אִישׁ,,man,noun,2184,yes,yes,plural אֲנָשִׁים,376,core
+W0006,1,6,בֵּן,,son,noun,4929,yes,yes,plural בָּנִים (children),1121 a,core
+W0007,1,7,אָב,,father,noun,1213,yes,yes,,1,core
+W0008,1,8,אָמַר,אמר,say,verb,5308,yes,no,,559,core
+W0009,1,9,חֶרֶב,,sword,noun,412,yes,yes,,2719,core
+W0010,1,10,סוּס,,horse,noun,137,yes,yes,,5483 b,core
+W0011,1,11,הַר,,mountain,noun,547,yes,yes,,2022,core
+W0012,1,12,מַיִם,,water,noun,579,yes,yes,always plural form,4325,core
+W0013,1,13,גָּדוֹל,גדל,"big, great",adjective,526,yes,yes,,1419 a,core
+W0014,1,14,קָטָן,,small,adjective,101,yes,yes,also קָטֹן,6996 a + 6996 b,core
+W0015,1,15,דֶּלֶת,,door,noun,86,yes,yes,,1817 c,core
+W0016,1,16,דֶּרֶךְ,דרך,"road, way",noun,706,yes,yes,,1870,core
+W0017,1,17,אֵשׁ,,fire,noun,376,yes,yes,,784,core
+W0018,1,18,לַיְלָה,,night,noun,233,yes,yes,,3915,core
+W0019,1,19,הָלַךְ,הלך,"go, walk",verb,1548,yes,yes,future יֵלֵךְ; count joins Strong's 1980 and 3212,1980 + 3212,core
+W0020,1,20,לֹא,,"no, not",function,5186,yes,no,,3808,core
+W0021,1,21,עַיִן,עין,eye; spring,noun,865,yes,yes,,5869 a,core
+W0022,1,22,יָד,,hand,noun,1617,yes,yes,,3027,core
+W0023,1,23,רֹאשׁ,ראש,head,noun,596,yes,yes,,7218 a,core
+W0024,1,24,פֶּה,,mouth,noun,497,yes,yes,,6310,core
+W0025,1,25,רֶגֶל,,"foot, leg",noun,245,yes,yes,,7272,core
+W0026,1,26,אֹזֶן,אזן,ear,noun,187,yes,yes,,241,core
+W0027,1,27,לֵב,לבב,heart,noun,594,yes,yes,,3820 a,core
+W0028,1,28,פָּנִים,,face,noun,2127,yes,yes,always plural form; לִפְנֵי = before,6440,core
+W0029,1,29,רָאָה,ראה,see,verb,1305,yes,yes,,7200,core
+W0030,1,30,מָה,,what,function,746,yes,no,,4100,core
+W0031,1,31,מִי,,who,function,423,yes,no,,4310,core
+W0032,1,32,זָהָב,,gold,noun,389,yes,yes,,2091,core
+W0033,1,33,כֶּסֶף,,"silver, money",noun,403,yes,yes,,3701,core
+W0034,1,34,אֶבֶן,,stone,noun,273,yes,yes,,68,core
+W0035,1,35,אוֹצָר,,treasure,noun,79,yes,yes,,214,core
+W0036,1,36,מַפְתֵּחַ,פתח,key,everyday,2,yes,yes,,4668,core
+W0037,1,37,סוֹד,,secret,everyday,21,yes,no,"in Tanach also ""council""",5475,core
+W0038,1,38,נָתַן,נתן,give,verb,2011,yes,yes,,5414,core
+W0039,1,39,טוֹב,,good,adjective,500,yes,yes,,2896 a + 2896 b,core
+W0040,1,40,רַע,רעע,bad,adjective,345,yes,no,,7451 a + 7451 b,core
+W0041,1,41,יוֹם,,day,noun,2303,yes,no,,3117,core
+W0042,1,42,בֹּקֶר,בקר,morning,noun,214,yes,yes,,1242,core
+W0043,1,43,עֶרֶב,ערב,evening,noun,134,yes,yes,,6153,core
+W0044,1,44,שֶׁמֶשׁ,,sun,noun,134,yes,yes,,8121,core
+W0045,1,45,אוֹר,אור,light,noun,121,yes,yes,,216,core
+W0046,1,46,חֹשֶׁךְ,,darkness,noun,80,yes,yes,,2822,core
+W0047,1,47,שָׁמַיִם,,"sky, heaven",noun,421,yes,yes,always plural form,8064,core
+W0048,1,48,יָרֵחַ,,moon,everyday,26,yes,yes,,3394,core
+W0049,1,49,כּוֹכָב,,star,noun,37,yes,yes,,3556,core
+W0050,1,50,עָנָן,,cloud,noun,87,yes,yes,,6051,core
+W0051,1,51,מָטָר,,rain,noun,38,yes,yes,,4306,core
+W0052,1,52,רוּחַ,רוח,"wind, spirit",noun,378,yes,yes,,7307,core
+W0053,1,53,שֶׁלֶג,,snow,everyday,20,yes,yes,,7950,core
+W0054,1,54,בָּא,בוא,come,verb,2569,yes,yes,hifil הֵבִיא = bring,935,core
+W0055,1,55,זֶה,,this (m),function,1177,yes,no,,2088,core
+W0056,1,56,אֲנִי,,I,function,874,yes,no,,589,core
+W0057,1,57,הוּא,,"he, it",function,1394,yes,no,,1931:m,core
+W0058,1,58,אֶרֶץ,,"land, earth",noun,2504,yes,yes,,776,core
+W0059,1,59,עִיר,,city,noun,1093,yes,yes,plural עָרִים,5892 b,core
+W0060,1,60,עַם,,"people, nation",noun,1837,yes,yes,,5971 a,core
+W0061,1,61,שַׁעַר,שער,gate,noun,374,yes,yes,,8179,core
+W0062,1,62,אֹהֶל,,tent,noun,345,yes,yes,,168,core
+W0063,1,63,חוֹמָה,,wall (of city),noun,133,yes,yes,,2346,core
+W0064,1,64,מִגְדָּל,גדל,tower,noun,49,yes,yes,,4026,core
+W0065,1,65,קִיר,,wall,noun,74,yes,yes,,7023,core
+W0066,1,66,חַלּוֹן,חלל,window,everyday,31,yes,yes,,2474,core
+W0067,1,67,גַּג,,roof,everyday,30,yes,yes,,1406,core
+W0068,1,68,חֶדֶר,,room,noun,38,yes,yes,,2315,core
+W0069,1,69,יָשַׁב,ישב,sit; live,verb,1082,yes,yes,,3427,core
+W0070,1,70,בְּ־,,"in, with",prefix,15783,yes,no,בַּ = in the,,core
+W0071,1,71,שָׁם,,there,function,834,yes,no,,8033,core
+W0072,1,72,יֵשׁ,,there is,function,138,yes,no,,3426,core
+W0073,1,73,יָם,,sea,noun,396,yes,yes,,3220,core
+W0074,1,74,נָהָר,,river,noun,119,yes,yes,,5104,core
+W0075,1,75,מִדְבָּר,דבר,desert,noun,270,yes,yes,,4057 b,core
+W0076,1,76,שָׂדֶה,,field,noun,320,yes,yes,,7704 b,core
+W0077,1,77,עֵץ,,"tree, wood",noun,329,yes,yes,,6086,core
+W0078,1,78,מְעָרָה,,cave,noun,39,yes,yes,,4631,core
+W0079,1,79,בְּאֵר,באר,well,noun,37,yes,yes,,875,core
+W0080,1,80,נַחַל,נחל,"stream, valley",noun,140,yes,yes,,5158 a,core
+W0081,1,81,גַּן,גנן,garden,noun,42,yes,yes,,1588,core
+W0082,1,82,פְּרִי,,fruit,noun,119,yes,yes,,6529,core
+W0083,1,83,צוּר,צור,rock,noun,77,yes,yes,,6697,core
+W0084,1,84,אֳנִיָּה,,ship,everyday,31,yes,yes,,591,core
+W0085,1,85,דָּג,,fish,everyday,19,yes,yes,,1709,core
+W0086,1,86,יָצָא,יצא,go out,verb,1068,yes,yes,hifil הוֹצִיא = take out,3318,core
+W0087,1,87,לְ־,,"to, for",prefix,20772,yes,no,"לַ = to the; count includes לוֹ, לָהֶם",,core
+W0088,1,88,אֶחָד,,one,number,970,yes,yes,girls' form אַחַת,259,core
+W0089,1,89,שְׁנַיִם,,two,number,768,yes,yes,girls' form שְׁתַּיִם,8147,core
+W0090,1,90,שְׁלֹשָׁה,,three,number,429,yes,yes,other form שָׁלֹשׁ,7969,core
+W0091,1,91,לֶחֶם,לחם,bread,noun,298,yes,yes,,3899,core
+W0092,1,92,יַיִן,,wine,noun,141,yes,yes,,3196,core
+W0093,1,93,שֶׁמֶן,שמן,oil,noun,193,yes,yes,,8081,core
+W0094,1,94,בָּשָׂר,,"meat, flesh",noun,270,yes,yes,,1320,core
+W0095,1,95,כְּלִי,כלה,"vessel, tool",noun,325,yes,yes,plural כֵּלִים,3627,core
+W0096,1,96,שֻׁלְחָן,שלח,table,noun,71,yes,yes,,7979,core
+W0097,1,97,כִּסֵּא,,"throne, chair",noun,135,yes,yes,,3678,core
+W0098,1,98,נֵר,נור,"lamp, candle",noun,44,yes,yes,,5216 a,core
+W0099,1,99,סֵפֶר,ספר,"book, scroll",noun,185,yes,yes,,5612 a,core
+W0100,1,100,בֶּגֶד,בגד,clothing,noun,215,yes,yes,,899 b,core
+W0101,1,101,כּוֹס,,cup,everyday,30,yes,yes,,3563 a,core
+W0102,1,102,מַקֵּל,,stick,everyday,18,yes,yes,,4731,core
+W0103,1,103,אָכַל,אכל,eat,verb,812,yes,yes,,398,core
+W0104,1,104,לָקַח,לקח,take,verb,966,yes,yes,,3947,core
+W0105,1,105,־ִי,,"my, me",suffix,8298,yes,no,סִפְרִי = my book,,core
+W0106,1,106,צֹאן,,"sheep, flock",noun,274,yes,yes,,6629,core
+W0107,1,107,בָּקָר,בקר,cattle,noun,183,yes,yes,,1241,core
+W0108,1,108,גָּמָל,,camel,noun,54,yes,yes,,1581,core
+W0109,1,109,חֲמוֹר,,donkey,noun,96,yes,yes,,2543,core
+W0110,1,110,אַרְיֵה,,lion,noun,78,yes,yes,count includes אֲרִי (Strong's 738 a),738 b,core
+W0111,1,111,כֶּלֶב,,dog,noun,32,yes,yes,,3611,core
+W0112,1,112,צִפּוֹר,,bird,noun,40,yes,yes,,6833,core
+W0113,1,113,נָחָשׁ,נחש,snake,everyday,31,yes,yes,,5175,core
+W0114,1,114,זְאֵב,,wolf,everyday,7,yes,yes,,2061,core
+W0115,1,115,דֹּב,,bear,everyday,12,yes,yes,,1677,core
+W0116,1,116,נֶשֶׁר,,eagle,everyday,26,yes,yes,,5404,core
+W0117,1,117,נַעַר,נער,"boy, lad",noun,239,yes,yes,,5288,core
+W0118,1,118,יֶלֶד,ילד,"child, boy",noun,89,yes,yes,plural יְלָדִים,3206,core
+W0119,1,119,אָח,אחה,brother,noun,630,yes,yes,,251,core
+W0120,1,120,אֵם,,mother,noun,220,yes,no,picture rules: boys and men only,517,core
+W0121,1,121,שַׂר,,"prince, officer",noun,421,yes,yes,modern שַׂר = minister,8269,core
+W0122,1,122,עֶבֶד,עבד,servant,noun,800,no,yes,modern עֶבֶד = slave,5650,core
+W0123,1,123,כֹּהֵן,,kohen (priest),noun,750,yes,yes,,3548,core
+W0124,1,124,נָבִיא,נבא,prophet,noun,316,yes,yes,,5030,core
+W0125,1,125,חָבֵר,,friend,everyday,12,yes,yes,,2270,core
+W0126,1,126,מָלַךְ,מלך,"be king, rule",verb,347,yes,no,,4427 a,core
+W0127,1,127,מִלְחָמָה,לחם,"war, battle",noun,319,yes,yes,,4421,core
+W0128,1,128,מַחֲנֶה,חנה,camp,noun,216,yes,yes,,4264,core
+W0129,1,129,קֶשֶׁת,,bow; rainbow,noun,76,yes,yes,,7198,core
+W0130,1,130,חֵץ,,arrow,noun,44,yes,yes,,2671,core
+W0131,1,131,מָגֵן,גנן,shield,noun,63,yes,yes,,4043,core
+W0132,1,132,רֶכֶב,רכב,chariots,noun,120,yes,yes,modern רֶכֶב = vehicle,7393,core
+W0133,1,133,עֲטָרָה,,crown,noun,23,yes,yes,,5850,core
+W0134,1,134,טַבַּעַת,,ring,noun,49,yes,yes,,2885,core
+W0135,1,135,מַטֶּה,נטה,staff; tribe,noun,252,yes,yes,,4294,core
+W0136,1,136,עַמּוּד,עמד,pillar,noun,111,yes,yes,,5982,core
+W0137,1,137,תֵּבָה,,"ark, box",noun,28,yes,yes,Noach's ark; modern תֵּבָה = box,8392,core
+W0138,1,138,יוֹנָה,,dove,noun,33,yes,yes,,3123,core
+W0139,1,139,שֵׁם,,name,noun,864,yes,no,,8034,core
+W0140,1,140,קוֹל,,"voice, sound",noun,505,yes,no,,6963 a,core
+W0141,1,141,דָּבָר,דבר,"word, thing",noun,1442,yes,no,,1697,core
+W0142,1,142,מָקוֹם,קום,place,noun,401,yes,no,,4725,core
+W0143,1,143,שָׁנָה,,year,noun,877,yes,no,,8141,core
+W0144,1,144,חֹדֶשׁ,חדש,month; new moon,noun,283,yes,no,,2320,core
+W0145,1,145,דָּם,,blood,noun,360,yes,yes,,1818,core
+W0146,1,146,מִזְבֵּחַ,זבח,altar,noun,401,yes,yes,,4196,core
+W0147,1,147,אָרוֹן,,"ark, chest",noun,202,yes,yes,,727,core
+W0148,1,148,שַׁבָּת,שבת,Shabbos,noun,111,yes,yes,,7676,core
+W0149,1,149,תּוֹרָה,ירה,"Torah, teaching",noun,219,yes,yes,,8451,core
+W0150,1,150,יִשְׂרָאֵל,,Israel,noun,2506,yes,no,proper name kept as people/land word,3478,core
+W0151,2,1,אַרְבָּעָה,,four,number,318,yes,yes,other form אַרְבַּע,702,core
+W0152,2,2,תּוֹדָה,ידה,thank you,everyday,32,yes,no,"in Tanach ""thanks; thanksgiving""",8426,core
+W0153,2,3,הִנְחָה,נחה,"lead, guide",verb,39,yes,no,hifil,5148,extended
+W0154,2,4,אַהֲבָה,אהב,love,noun,40,yes,no,,160,extended
+W0155,2,5,־ִים,,"(plural, boys' words)",suffix,19679,yes,no,counts plural masculine nouns,,core
+W0156,2,6,דַּי,,enough,noun,39,yes,no,,1767,extended
+W0157,2,7,וַיּ־,,and he (did),prefix,14978,yes,no,"vav that turns future to past: וַיֹּאמֶר, וַיֵּלֶךְ",,core
+W0158,2,8,נִסָּה,נסה,"test, try",verb,36,yes,no,piel,5254,extended
+W0159,2,9,רַחֲמִים,רחם,mercy,noun,39,yes,no,,7356 b,extended
+W0160,2,10,־וֹ,,"his, him",suffix,13605,yes,no,"also ־יו, ־הוּ",,core
+W0161,2,11,עָשָׂה,עשה,"do, make",verb,2626,yes,yes,,6213 a,core
+W0162,2,12,מַעֲשֶׂה,עשה,"deed, work",noun,235,yes,no,,4639,core
+W0163,2,13,מוֹפֵת,,"wonder, miracle",noun,36,yes,no,,4159,extended
+W0164,2,14,חֲמִשָּׁה,,five,number,344,yes,yes,other form חָמֵשׁ,2568,core
+W0165,2,15,תִּקְוָה,קוה,hope,noun,32,yes,no,,8615 b,extended
+W0166,2,16,אֶת,,(marks the object),function,10978,yes,no,also אֵת; with endings אוֹתוֹ,853,core
+W0167,2,17,בְּבַקָּשָׁה,,please; you're welcome,everyday,,yes,no,modern,,core
+W0168,2,18,הָיָה,היה,"be, happen",verb,3561,yes,no,,1961,core
+W0169,2,19,אִשָּׁה,,"woman, wife",noun,781,yes,no,picture rules: boys and men only; plural נָשִׁים,802,core
+W0170,2,20,־ָם,,"their, them",suffix,7161,yes,no,also ־הֶם,,core
+W0171,2,21,שָׁמַע,שמע,"hear, listen",verb,1159,yes,yes,,8085,core
+W0172,2,22,בַּת,,daughter,noun,587,yes,no,picture rules: boys and men only,1323,core
+W0173,2,23,שִׁשָּׁה,,six,number,215,yes,yes,other form שֵׁשׁ,8337,core
+W0174,2,24,־ְךָ,,your (boy),suffix,6681,yes,no,סִפְרְךָ,,core
+W0175,2,25,גּוֹי,,nation,noun,559,yes,no,,1471 a,core
+W0176,2,26,דִּבֵּר,דבר,speak,verb,1142,yes,yes,piel,1696,core
+W0177,2,27,אָדָם,אדם,"person, mankind",noun,552,yes,yes,also the name Adam,120,core
+W0178,2,28,אֲדָמָה,אדם,"ground, soil",noun,225,yes,yes,,127,core
+W0179,2,29,מִ־,,from,prefix,6390,yes,no,short for מִן,,core
+W0180,2,30,סְלִיחָה,סלח,"sorry, excuse me",everyday,3,yes,no,"in Tanach ""forgiveness""",5547,core
+W0181,2,31,שָׁב,שוב,"go back, return",verb,1056,yes,yes,hifil הֵשִׁיב = give back,7725,core
+W0182,2,32,אָדוֹן,אדן,master,noun,328,yes,yes,used for people; the Divine title (Strong's 136) is excluded,113,core
+W0183,2,33,עַל,,on; about,function,5763,yes,no,,5921 a,core
+W0184,2,34,מִשְׁפָּחָה,שפח,family,noun,303,yes,yes,,4940,core
+W0185,2,35,שִׁבְעָה,,seven,number,393,yes,yes,other form שֶׁבַע,7651,core
+W0186,2,36,עָלָה,עלה,go up,verb,889,yes,yes,,5927,core
+W0187,2,37,עֹלָה,עלה,olah (burnt offering),noun,287,no,no,,5930 a,core
+W0188,2,38,קֹדֶשׁ,קדש,holiness,noun,466,yes,no,,6944,core
+W0189,2,39,אֶל,,"to, toward",function,5510,no,no,modern uses אֶל rarely (לְ instead),413,core
+W0190,2,40,שָׁלַח,שלח,send,verb,847,yes,yes,,7971,core
+W0191,2,41,נֶפֶשׁ,,"soul, life",noun,754,yes,no,,5315,core
+W0192,2,42,כֹּל,,"all, every",function,5412,yes,no,tagged as a noun in the data; כָּל־ before a word,3605,core
+W0193,2,43,עַכְשָׁו,,now,everyday,,yes,no,modern (Tanach עַתָּה),,core
+W0194,2,44,אוֹיֵב,,enemy,noun,282,yes,no,tagged as a verb (participle) in the data,341,core
+W0195,2,45,קָרָא,קרא,call; read,verb,735,yes,yes,,7121,core
+W0196,2,46,שְׁמֹנָה,,eight,number,109,yes,yes,other form שְׁמֹנֶה,8083,core
+W0197,2,47,אֲשֶׁר,,"who, which, that",function,4954,yes,no,modern mostly שֶׁ,834 a,core
+W0198,2,48,עֵת,,time,noun,296,yes,no,,6256,core
+W0199,2,49,נָשָׂא,נשא,"lift, carry",verb,651,yes,yes,,5375,core
+W0200,2,50,נָשִׂיא,נשא,"prince, leader",noun,130,yes,yes,modern = president,5387 a,core
+W0201,2,51,אַף,,nose; anger,noun,276,yes,yes,,639,core
+W0202,2,52,־וֹת,,"(plural, girls' words)",suffix,4792,yes,no,counts plural feminine nouns,,core
+W0203,2,53,גְּבוּל,,border,noun,241,yes,yes,,1366,core
+W0204,2,54,קָם,קום,get up,verb,627,yes,yes,,6965 b,core
+W0205,2,55,כִּי,,because; that,function,4329,yes,no,,3588 a,core
+W0206,2,56,תִּשְׁעָה,,nine,number,58,yes,yes,other form תֵּשַׁע,8672,core
+W0207,2,57,רֶגַע,,moment,everyday,22,yes,no,רֶגַע! = wait a moment,7281,core
+W0208,2,58,חַיִל,,army; strength,noun,233,yes,yes,modern חַיִל = soldier/army,2428,core
+W0209,2,59,שָׂם,שים,put,verb,581,yes,yes,,7760 a,core
+W0210,2,60,־ָהּ,,her,suffix,3380,yes,no,,,core
+W0211,2,61,לֵבָב,לבב,heart,noun,252,yes,no,longer form of לֵב,3824,core
+W0212,2,62,עָבַר,עבר,"pass, cross",verb,546,yes,yes,,5674 a,core
+W0213,2,63,עִבְרִי,עבר,Hebrew (person),everyday,34,yes,no,modern עִבְרִית = Hebrew language,5680,core
+W0214,2,64,צָבָא,,army,noun,199,yes,yes,Strong's 6635 b (the Divine title use) is left out,6635 a,core
+W0215,2,65,כְּ־,,"like, as",prefix,2958,yes,no,,,core
+W0216,2,66,זֶרַע,זרע,seed; children,noun,229,yes,yes,,2233,core
+W0217,2,67,עֲשָׂרָה,,ten,number,176,yes,yes,other form עֶשֶׂר,6235,core
+W0218,2,68,עָמַד,עמד,stand,verb,524,yes,yes,,5975,core
+W0219,2,69,־כֶם,,your (all),suffix,2661,yes,no,,,core
+W0220,2,70,שֵׁבֶט,,tribe; rod,noun,190,yes,yes,,7626,core
+W0221,2,71,בְּסֵדֶר,,"OK, fine",everyday,,yes,no,modern,,core
+W0222,2,72,הִכָּה,נכה,"hit, strike",verb,501,yes,yes,hifil,5221,core
+W0223,2,73,מַלְאָךְ,לאך,"angel, messenger",noun,213,yes,no,no pictures of angels,4397,core
+W0224,2,74,־נוּ,,"our, us",suffix,1785,yes,no,,,core
+W0225,2,75,שָׁמַר,שמר,"guard, keep",verb,468,yes,yes,,8104,core
+W0226,2,76,־ֵךְ,,your (girl),suffix,1748,yes,no,סִפְרֵךְ,,core
+W0227,2,77,עֶשְׂרִים,,twenty,number,315,yes,no,,6242,core
+W0228,2,78,כַּף,,palm (of hand),noun,193,yes,yes,,3709,core
+W0229,2,79,מָצָא,מצא,find,verb,455,yes,yes,,4672,core
+W0230,2,80,עַד,,"until, up to",function,1262,yes,no,,5704,core
+W0231,2,81,רֵעַ,רעה,"friend, fellow",noun,187,yes,yes,,7453,core
+W0232,2,82,קְצָת,,a little,everyday,,yes,no,modern,,core
+W0233,2,83,פֶּתַח,פתח,"entrance, doorway",noun,164,yes,yes,,6607,core
+W0234,2,84,פָּתַח,פתח,open,verb,135,yes,yes,,6605 a,core
+W0235,2,85,מִן,,from,function,1226,yes,no,usually the prefix מִ,4480 a,core
+W0236,2,86,נָפַל,נפל,fall,verb,434,yes,yes,,5307,core
+W0237,2,87,מֵאָה,,hundred,number,578,yes,no,,3967,core
+W0238,2,88,לִפְנֵי,,"before, in front of",function,1127,yes,no,counted as לְ + פָּנִים,,core
+W0239,2,89,יָרַד,ירד,go down,verb,379,yes,yes,,3381,core
+W0240,2,90,בְּהֵמָה,,animal,noun,190,yes,yes,,929,core
+W0241,2,91,־ָה,,toward (direction),suffix,1080,yes,no,as in אַרְצָה (to the land),,core
+W0242,2,92,שָׂפָה,,lip; edge; language,noun,175,yes,yes,,8193,core
+W0243,2,93,בָּנָה,בנה,build,verb,375,yes,yes,,1129,core
+W0244,2,94,מַהֵר,מהר,quickly,everyday,17,yes,no,,4118 b,core
+W0245,2,95,עוֹלָם,,forever; world,noun,438,yes,no,modern = world,5769,core
+W0246,2,96,עִם,,with,function,978,yes,no,,5973 a,core
+W0247,2,97,אֶלֶף,,thousand,number,505,yes,no,,505,core
+W0248,2,98,יָדַע,ידע,know,verb,945,yes,no,,3045,core
+W0249,2,99,חָצֵר,חצר,courtyard,noun,144,yes,yes,,2691 a,core
+W0250,2,100,אִם,,if,function,922,yes,no,,518 a,core
+W0251,2,101,מִשְׁפָּט,שפט,"judgment, law",noun,421,yes,no,,4941,core
+W0252,2,102,עָבַד,עבד,work; serve,verb,289,yes,yes,,5647,core
+W0253,2,103,תָּוֶךְ,,middle,noun,418,yes,no,בְּתוֹךְ = inside,8432,core
+W0254,2,104,אֵת,,with,function,888,no,no,as in אִתּוֹ (with him),854,core
+W0255,2,105,כָּרַת,כרת,cut,verb,289,yes,yes,,3772,core
+W0256,2,106,רִאשׁוֹן,ראש,first,adjective,182,yes,no,,7223,core
+W0257,2,107,הַרְבֵּה,,a lot,everyday,54,yes,no,form of רָבָה,,core
+W0258,2,108,נְחֹשֶׁת,,copper,noun,139,yes,yes,,5178 a,core
+W0259,2,109,הִנֵּה,,"here is, look!",function,842,yes,no,,2009,core
+W0260,2,110,מֵת,מות,die,verb,836,yes,no,,4191,core
+W0261,2,111,מָוֶת,מות,death,noun,157,yes,no,,4194,core
+W0262,2,112,אַמָּה,,amah (cubit),noun,247,no,no,modern אַמָּה = forearm,520 a,core
+W0263,2,113,אַיִן,,there is no,function,788,yes,no,also אֵין,369,core
+W0264,2,114,עֵדָה,יעד,congregation,noun,149,yes,no,,5712,core
+W0265,2,115,מָלֵא,מלא,be full; fill,verb,250,yes,yes,piel מִלֵּא = fill,4390,core
+W0266,2,116,מָלֵא,מלא,full,adjective,58,yes,yes,,4392,core
+W0267,2,117,אַיִל,אול,ram,noun,156,yes,yes,,352 a,core
+W0268,2,118,גַּם,,"also, too",function,769,yes,no,,1571,core
+W0269,2,119,שֵׁנִי,,second,adjective,157,yes,no,,8145,core
+W0270,2,120,נִלְחַם,לחם,fight,verb,171,yes,yes,nifal,3898 a,core
+W0271,2,121,צָפוֹן,,north,noun,153,yes,no,,6828,core
+W0272,2,122,יְהוּדִי,,"Jew, Jewish",everyday,75,yes,yes,,3064,core
+W0273,2,123,אֵלֶּה,,these,function,746,yes,no,,428,core
+W0274,2,124,יָלַד,ילד,give birth,verb,497,yes,no,,3205,core
+W0275,2,125,אַתָּה,,you (boy),function,740,yes,no,,859 a,core
+W0276,2,126,רָעָה,רעע,"evil, trouble",noun,306,yes,no,,7451 c,core
+W0277,2,127,חָדָשׁ,חדש,new,adjective,53,yes,yes,,2319,core
+W0278,2,128,חָנָה,חנה,"camp, stop",verb,143,yes,yes,modern = park,2583,core
+W0279,2,129,אָחוֹת,אחה,sister,noun,114,yes,no,picture rules: boys and men only,269,core
+W0280,2,130,כֵּן,,so; yes,function,738,yes,no,,3651 c,core
+W0281,2,131,זֶבַח,זבח,offering (zevach),noun,162,no,no,,2077,core
+W0282,2,132,אַל,,don't,function,724,yes,no,,408,core
+W0283,2,133,גָּדַל,גדל,grow up,verb,115,yes,yes,piel גִּדֵּל = raise,1431,core
+W0284,2,134,נַחֲלָה,נחל,inheritance,noun,222,yes,no,,5159,core
+W0285,2,135,אַחַר,,after,function,714,yes,no,also אַחֲרֵי,310 a,core
+W0286,2,136,יָשָׁן,,old (thing),adjective,7,yes,yes,,3465,core
+W0287,2,137,בּוֹר,באר,pit,noun,66,yes,yes,,953 a,core
+W0288,2,138,רָכַב,רכב,ride,verb,78,yes,yes,,7392,core
+W0289,2,139,הֲ־,,(asks a question),prefix,661,yes,no,הֲלֹא = isn't it?,,core
+W0290,2,140,נַעֲרָה,נער,girl,noun,63,yes,no,picture rules: boys and men only,5291,core
+W0291,2,141,נָטָה,נטה,stretch out; turn,verb,214,yes,no,,5186,core
+W0292,2,142,מִטָּה,נטה,bed,everyday,29,yes,yes,,4296,core
+W0293,2,143,זֹאת,,this (f),function,604,yes,no,,2063,core
+W0294,2,144,רֵיחַ,רוח,smell,noun,58,yes,no,,7381,core
+W0295,2,145,כִּלָּה,כלה,finish,verb,204,yes,no,piel; qal כָּלָה = come to an end,3615,core
+W0296,2,146,כֹּה,,"so, like this",function,576,yes,no,,3541,core
+W0297,2,147,סֹפֵר,ספר,scribe,noun,54,yes,yes,,5608 b,core
+W0298,2,148,דָּרַךְ,דרך,step on,verb,63,yes,yes,,1869,core
+W0299,2,149,הֵם,,they,function,563,yes,no,Tanach often הֵמָּה,1992,core
+W0300,2,150,שָׂעִיר,שער,goat (male),noun,53,yes,yes,,8163 b,core
+W0301,3,1,זָקֵן,,old; elder,adjective,178,yes,yes,,2205,core
+W0302,3,2,מוֹרֶה,,teacher,everyday,,yes,yes,in Tanach as a form of הוֹרָה (teach),,core
+W0303,3,3,כַּאֲשֶׁר,,when; as,function,512,yes,no,,834 d,core
+W0304,3,4,כָּתַב,כתב,write,verb,225,yes,yes,,3789,core
+W0305,3,5,מִכְתָּב,כתב,letter,everyday,9,yes,yes,"in Tanach ""writing""",4385,core
+W0306,3,6,מוֹעֵד,יעד,"set time, festival",noun,223,yes,no,,4150,core
+W0307,3,7,תַּחַת,,under; instead of,function,505,yes,no,,8478,core
+W0308,3,8,שָׁתָה,שתה,drink,verb,217,yes,yes,,8354,core
+W0309,3,9,מִנְחָה,,gift; mincha,noun,211,yes,no,modern מִנְחָה = afternoon prayer,4503,core
+W0310,3,10,עוֹד,,"still, more, again",function,487,yes,no,,5750,core
+W0311,3,11,הִצִּיל,נצל,"save, rescue",verb,213,yes,yes,hifil,5337,core
+W0312,3,12,יָמִין,,right (side),noun,140,yes,no,,3225,core
+W0313,3,13,הִיא,,"she, it",function,485,yes,no,"count from the same lemma, feminine forms",1931:f,core
+W0314,3,14,שָׁכַב,שכב,lie down,verb,208,yes,yes,,7901,core
+W0315,3,15,עֶצֶם,עצם,bone,noun,126,yes,yes,,6106,core
+W0316,3,16,חָזָק,חזק,strong,adjective,56,yes,yes,,2389,core
+W0317,3,17,חָזַק,חזק,be strong,verb,290,yes,no,hifil הֶחֱזִיק = hold,2388,core
+W0318,3,18,עַתָּה,,now,function,433,yes,no,modern עַכְשָׁו,6258,core
+W0319,3,19,תַּלְמִיד,למד,student,everyday,1,yes,yes,,8527,core
+W0320,3,20,אָסַף,אסף,gather,verb,202,yes,yes,,622,core
+W0321,3,21,סָבִיב,סבב,around,noun,335,yes,no,often סָבִיב as adverb,5439,core
+W0322,3,22,סָבַב,סבב,go around,verb,157,yes,yes,,5437,core
+W0323,3,23,בֵּין,,between,function,408,yes,no,,996,core
+W0324,3,24,נָא,,please,function,403,yes,no,,4994,core
+W0325,3,25,בֵּרַךְ,ברך,bless,verb,330,yes,no,piel,1288,core
+W0326,3,26,פַּר,פרר,bull,noun,133,yes,yes,,6499,core
+W0327,3,27,אָנֹכִי,,I,function,359,no,no,longer Tanach form,595,core
+W0328,3,28,צִוָּה,צוה,command,verb,493,yes,no,piel,6680,core
+W0329,3,29,מִצְוָה,צוה,"mitzvah, command",noun,181,yes,no,,4687,core
+W0330,3,30,קָהָל,,"crowd, assembly",noun,123,yes,yes,,6951,core
+W0331,3,31,יָפֶה,,beautiful,adjective,43,yes,yes,,3303,core
+W0332,3,32,אוֹ,,or,function,320,yes,no,,176 a,core
+W0333,3,33,נָס,נוס,flee,verb,159,yes,yes,,5127,core
+W0334,3,34,בְּכוֹר,,firstborn,noun,118,yes,no,,1060,core
+W0335,3,35,מְאֹד,,very,function,300,yes,no,,3966,core
+W0336,3,36,כִּתָּה,,"classroom, class",everyday,,yes,yes,modern,,core
+W0337,3,37,לָשׁוֹן,,tongue; language,noun,117,yes,yes,,3956,core
+W0338,3,38,אַתֶּם,,you (all),function,283,yes,no,,859 d,core
+W0339,3,39,רָעָה,רעה,"shepherd, graze",verb,156,yes,yes,רֹעֶה = shepherd,7462 b,core
+W0340,3,40,לְמַעַן,,for the sake of,function,272,yes,no,,4616,core
+W0341,3,41,רָחוֹק,רחק,far,adjective,85,yes,no,,7350,core
+W0342,3,42,־ָן,,their (girls),suffix,232,yes,no,also ־הֶן,,core
+W0343,3,43,כִּסָּה,כסה,cover,verb,152,yes,yes,piel,3680,core
+W0344,3,44,חַטָּאת,חטא,sin; sin-offering,noun,292,yes,no,,2403 b,core
+W0345,3,45,לָכֵן,,"so, therefore",function,200,yes,no,counted as לְ + כֵּן,,core
+W0346,3,46,נָגַע,נגע,touch,verb,150,yes,yes,,5060,core
+W0347,3,47,בְּרִית,,covenant (bris),noun,284,yes,no,,1285,core
+W0348,3,48,לָמָּה,,why,function,180,yes,no,counted as לְ + מָה,,core
+W0349,3,49,לְאַט,,slowly,everyday,4,yes,no,,,core
+W0350,3,50,שָׁבַר,שבר,break,verb,148,yes,yes,,7665,core
+W0351,3,51,נֶגֶב,,south (Negev),noun,111,yes,yes,,5045,core
+W0352,3,52,אַךְ,,only; but,function,161,yes,no,,389,core
+W0353,3,53,נָסַע,נסע,travel,verb,146,yes,yes,,5265,core
+W0354,3,54,עָפָר,,"dust, dirt",noun,110,yes,yes,,6083,core
+W0355,3,55,קָרוֹב,קרב,near; relative,adjective,78,yes,no,,7138,core
+W0356,3,56,קָרַב,קרב,come near,verb,283,yes,no,hifil הִקְרִיב = bring (an offering),7126,core
+W0357,3,57,קֶרֶב,קרב,inside,noun,227,no,no,,7130,core
+W0358,3,58,נֶגֶד,,"opposite, facing",function,150,yes,no,,5048,core
+W0359,3,59,רָדַף,רדף,chase,verb,143,yes,yes,,7291,core
+W0360,3,60,כָּנָף,,wing; corner,noun,109,yes,yes,,3671,core
+W0361,3,61,כְּמוֹ,,"like, as",function,142,yes,no,,3644,core
+W0362,3,62,מַעַל,,above,function,140,yes,no,also מִמַּעַל,4605,core
+W0363,3,63,פָּנָה,פנה,turn,verb,135,yes,yes,,6437,core
+W0364,3,64,כֶּבֶשׂ,,lamb,noun,107,yes,yes,,3532,core
+W0365,3,65,שֶׁ־,,"that, who",prefix,139,yes,no,"rare in Tanach, very common in modern Hebrew",,core
+W0366,3,66,מְהֵרָה,מהר,quickly,everyday,20,yes,no,as in בִּמְהֵרָה,4120,core
+W0367,3,67,מִהֵר,מהר,hurry,verb,63,yes,yes,piel,4116 a,core
+W0368,3,68,הִשְׁלִיךְ,שלך,throw,verb,125,yes,yes,hifil,7993,core
+W0369,3,69,חַיָּה,חיה,"animal, beast",noun,106,yes,yes,,2416 c,core
+W0370,3,70,חָיָה,חיה,live,verb,262,yes,no,,2421,core
+W0371,3,71,חַי,חיה,"alive, living",adjective,244,yes,no,,2416 a,core
+W0372,3,72,גָּבֹהַּ,,"tall, high",adjective,37,yes,yes,,1364,core
+W0373,3,73,אַף,,"also, even",function,134,yes,no,,637,core
+W0374,3,74,הִגִּיד,נגד,tell,verb,370,yes,no,hifil,5046,core
+W0375,3,75,עוֹר,עור,"skin, leather",noun,99,yes,yes,,5785,core
+W0376,3,76,פֶּן,,"lest, so ... not",function,133,yes,no,,6435,core
+W0377,3,77,לָכַד,לכד,capture,verb,121,yes,yes,,3920,core
+W0378,3,78,שֶׁקֶל,שקל,shekel,noun,88,yes,yes,,8255,core
+W0379,3,79,אָז,,then,function,122,yes,no,,227 a,core
+W0380,3,80,שָׂרַף,שרף,burn,verb,117,yes,yes,,8313,core
+W0381,3,81,גֵּר,גור,stranger; convert,noun,92,yes,no,,1616,core
+W0382,3,82,אֲנַחְנוּ,,we,function,119,yes,no,,587,core
+W0383,3,83,חַם,,hot,adjective,2,yes,yes,,2525,core
+W0384,3,84,עִבְרִית,,Hebrew (language),everyday,,yes,no,modern; Tanach says יְהוּדִית,,core
+W0385,3,85,בִּלְתִּי,,not; except,function,112,yes,no,,1115,core
+W0386,3,86,בָּכָה,בכה,cry,verb,116,yes,yes,,1058,core
+W0387,3,87,חֶסֶד,חסד,kindness,noun,245,yes,no,,2617 a,core
+W0388,3,88,רַק,,only,function,109,yes,no,,7535,core
+W0389,3,89,שָׁפַךְ,שפך,"pour, spill",verb,115,yes,yes,,8210,core
+W0390,3,90,זְרוֹעַ,זרע,arm,noun,91,yes,yes,,2220,core
+W0391,3,91,זָרַע,זרע,sow seeds,verb,56,yes,yes,,2232,core
+W0392,3,92,בַּעַד,,behind; for,function,103,no,no,,1157,core
+W0393,3,93,לָבַשׁ,לבש,"put on, wear",verb,110,yes,yes,Tanach also לָבֵשׁ,3847,core
+W0394,3,94,הֵיכָל,,palace; Heichal,noun,80,yes,yes,,1964,core
+W0395,3,95,לִקְרַאת,,"toward, to meet",function,100,yes,no,tagged as a verb form in the data,7125,core
+W0396,3,96,יָרֵא,ירא,be afraid,verb,329,yes,yes,,3372,core
+W0397,3,97,שָׁלוֹם,שלם,peace; hello,noun,237,yes,no,,7965,core
+W0398,3,98,קַר,,cold,adjective,3,yes,yes,,7119,core
+W0399,3,99,יַעַן,,because,function,99,no,no,,3282,core
+W0400,3,100,בָּרָד,,hail,everyday,29,yes,yes,,1259,core
+W0401,3,101,עָנָה,ענה,answer,verb,314,yes,no,,6030 b,core
+W0402,3,102,עָוֹן,,sin,noun,232,yes,no,,5771,core
+W0403,3,103,יַחְדָּו,,together,function,97,yes,no,modern יַחַד,3162 b,core
+W0404,3,104,פֹּה,,here,function,82,yes,no,,6311,core
+W0405,3,105,רָץ,רוץ,run,verb,103,yes,yes,,7323,core
+W0406,3,106,מִשְׁכָּן,שכן,Mishkan (Tabernacle),noun,139,no,yes,,4908,core
+W0407,3,107,מַדּוּעַ,,why,function,72,yes,no,,4069,core
+W0408,3,108,פָּקַד,פקד,count; remember,verb,301,no,no,modern פָּקַד = command,6485 a,core
+W0409,3,109,גּוֹרָל,,lot (goral),noun,77,yes,yes,,1486,core
+W0410,3,110,רֵיק,,empty,adjective,14,yes,yes,,7386,core
+W0411,3,111,אֵיךְ,,how,function,61,yes,no,,349 a,core
+W0412,3,112,סָר,סור,turn aside,verb,300,yes,no,hifil הֵסִיר = remove,5493,core
+W0413,3,113,כֶּרֶם,,vineyard,noun,92,yes,yes,,3754,core
+W0414,3,114,אֵצֶל,,next to,function,61,yes,no,,681,core
+W0415,3,115,בָּרָק,,lightning,everyday,19,yes,yes,,1300 b,core
+W0416,3,116,בַּרְזֶל,,iron,noun,76,yes,yes,,1270,core
+W0417,3,117,בְּלִי,,without,function,58,yes,no,,1097,core
+W0418,3,118,קִדֵּשׁ,קדש,make holy,verb,173,yes,no,piel,6942,core
+W0419,3,119,אַתְּ,,you (girl),function,57,yes,no,,859 c,core
+W0420,3,120,כָּבֵד,כבד,heavy,adjective,39,yes,yes,,3515,core
+W0421,3,121,כָּבוֹד,כבד,"honor, glory",noun,200,yes,no,,3519,core
+W0422,3,122,טֶרֶם,,"before, not yet",function,56,yes,no,also בְּטֶרֶם,2962,core
+W0423,3,123,הִשְׁתַּחֲוָה,שחה,bow down,verb,172,yes,yes,special form; some list the root as חוה,7812,core
+W0424,3,124,בַּעַל,,"owner, husband",noun,83,yes,no,"בַּעַל = owner; not the idol (Strong's 1168, left out)",1167,core
+W0425,3,125,אַיֵּה,,where,function,46,yes,no,modern אֵיפֹה,346,core
+W0426,3,126,נִמְלַט,מלט,escape,verb,95,yes,yes,nifal,4422,core
+W0427,3,127,שָׁלָל,,"loot, spoils",noun,73,yes,yes,,7998,core
+W0428,3,128,אוּלַי,,maybe,function,45,yes,no,,194,core
+W0429,3,129,רַעַם,,thunder,everyday,6,yes,no,,7482,core
+W0430,3,130,כִּכָּר,,loaf; round area,noun,68,yes,yes,modern כִּכָּר = town square,3603,core
+W0431,3,131,מָתַי,,when?,function,43,yes,no,,4970,core
+W0432,3,132,סָגַר,סגר,"close, shut",verb,91,yes,yes,,5462,core
+W0433,3,133,בַּד,,alone (לְבַד),noun,202,yes,no,also linen (Strong's 906); mostly in לְבַד,905,core
+W0434,3,134,אָדֹם,אדם,red,adjective,7,yes,yes,,122 a,core
+W0435,3,135,חִנָּם,,for free,function,32,yes,no,,2600,core
+W0436,3,136,טָמֵא,טמא,be impure,verb,161,no,no,,2930 a,core
+W0437,3,137,קֶבֶר,קבר,grave,noun,67,yes,yes,,6913,core
+W0438,3,138,אָמֵן,,amen,function,30,yes,no,,543,core
+W0439,3,139,פִּתְאֹם,,suddenly,function,25,yes,no,,6597,core
+W0440,3,140,תְּמוֹל,,yesterday,function,23,yes,no,modern אֶתְמוֹל,8543,core
+W0441,3,141,אָהַב,אהב,love,verb,209,yes,no,,157,core
+W0442,3,142,צַר,צרר,enemy,noun,75,yes,no,,6862 c,core
+W0443,3,143,כַּמָּה,,how many,function,13,yes,no,counted as כְּ + מָה,,core
+W0444,3,144,שָׁפַט,שפט,judge,verb,203,yes,no,,8199,core
+W0445,3,145,שׁוֹר,,ox,noun,79,yes,yes,,7794,core
+W0446,3,146,אֲבָל,,but,function,11,yes,no,"in Tanach also ""truly""",61,core
+W0447,3,147,שִׁפְחָה,שפח,maidservant,noun,63,no,no,picture rules: boys and men only,8198,core
+W0448,3,148,אֵיפֹה,,where,function,10,yes,no,,375,core
+W0449,3,149,מְלָאכָה,לאך,"work, craft",noun,167,yes,no,,4399,core
+W0450,3,150,כְּבָר,,already,function,9,yes,no,"in Tanach ""long ago""",3528,core
+W0451,4,1,קַל,קלל,"light, easy",adjective,13,yes,no,,7031,core
+W0452,4,2,סְעָרָה,,storm,everyday,16,yes,yes,,5591 b,core
+W0453,4,3,שָׁר,שיר,sing,verb,87,yes,yes,,7891,core
+W0454,4,4,בֶּטֶן,,belly,noun,72,yes,yes,,990,core
+W0455,4,5,מִקְנֶה,קנה,livestock,noun,76,yes,yes,,4735,core
+W0456,4,6,קָנָה,קנה,"buy, get",verb,85,yes,yes,,7069,core
+W0457,4,7,קָנֶה,קנה,"reed, stalk",noun,62,yes,yes,,7070,core
+W0458,4,8,לָמַד,למד,learn,verb,86,yes,yes,piel לִמֵּד = teach,3925,core
+W0459,4,9,קֶרֶן,,horn,noun,75,yes,yes,,7161 a,core
+W0460,4,10,בָּעַר,בער,burn,verb,85,yes,yes,,1197 a,core
+W0461,4,11,עֵד,עוד,witness,noun,70,yes,yes,,5707,core
+W0462,4,12,עֵדוּת,עוד,testimony,noun,59,yes,no,,5715,core
+W0463,4,13,מִזְרָח,,east,noun,74,yes,no,,4217,core
+W0464,4,14,מָתוֹק,,sweet,adjective,12,yes,yes,,4966,core
+W0465,4,15,עֵז,,goat,noun,74,yes,yes,,5795,core
+W0466,4,16,הִלֵּל,הלל,praise,verb,151,yes,no,piel,1984 b,core
+W0467,4,17,אֶרֶז,,cedar,noun,73,yes,yes,,730,core
+W0468,4,18,חוֹל,,sand,everyday,23,yes,yes,,2344,core
+W0469,4,19,כָּתֵף,,shoulder,noun,67,yes,yes,,3802,core
+W0470,4,20,הִסְתִּיר,סתר,hide,verb,81,yes,yes,hifil,5641,core
+W0471,4,21,גִּבְעָה,,hill,noun,71,yes,yes,,1389,core
+W0472,4,22,עָזַר,עזר,help,verb,81,yes,yes,,5826,core
+W0473,4,23,עוֹף,,birds,noun,71,yes,yes,,5775,core
+W0474,4,24,מַר,,bitter,adjective,39,yes,no,,4751,core
+W0475,4,25,אֹרַח,,path,noun,59,yes,yes,,734,core
+W0476,4,26,הֵעִיר,עור,wake up,verb,80,yes,yes,hifil; qal עוּר = be awake,5782,core
+W0477,4,27,חֻקָּה,חקק,"law, statute",noun,105,yes,no,,2708,core
+W0478,4,28,חֹק,חקק,"law, rule",noun,127,yes,no,,2706,core
+W0479,4,29,מָכַר,מכר,sell,verb,80,yes,yes,,4376,core
+W0480,4,30,גֶּבֶר,גבר,"man, strong man",noun,65,yes,yes,,1397,core
+W0481,4,31,חוֹף,,"shore, beach",everyday,7,yes,yes,,2348,core
+W0482,4,32,עֵמֶק,עמק,valley,noun,69,yes,yes,,6010,core
+W0483,4,33,חָטָא,חטא,sin,verb,238,yes,no,,2398,core
+W0484,4,34,קָדִים,קדם,east wind,noun,69,yes,no,,6921,core
+W0485,4,35,קֶדֶם,קדם,east; long ago,noun,61,yes,no,,6924 a,core
+W0486,4,36,לָבָן,,white,adjective,29,yes,yes,,3836,core
+W0487,4,37,זָכַר,זכר,remember,verb,232,yes,no,,2142,core
+W0488,4,38,דּוֹר,,generation,noun,167,yes,no,,1755,core
+W0489,4,39,חוּץ,חוץ,outside,noun,164,yes,no,,2351,core
+W0490,4,40,יָרַשׁ,ירש,"inherit, take over",verb,231,yes,no,,3423,core
+W0491,4,41,דּוֹד,,uncle; beloved,noun,61,yes,no,modern דּוֹד = uncle,1730,core
+W0492,4,42,רָבָה,רבה,be many,verb,229,yes,no,hifil הִרְבָּה = make many,7235 a,core
+W0493,4,43,אַרְבֶּה,רבה,locust,everyday,24,yes,yes,,697,core
+W0494,4,44,דְּבַשׁ,,honey,noun,54,yes,yes,,1706,core
+W0495,4,45,סֻלָּם,סלל,ladder,everyday,1,yes,yes,Yaakov's ladder,5551,core
+W0496,4,46,בִּקֵּשׁ,בקש,ask; look for,verb,225,yes,no,piel,1245,core
+W0497,4,47,יְרִיעָה,,curtain,noun,54,yes,yes,,3407,core
+W0498,4,48,שָׁחֹר,שחר,black,adjective,6,yes,yes,,7838,core
+W0499,4,49,שַׁחַר,שחר,dawn,everyday,24,yes,yes,,7837,core
+W0500,4,50,אַלּוּף,אלף,chief,noun,60,yes,no,,441 b,core
+W0501,4,51,הִנִּיחַ,נוח,"put down, leave",verb,75,yes,yes,hifil,3240,core
+W0502,4,52,נָח,נוח,rest,verb,67,yes,yes,,5117,core
+W0503,4,53,סֹלֶת,,fine flour,noun,53,yes,yes,,5560,core
+W0504,4,54,זָבַח,זבח,slaughter (an offering),verb,134,no,no,,2076,core
+W0505,4,55,צְדָקָה,צדק,"charity, justice",noun,157,yes,no,,6666,core
+W0506,4,56,צֶדֶק,צדק,justice,noun,119,yes,no,,6664,core
+W0507,4,57,פָּרָשׁ,פרש,horseman,noun,52,yes,yes,,6571 b,core
+W0508,4,58,פָּרַשׂ,פרש,spread out,verb,67,yes,yes,,6566,core
+W0509,4,59,חִלֵּל,חלל,make unholy,verb,134,yes,no,piel,2490 c,core
+W0510,4,60,יָרֹק,,green,adjective,,yes,yes,modern; Tanach has the noun יֶרֶק (greens),,core
+W0511,4,61,מַפָּה,,map,everyday,,yes,yes,modern,,core
+W0512,4,62,נִצַּב,נצב,stand,verb,74,yes,yes,nifal,5324,core
+W0513,4,63,חֵלֶב,חלב,fat (cheilev),noun,92,yes,no,,2459,core
+W0514,4,64,יָבֵשׁ,יבש,dry up,verb,73,yes,yes,,3001,core
+W0515,4,65,כְּרוּב,,keruv (cherub),noun,91,no,no,no pictures (picture rules),3742,core
+W0516,4,66,הֵכִין,כון,prepare,verb,218,yes,no,hifil; nifal נָכוֹן = ready,3559 a,core
+W0517,4,67,גַּיְא,,valley,noun,60,yes,yes,,1516,core
+W0518,4,68,עֲרָבָה,,plain; desert,noun,60,yes,yes,,6160,core
+W0519,4,69,כָּחֹל,,blue,adjective,,yes,yes,modern; Tanach blue is תְּכֵלֶת,,core
+W0520,4,70,זָעַק,זעק,cry out,verb,72,yes,yes,,2199,core
+W0521,4,71,חֶבֶל,,rope,noun,50,yes,yes,,2256 a,core
+W0522,4,72,מַצְפֵּן,,compass,everyday,,yes,yes,modern,,core
+W0523,4,73,רָחַץ,רחץ,wash,verb,72,yes,yes,,7364,core
+W0524,4,74,אַלְמָנָה,,widow,noun,56,yes,no,picture rules: boys and men only,490,core
+W0525,4,75,אָמָה,,maidservant,noun,56,no,no,picture rules: boys and men only,519,core
+W0526,4,76,עָזַב,עזב,leave,verb,214,yes,no,,5800 a,core
+W0527,4,77,חָכְמָה,חכם,wisdom,noun,149,yes,no,,2451,core
+W0528,4,78,אָסַר,אסר,tie up; forbid,verb,71,yes,yes,,631,core
+W0529,4,79,סֶלַע,,"cliff, rock",noun,59,yes,yes,,5553,core
+W0530,4,80,צָהֹב,,yellow,adjective,3,yes,yes,"in Tanach ""gold-colored""",6669,core
+W0531,4,81,רֹב,רבב,"plenty, many",noun,147,yes,no,,7230,core
+W0532,4,82,רַב,רבב,"much, many; great",adjective,433,yes,no,modern רַב = many,7227 a,core
+W0533,4,83,יָסַף,יסף,add; do again,verb,209,yes,no,hifil הוֹסִיף,3254,core
+W0534,4,84,שֵׁן,,tooth,noun,55,yes,yes,,8127,core
+W0535,4,85,פַּנָּס,,flashlight,everyday,,yes,yes,modern,,core
+W0536,4,86,הִבִּיט,נבט,look,verb,69,yes,yes,hifil,5027,core
+W0537,4,87,חַיִּים,חיה,life,noun,145,yes,no,always plural form,2416 e,core
+W0538,4,88,הוֹשִׁיעַ,ישע,save,verb,206,yes,no,hifil,3467,core
+W0539,4,89,עֲבֹדָה,עבד,"work, service",noun,145,yes,no,,5656,core
+W0540,4,90,רָעֵב,רעב,hungry,adjective,20,yes,yes,,7457,core
+W0541,4,91,רָעָב,רעב,"hunger, famine",noun,101,yes,no,,7458,core
+W0542,4,92,שֶׁלֶם,שלם,peace offering,noun,87,no,no,,8002,core
+W0543,4,93,אָחַז,אחז,"grab, hold",verb,68,yes,yes,,270,core
+W0544,4,94,יַעַר,,forest,noun,56,yes,yes,,3293 a,core
+W0545,4,95,גֶּפֶן,,vine,noun,55,yes,yes,,1612,core
+W0546,4,96,שְׂמֹאל,,left (side),noun,54,yes,no,,8040,core
+W0547,4,97,נַעַל,,shoe,everyday,22,yes,yes,"in Tanach ""sandal""",5275,core
+W0548,4,98,מִסְפָּר,ספר,number,noun,134,yes,no,,4557,core
+W0549,4,99,צָמֵא,,thirsty,adjective,9,yes,yes,,6771,core
+W0550,4,100,בָּרַח,ברח,run away,verb,65,yes,yes,,1272,core
+W0551,4,101,קָרְבָּן,קרב,korban (offering),noun,80,yes,no,,7133 a,core
+W0552,4,102,מָחָר,מחר,tomorrow,noun,52,yes,no,,4279,core
+W0553,4,103,תָּפַשׂ,תפש,catch,verb,65,yes,yes,,8610,core
+W0554,4,104,תְּפִלָּה,פלל,prayer,noun,77,yes,no,,8605,core
+W0555,4,105,יָכֹל,יכל,"be able, can",verb,193,yes,no,,3201,core
+W0556,4,106,חֲלוֹם,,dream,noun,64,yes,no,,2472,core
+W0557,4,107,נִבָּא,נבא,prophesy,verb,114,yes,no,nifal,5012,core
+W0558,4,108,עָיֵף,,tired,adjective,17,yes,yes,,5889,core
+W0559,4,109,כּוֹבַע,,hat; helmet,everyday,6,yes,yes,"in Tanach ""helmet""",3553,core
+W0560,4,110,אֱמֶת,אמן,truth,noun,127,yes,no,,571,core
+W0561,4,111,הִקְטִיר,קטר,burn incense,verb,114,no,no,hifil,6999 a,core
+W0562,4,112,קְטֹרֶת,קטר,incense,noun,60,yes,no,,7004,core
+W0563,4,113,תְּרוּמָה,רום,terumah (gift),noun,76,yes,no,,8641,core
+W0564,4,114,רָם,רום,be high,verb,188,yes,no,hifil הֵרִים = lift up,7311 a,core
+W0565,4,115,כֹּחַ,,strength,noun,125,yes,no,,3581 b,core
+W0566,4,116,כָּשַׁל,כשל,"trip, stumble",verb,63,yes,yes,,3782,core
+W0567,4,117,חֵמָה,,anger,noun,124,yes,no,,2534,core
+W0568,4,118,קָרַע,קרע,"tear, rip",verb,63,yes,yes,,7167,core
+W0569,4,119,מִקְדָּשׁ,קדש,Mikdash (Temple),noun,74,yes,yes,,4720,core
+W0570,4,120,שָׂמֵחַ,שמח,happy,adjective,20,yes,yes,,8056,core
+W0571,4,121,חֲצִי,,half,noun,123,yes,no,,2677,core
+W0572,4,122,מְעִיל,,coat,everyday,28,yes,yes,"in Tanach ""robe""",4598,core
+W0573,4,123,שׁוֹפָר,,shofar,noun,72,yes,yes,,7782,core
+W0574,4,124,הִשְׁקָה,שקה,give a drink,verb,62,yes,yes,hifil,8248,core
+W0575,4,125,גָּלָה,גלה,uncover; go into exile,verb,186,yes,no,,1540,core
+W0576,4,126,פַּעַם,,"time (once, twice)",noun,118,yes,no,,6471,core
+W0577,4,127,מַמְלָכָה,מלך,kingdom,noun,117,yes,no,,4467,core
+W0578,4,128,נִשְׁבַּע,שבע,swear (promise),verb,186,yes,no,nifal,7650,core
+W0579,4,129,תּוֹעֵבָה,,disgusting thing,noun,117,yes,no,,8441,core
+W0580,4,130,אָבַד,אבד,be lost,verb,184,yes,no,,6,core
+W0581,4,131,מִגְרָשׁ,גרש,open land,noun,115,yes,no,"modern מִגְרָשׁ = lot, field",4054,core
+W0582,4,132,שֶׁקֶר,,"lie, falsehood",noun,113,yes,no,,8267,core
+W0583,4,133,חָלָה,חלה,be sick,verb,59,yes,yes,,2470 a,core
+W0584,4,134,אִשֶּׁה,,fire-offering,noun,65,no,no,,801,core
+W0585,4,135,נָטַע,נטע,plant,verb,58,yes,yes,,5193,core
+W0586,4,136,נֶסֶךְ,,wine offering,noun,64,no,no,,5262,core
+W0587,4,137,אַחֵר,אחר,"other, another",adjective,166,yes,no,,312,core
+W0588,4,138,אַחֲרוֹן,אחר,last,adjective,51,yes,no,,314,core
+W0589,4,139,מַרְאֶה,ראה,"sight, look",noun,104,yes,no,,4758,core
+W0590,4,140,שָׁאַל,שאל,ask,verb,173,yes,no,,7592,core
+W0591,4,141,תָּמִיד,,always,noun,104,yes,no,,8548,core
+W0592,4,142,בָּחַר,בחר,choose,verb,170,yes,no,,977,core
+W0593,4,143,חַג,,"festival, Yom Tov",noun,62,yes,no,,2282,core
+W0594,4,144,מְעַט,,a little,noun,101,yes,no,,4592,core
+W0595,4,145,כִּפֶּר,כפר,atone,verb,102,yes,no,piel,3722 a,core
+W0596,4,146,רֹחַב,רחב,width,noun,101,yes,no,,7341,core
+W0597,4,147,הֵבִין,בין,understand,verb,169,yes,no,hifil,995,core
+W0598,4,148,נֶדֶר,,vow (neder),noun,60,yes,no,,5088,core
+W0599,4,149,חָלַק,חלק,"divide, share",verb,56,yes,yes,,2505 a,core
+W0600,4,150,הָרַג,הרג,kill,verb,167,yes,no,,2026,core
+W0601,5,1,חָכָם,חכם,"wise, smart",adjective,137,yes,no,,2450,core
+W0602,5,2,כִּיס,,pocket; pouch,everyday,6,yes,yes,"in Tanach ""money bag""",3599,core
+W0603,5,3,דָּרַשׁ,דרש,"seek, ask",verb,164,yes,no,,1875,core
+W0604,5,4,יֶתֶר,יתר,"rest, remainder",noun,95,yes,no,,3499 a,core
+W0605,5,5,נוֹתַר,יתר,be left over,verb,107,yes,no,nifal,3498,core
+W0606,5,6,אֹרֶךְ,ארך,length,noun,95,yes,no,,753,core
+W0607,5,7,שֵׁרֵת,שרת,serve,verb,97,yes,no,piel,8334,core
+W0608,5,8,אֶדֶן,אדן,"socket, base",noun,57,yes,no,,134,core
+W0609,5,9,טָהֵר,טהר,be pure,verb,95,yes,no,modern טָהַר,2891,core
+W0610,5,10,מִזְמוֹר,זמר,"psalm, song",noun,57,yes,no,,4210,core
+W0611,5,11,תְּהִלָּה,הלל,praise,noun,57,yes,no,,8416,core
+W0612,5,12,שָׂמַח,שמח,be happy,verb,156,yes,yes,,8055,core
+W0613,5,13,שִׂמְחָה,שמח,joy,noun,94,yes,no,,8057,core
+W0614,5,14,קָשֶׁה,,hard,adjective,36,yes,no,,7186,core
+W0615,5,15,הִשְׁחִית,שחת,destroy,verb,147,yes,no,hifil,7843,core
+W0616,5,16,דַּעַת,ידע,knowledge,noun,93,yes,no,,1847,core
+W0617,5,17,פֶּשַׁע,פשע,"crime, sin",noun,93,yes,no,,6588,core
+W0618,5,18,סִיר,,pot,everyday,29,yes,yes,,5518 a,core
+W0619,5,19,שָׂנֵא,שנא,hate,verb,146,yes,no,,8130,core
+W0620,5,20,עֹז,עזז,strength,noun,92,yes,no,,5797,core
+W0621,5,21,הִתְפַּלֵּל,פלל,pray,verb,84,yes,yes,hitpael,6419,core
+W0622,5,22,קָצֶה,,"end, edge",noun,92,yes,no,,7097 a,core
+W0623,5,23,מָהִיר,מהר,quick; skilled,adjective,4,yes,no,"in Tanach ""skilled""",4106,core
+W0624,5,24,מַלְכוּת,מלך,"kingdom, reign",noun,91,yes,no,,4438,core
+W0625,5,25,שָׁחַט,שחט,slaughter,verb,80,yes,no,,7819 a,core
+W0626,5,26,עֵבֶר,עבר,other side,noun,90,yes,no,,5676,core
+W0627,5,27,קָבַר,קבר,bury,verb,133,yes,no,,6912,core
+W0628,5,28,עֵצָה,יעץ,advice,noun,89,yes,no,,6098,core
+W0629,5,29,יָעַץ,יעץ,advise,verb,79,yes,no,,3289,core
+W0630,5,30,מַצָּה,,matzah,noun,53,yes,yes,,4682,core
+W0631,5,31,נִשְׁאַר,שאר,remain,verb,133,yes,no,nifal,7604,core
+W0632,5,32,שְׁאֵרִית,שאר,"remnant, rest",noun,66,yes,no,,7611,core
+W0633,5,33,פֵּאָה,,"corner, side",noun,86,yes,no,,6285,core
+W0634,5,34,אַמִּיץ,אמץ,brave,adjective,6,yes,no,"in Tanach ""mighty""",533,core
+W0635,5,35,כַּד,,"jug, jar",everyday,18,yes,yes,,3537,core
+W0636,5,36,שָׁכַן,שכן,dwell,verb,128,yes,no,,7931,core
+W0637,5,37,קֶרֶשׁ,,"board, plank",noun,51,yes,yes,,7175,core
+W0638,5,38,הָמוֹן,,crowd; noise,noun,82,yes,no,,1995 a,core
+W0639,5,39,קִבֵּץ,קבץ,gather,verb,127,yes,no,piel,6908,core
+W0640,5,40,אָוֶן,,wickedness,noun,79,yes,no,,205,core
+W0641,5,41,נִגַּשׁ,נגש,come close,verb,125,yes,no,nifal,5066,core
+W0642,5,42,אוֹת,אוה,sign,noun,79,yes,no,,226,core
+W0643,5,43,מִשְׁמֶרֶת,שמר,"guard, watch",noun,78,yes,no,,4931,core
+W0644,5,44,חָשַׁב,חשב,think,verb,124,yes,no,,2803,core
+W0645,5,45,מַחֲשָׁבָה,חשב,"thought, plan",noun,56,yes,no,,4284,core
+W0646,5,46,חַלָּשׁ,,weak,adjective,1,yes,no,,2523,core
+W0647,5,47,נֶגַע,נגע,"plague, blow",noun,78,yes,no,,5061,core
+W0648,5,48,בָּטַח,בטח,trust,verb,120,yes,no,,982,core
+W0649,5,49,שִׁיר,שיר,song,noun,78,yes,no,,7892 a,core
+W0650,5,50,יְשׁוּעָה,ישע,salvation,noun,77,yes,no,,3444,core
+W0651,5,51,סַל,סלל,basket,everyday,15,yes,yes,,5536,core
+W0652,5,52,כִּבֵּד,כבד,honor,verb,115,yes,no,piel; qal כָּבֵד = be heavy,3513,core
+W0653,5,53,הֶבֶל,,breath; nothingness,noun,73,yes,no,,1892,core
+W0654,5,54,מָשַׁח,משח,anoint,verb,69,yes,no,,4886,core
+W0655,5,55,חֶרְפָּה,חרף,"shame, insult",noun,73,yes,no,,2781,core
+W0656,5,56,עָמֹק,עמק,deep,adjective,17,yes,no,,6013,core
+W0657,5,57,צָרָה,צרר,trouble,noun,70,yes,no,,6869 b,core
+W0658,5,58,הוֹדָה,ידה,thank; admit,verb,114,yes,no,hifil,3034,core
+W0659,5,59,בְּרָכָה,ברך,blessing,noun,69,yes,no,,1293,core
+W0660,5,60,תָּקַע,תקע,blow (shofar),verb,68,yes,yes,,8628,core
+W0661,5,61,חֵן,חנן,"grace, charm",noun,69,yes,no,,2580,core
+W0662,5,62,חָנַן,חנן,be kind to,verb,77,yes,no,,2603 a,core
+W0663,5,63,קֵץ,,end,noun,67,yes,no,,7093,core
+W0664,5,64,בּוֹשׁ,בוש,be ashamed,verb,113,yes,no,,954,core
+W0665,5,65,חֵלֶק,חלק,"share, part",noun,66,yes,no,,2506 a,core
+W0666,5,66,רָחָב,רחב,wide,adjective,21,yes,no,,7342,core
+W0667,5,67,רְחוֹב,רחב,"street, square",noun,43,yes,yes,,7339,extended
+W0668,5,68,תַּפּוּחַ,,apple,everyday,6,yes,yes,,8598,core
+W0669,5,69,הֵיטִיב,יטב,do good,verb,112,yes,no,hifil,3190,core
+W0670,5,70,אֲחֻזָּה,אחז,"property, holding",noun,66,yes,no,,272,core
+W0671,5,71,נִחַם,נחם,comfort,verb,108,yes,no,piel; nifal נִחַם = regret,5162,core
+W0672,5,72,גְּבוּרָה,גבר,"might, strength",noun,61,yes,no,,1369,core
+W0673,5,73,גִּבּוֹר,גבר,hero; mighty,adjective,159,yes,yes,,1368,extended
+W0674,5,74,הֶאֱמִין,אמן,believe,verb,108,yes,no,hifil,539,core
+W0675,5,75,אַחֲרִית,אחר,"end, future",noun,61,yes,no,,319,core
+W0676,5,76,רִיב,ריב,quarrel,noun,61,yes,no,,7379,core
+W0677,5,77,רָב,ריב,argue,verb,67,yes,no,,7378,core
+W0678,5,78,רַךְ,,soft,adjective,16,yes,yes,,7390,core
+W0679,5,79,חָמָס,,violence,noun,60,yes,no,,2555,core
+W0680,5,80,סָפַר,ספר,count,verb,107,yes,no,piel סִפֵּר = tell,5608 a,core
+W0681,5,81,שְׁמָמָה,שמם,"ruin, wasteland",noun,57,yes,no,,8077 a,core
+W0682,5,82,שָׁמֵם,שמם,be desolate,verb,85,yes,no,,8074,core
+W0683,5,83,עֵנָב,,grape,everyday,19,yes,yes,,6025,core
+W0684,5,84,גָּאַל,גאל,redeem,verb,103,yes,no,,1350 a,core
+W0685,5,85,רָצוֹן,רצה,"will, wish",noun,56,yes,no,,7522,core
+W0686,5,86,שִׁלֵּם,שלם,pay back,verb,103,yes,no,piel,7999 a,core
+W0687,5,87,עָמָל,,"toil, trouble",noun,55,yes,no,,5999,core
+W0688,5,88,צָעִיר,,young,adjective,22,yes,no,,6810,core
+W0689,5,89,מִדָּה,מדד,"measure, size",noun,54,yes,no,,4060 a,core
+W0690,5,90,שָׁכַח,שכח,forget,verb,102,yes,no,,7911,core
+W0691,5,91,מָרוֹם,רום,"height, heights",noun,54,yes,no,,4791,core
+W0692,5,92,שָׂבַע,שבע,eat your fill,verb,97,yes,no,Tanach also שָׂבֵעַ,7646,core
+W0693,5,93,מְדִינָה,,"province, state",noun,53,yes,no,modern מְדִינָה = country,4082,core
+W0694,5,94,שָׁוְא,,"falsehood, in vain",noun,53,yes,no,,7723,core
+W0695,5,95,הָפַךְ,הפך,turn over,verb,94,yes,no,,2015,core
+W0696,5,96,עַד,,forever,noun,51,yes,no,,5703,core
+W0697,5,97,עָשָׂר,,-teen (as in 11-19),number,338,yes,no,אַחַד עָשָׂר = eleven,6240,extended
+W0698,5,98,אֱגוֹז,,nut,everyday,1,yes,yes,,93,core
+W0699,5,99,הֵרַע,רעע,do harm,verb,94,yes,no,hifil,7489 a,core
+W0700,5,100,רֵאשִׁית,ראש,beginning,noun,51,yes,no,,7225,core
+W0701,5,101,תִּפְאָרָה,,"beauty, glory",noun,51,yes,no,,8597,core
+W0702,5,102,חָרָה,חרה,be angry,verb,90,yes,no,as in חָרָה אַפּוֹ,2734,core
+W0703,5,103,מוּסָר,יסר,"discipline, lesson",noun,50,yes,no,,4148,core
+W0704,5,104,הִשְׁמִיד,שמד,destroy,verb,90,yes,no,hifil,8045,core
+W0705,5,105,גָּאוֹן,,"pride, majesty",noun,49,yes,no,,1347,core
+W0706,5,106,דֶּבֶר,,plague,noun,49,yes,no,,1698,core
+W0707,5,107,רָשָׁע,,wicked (person),adjective,262,yes,no,,7563,extended
+W0708,5,108,שַׂק,,sack; sackcloth,noun,48,yes,yes,,8242,extended
+W0709,5,109,שָׁת,שית,"place, set",verb,83,no,no,,7896,core
+W0710,5,110,חֲנִית,חנה,spear,noun,47,yes,yes,,2595,extended
+W0711,5,111,לִשְׁכָּה,,"chamber, room",noun,47,yes,yes,,3957,extended
+W0712,5,112,רִמּוֹן,,pomegranate,everyday,32,yes,yes,,7416,core
+W0713,5,113,קִלֵּל,קלל,curse,verb,82,yes,no,piel,7043,core
+W0714,5,114,מַעֲלָה,עלה,"step, stair",noun,47,yes,yes,,4609 b,extended
+W0715,5,115,גָּר,גור,live (as a guest),verb,81,yes,no,,1481 a,core
+W0716,5,116,מִשְׁכָּב,שכב,bed,noun,46,yes,yes,,4904,extended
+W0717,5,117,צַדִּיק,צדק,righteous (person),adjective,206,yes,no,,6662,extended
+W0718,5,118,מִשְׁתֶּה,שתה,feast,noun,46,yes,yes,,4960,extended
+W0719,5,119,מָשַׁל,משל,rule,verb,81,yes,no,,4910,core
+W0720,5,120,חָלָב,חלב,milk,noun,44,yes,yes,,2461,extended
+W0721,5,121,עִנָּה,ענה,afflict,verb,80,yes,no,piel,6031 b,core
+W0722,5,122,אֹכֶל,אכל,food,noun,44,yes,yes,,400,extended
+W0723,5,123,מֶרְכָּבָה,רכב,chariot,noun,44,yes,yes,,4818,extended
+W0724,5,124,לוּחַ,,"tablet, board",noun,43,yes,yes,,3871,extended
+W0725,5,125,שְׁלֹשִׁים,,thirty,number,174,yes,no,,7970,extended
+W0726,5,126,בֵּיצָה,,egg,everyday,6,yes,yes,,1000,core
+W0727,5,127,הוֹרָה,ירה,teach; shoot,verb,79,yes,no,hifil; qal יָרָה = shoot,3384 b,core
+W0728,5,128,כִּנּוֹר,,harp (kinnor),noun,42,yes,yes,,3658,extended
+W0729,5,129,מָתְנַיִם,,"waist, hips",noun,47,yes,no,,4975,extended
+W0730,5,130,חָפֵץ,חפץ,want,verb,74,yes,no,,2654 a,core
+W0731,5,131,בְּרִיחַ,ברח,"bar, bolt",noun,41,yes,yes,,1280,extended
+W0732,5,132,בָּחוּר,בחר,young man,noun,46,yes,yes,,970,extended
+W0733,5,133,מָאַס,מאס,reject,verb,74,yes,no,,3988 a,core
+W0734,5,134,חֲמִשִּׁים,,fifty,number,163,yes,no,,2572,extended
+W0735,5,135,צֵל,,"shadow, shade",noun,49,yes,yes,,6738,extended
+W0736,5,136,נִפְלָא,פלא,be wonderful,verb,71,yes,no,nifal,6381,core
+W0737,5,137,קָצִיר,,harvest,noun,49,yes,yes,,7105 a,extended
+W0738,5,138,עֹל,,yoke,noun,40,yes,yes,,5923,extended
+W0739,5,139,מֶלַח,,salt,everyday,28,yes,yes,,4417,core
+W0740,5,140,עָרַךְ,ערך,arrange,verb,70,yes,no,,6186 a,core
+W0741,5,141,שֶׂה,,"lamb, sheep",noun,47,yes,yes,,7716,extended
+W0742,5,142,לָן,לון,stay the night,verb,69,yes,no,,3885 a,core
+W0743,5,143,נָגִיד,נגד,"leader, ruler",noun,44,yes,yes,,5057,extended
+W0744,5,144,מַשָּׂא,נשא,"load, burden",noun,38,yes,yes,,4853 a,extended
+W0745,5,145,שָׁבַת,שבת,"rest, stop",verb,69,yes,no,,7673 a,core
+W0746,5,146,תִּירוֹשׁ,,new wine,noun,38,no,no,,8492,extended
+W0747,5,147,טַף,,little children,noun,42,no,yes,,2945,extended
+W0748,5,148,יָתוֹם,,orphan,noun,42,yes,no,,3490,extended
+W0749,5,149,רָפָא,רפא,heal,verb,67,yes,no,,7495,core
+W0750,5,150,אֱנוֹשׁ,,"man, human",noun,42,yes,yes,,582,extended
+W0751,6,1,שׁוּעָל,,fox,everyday,7,yes,yes,,7776,core
+W0752,6,2,אַרְבָּעִים,,forty,number,135,yes,no,,705,extended
+W0753,6,3,נִצַּח,נצח,lead; win,verb,65,yes,no,piel; לַמְנַצֵּחַ,5329,core
+W0754,6,4,מִבְצָר,,fortress,noun,37,yes,yes,,4013,extended
+W0755,6,5,צֵלָע,,rib; side,noun,41,yes,yes,,6763,extended
+W0756,6,6,הִשְׁכִּים,שכם,get up early,verb,65,yes,no,hifil,7925,core
+W0757,6,7,מָעוֹז,,stronghold,noun,36,yes,yes,,4581,extended
+W0758,6,8,אָרַר,ארר,curse,verb,63,no,no,,779,core
+W0759,6,9,צַוָּאר,צור,neck,noun,40,yes,yes,,6677 a,extended
+W0760,6,10,יָשָׁר,,straight; honest,adjective,119,yes,no,,3477,extended
+W0761,6,11,יָצַר,יצר,"form, shape",verb,62,yes,no,,3335,core
+W0762,6,12,תְּבוּאָה,בוא,"crop, produce",noun,42,yes,yes,,8393,extended
+W0763,6,13,הֵפִיץ,פוץ,scatter,verb,62,yes,no,hifil; nifal נָפוֹץ,6327 a,core
+W0764,6,14,אוֹפָן,,wheel,noun,35,yes,yes,,212,extended
+W0765,6,15,אוּלָם,אול,"hall, porch",noun,34,yes,yes,,197,extended
+W0766,6,16,הִשְׂכִּיל,שכל,be wise; succeed,verb,62,yes,no,hifil,7919 a,core
+W0767,6,17,קָדוֹשׁ,קדש,holy,adjective,118,yes,no,,6918,extended
+W0768,6,18,דָּגָן,,grain,noun,40,yes,yes,,1715,extended
+W0769,6,19,נָצַר,נצר,guard,verb,61,yes,no,,5341,core
+W0770,6,20,גְּדוּד,,"troop, band",noun,33,yes,yes,,1416,extended
+W0771,6,21,עוֹרֵב,,raven,everyday,10,yes,yes,,6158,core
+W0772,6,22,תַּם,תמם,be finished,verb,61,yes,no,,8552,core
+W0773,6,23,תָּמִים,תמם,"whole, perfect",adjective,91,yes,no,,8549,extended
+W0774,6,24,לְבוּשׁ,לבש,clothing,noun,33,yes,yes,,3830,extended
+W0775,6,25,הוֹכִיחַ,יכח,rebuke; prove,verb,59,yes,no,hifil,3198,core
+W0776,6,26,חֵיק,,"lap, bosom",noun,37,yes,no,,2436,extended
+W0777,6,27,שְׁלִישִׁי,שלש,third,adjective,108,yes,no,,7992,extended
+W0778,6,28,נָחַל,נחל,inherit,verb,59,no,no,,5157,core
+W0779,6,29,שֹׁעֵר,שער,gatekeeper,noun,37,yes,yes,,7778,extended
+W0780,6,30,שְׂעֹרָה,שער,barley,noun,34,yes,yes,,8184,extended
+W0781,6,31,שֵׂעָר,שער,hair,noun,28,yes,yes,,8181,extended
+W0782,6,32,עֵדֶר,,"flock, herd",noun,39,yes,yes,,5739,extended
+W0783,6,33,פָּדָה,פדה,"redeem, ransom",verb,59,yes,no,,6299,core
+W0784,6,34,תְּאֵנָה,,fig,noun,39,yes,yes,,8384,extended
+W0785,6,35,שְׁבִיעִי,שבע,seventh,adjective,98,yes,no,,7637,extended
+W0786,6,36,חָדַל,חדל,stop,verb,58,yes,no,,2308,core
+W0787,6,37,תּוֹלֵעָה,,worm,noun,39,yes,yes,,8438 b,extended
+W0788,6,38,רָחַק,רחק,be far,verb,58,yes,no,,7368,core
+W0789,6,39,חָרָשׁ,חרש,craftsman,noun,36,yes,yes,,2796,extended
+W0790,6,40,רָצָה,רצה,want; accept,verb,57,yes,no,,7521,core
+W0791,6,41,לְאֹם,,nation,noun,36,yes,no,,3816,extended
+W0792,6,42,עַכְבָּר,,mouse,everyday,6,yes,yes,,5909,core
+W0793,6,43,טָהוֹר,טהר,pure,adjective,93,yes,no,,2889,extended
+W0794,6,44,אַרְמוֹן,,"palace, fortress",noun,32,yes,yes,,759,extended
+W0795,6,45,שָׁדַד,שדד,"rob, ruin",verb,57,yes,no,,7703,core
+W0796,6,46,זַיִת,,olive,noun,38,yes,yes,,2132,extended
+W0797,6,47,פָּעַל,פעל,"do, act",verb,56,yes,no,,6466,core
+W0798,6,48,מַלְכָּה,מלך,queen,noun,35,yes,no,picture rules: boys and men only,4436,extended
+W0799,6,49,הִצְלִיחַ,צלח,succeed,verb,55,yes,no,hifil,6743 b,core
+W0800,6,50,גֹּרֶן,,threshing floor,noun,37,yes,yes,,1637,extended
+W0801,6,51,שִׁבְעִים,,seventy,number,91,yes,no,,7657,extended
+W0802,6,52,צָעַק,צעק,"shout, cry out",verb,55,yes,yes,,6817,extended
+W0803,6,53,יָרֵךְ,,thigh,noun,34,yes,yes,,3409,extended
+W0804,6,54,דָּבַק,דבק,"stick, cling",verb,54,yes,yes,,1692,extended
+W0805,6,55,כַּלָּה,,bride; daughter-in-law,noun,34,yes,no,picture rules: boys and men only,3618,extended
+W0806,6,56,אִי,אוה,island,noun,36,yes,yes,,339,extended
+W0807,6,57,בָּקַע,בקע,split,verb,51,yes,yes,,1234,extended
+W0808,6,58,תֵּבֵל,,world,noun,36,yes,no,,8398,extended
+W0809,6,59,יָצַק,יצק,pour,verb,51,yes,yes,,3332,extended
+W0810,6,60,תְּהוֹם,,the deep,noun,36,yes,yes,,8415,extended
+W0811,6,61,צְפַרְדֵּעַ,,frog,everyday,13,yes,yes,,6854,core
+W0812,6,62,כִּבֵּס,כבס,wash (clothes),verb,51,yes,yes,piel,3526,extended
+W0813,6,63,מַאֲכָל,אכל,food,noun,30,yes,yes,,3978,extended
+W0814,6,64,טָמֵא,טמא,impure,adjective,88,yes,no,,2931,extended
+W0815,6,65,מָדַד,מדד,measure,verb,51,yes,yes,,4058,extended
+W0816,6,66,עֹרֶף,,back of neck,noun,33,yes,no,,6203,extended
+W0817,6,67,גֶּשֶׁם,,rain,noun,35,yes,yes,,1653,extended
+W0818,6,68,תָּעָה,תעה,"wander, get lost",verb,50,yes,yes,,8582,extended
+W0819,6,69,עֵגֶל,עגל,calf,noun,35,yes,yes,,5695,extended
+W0820,6,70,עֲגָלָה,עגל,wagon,noun,25,yes,yes,,5699,extended
+W0821,6,71,בָּלַע,בלע,swallow,verb,49,yes,yes,,1104,extended
+W0822,6,72,בֶּשֶׂם,,"spice, perfume",noun,29,yes,yes,,1314,extended
+W0823,6,73,זָכָר,זכר,male,adjective,82,yes,no,,2145,extended
+W0824,6,74,פָּרַץ,פרץ,break through,verb,49,yes,yes,,6555,extended
+W0825,6,75,חֲצֹצְרָה,חצר,trumpet,noun,29,yes,yes,,2689,extended
+W0826,6,76,הִתְיַצֵּב,יצב,stand firm,verb,48,yes,yes,hitpael,3320,extended
+W0827,6,77,כֻּתֹּנֶת,,"tunic, shirt",noun,29,yes,yes,,3801,extended
+W0828,6,78,סָמַךְ,סמך,lean; rely on,verb,48,yes,yes,,5564,extended
+W0829,6,79,פִּנָּה,,corner,noun,29,yes,yes,,6438,extended
+W0830,6,80,דְּבוֹרָה,,bee,everyday,4,yes,yes,,1682,core
+W0831,6,81,זָר,,stranger,adjective,76,yes,no,,2114 a,extended
+W0832,6,82,קִרְיָה,,town,noun,29,yes,yes,,7151,extended
+W0833,6,83,עָצַר,עצר,"stop, hold back",verb,46,yes,yes,,6113,extended
+W0834,6,84,שִׂמְלָה,,garment,noun,29,yes,yes,modern שִׂמְלָה = dress,8071,extended
+W0835,6,85,הִקְשִׁיב,קשב,listen,verb,46,yes,yes,hifil,7181,extended
+W0836,6,86,טַבָּח,,cook; guard,noun,32,yes,yes,,2876,extended
+W0837,6,87,זִמֵּר,זמר,sing,verb,45,yes,yes,piel,2167,extended
+W0838,6,88,עָנִי,ענה,poor,adjective,76,yes,no,,6041,extended
+W0839,6,89,מֵעֶה,,insides,noun,32,yes,no,,4578,extended
+W0840,6,90,חָגַר,חגר,put on (a belt),verb,44,yes,yes,,2296,extended
+W0841,6,91,גַּל,,wave; heap,noun,34,yes,yes,,1530,extended
+W0842,6,92,קָשַׁר,קשר,tie; plot,verb,44,yes,yes,,7194,extended
+W0843,6,93,נָוֶה,,pasture; home,noun,34,yes,no,,5116 a,extended
+W0844,6,94,כְּסִיל,,fool,adjective,70,yes,no,,3684,extended
+W0845,6,95,הֵרִיעַ,רוע,shout,verb,44,yes,yes,hifil,7321,extended
+W0846,6,96,אָתוֹן,,donkey (female),noun,34,yes,yes,,860,extended
+W0847,6,97,הָרַס,הרס,tear down,verb,43,yes,yes,,2040,extended
+W0848,6,98,נְמָלָה,,ant,everyday,2,yes,yes,,5244,core
+W0849,6,99,אֶצְבַּע,,finger,noun,31,yes,yes,,676,extended
+W0850,6,100,פָּשַׁט,פשט,take off,verb,43,yes,yes,,6584,extended
+W0851,6,101,עֵשֶׂב,,"grass, plants",noun,33,yes,yes,,6212,extended
+W0852,6,102,אֶבְיוֹן,אבה,needy,adjective,61,yes,no,,34,extended
+W0853,6,103,אָבָה,אבה,be willing,verb,54,no,no,,14,extended
+W0854,6,104,הֵאִיר,אור,light up,verb,42,yes,yes,hifil,215,extended
+W0855,6,105,שֹׁרֶשׁ,,root,noun,33,yes,yes,,8328,extended
+W0856,6,106,פֶּסַח,פסח,Pesach,noun,49,yes,no,,6453,extended
+W0857,6,107,נָתַץ,נתץ,smash,verb,42,yes,yes,,5422,extended
+W0858,6,108,אֵפוֹד,,eifod (vest),noun,49,no,no,,646,extended
+W0859,6,109,אָרַב,ארב,ambush,verb,41,yes,yes,,693,extended
+W0860,6,110,שִׁשִּׁים,,sixty,number,59,yes,no,,8346,extended
+W0861,6,111,תְּכֵלֶת,,techeiles (blue),noun,49,yes,no,,8504,extended
+W0862,6,112,גָּנַב,גנב,steal,verb,40,yes,yes,,1589,extended
+W0863,6,113,מְסִלָּה,סלל,highway,noun,27,yes,yes,,4546,extended
+W0864,6,114,נָע,נוע,"move, wander",verb,40,yes,yes,,5128,extended
+W0865,6,115,מָחֳרָת,מחר,next day,noun,32,yes,no,,4283,extended
+W0866,6,116,לִקֵּט,לקט,collect,verb,37,yes,yes,piel,3950,extended
+W0867,6,117,עָב,,cloud,noun,32,yes,yes,,5645,extended
+W0868,6,118,גְּדִי,,young goat,everyday,16,yes,yes,,1423,core
+W0869,6,119,רְבִיעִי,רבע,fourth,adjective,55,yes,no,,7243,extended
+W0870,6,120,טַל,,dew,noun,31,yes,yes,,2919,extended
+W0871,6,121,כָּרַע,כרע,kneel,verb,36,yes,yes,,3766,extended
+W0872,6,122,כְּפִיר,כפר,young lion,noun,31,yes,yes,,3715 a,extended
+W0873,6,123,מָשַׁךְ,משך,pull,verb,36,yes,yes,,4900,extended
+W0874,6,124,אָשָׁם,,guilt; asham,noun,46,yes,no,,817,extended
+W0875,6,125,יָרֵא,ירא,fearing,adjective,54,yes,no,as in יְרֵא שָׁמַיִם,3373,extended
+W0876,6,126,שָׂחַק,שחק,laugh; play,verb,36,yes,yes,,7832,extended
+W0877,6,127,חִטָּה,,wheat,noun,30,yes,yes,,2406,extended
+W0878,6,128,צִפָּה,צפה,"overlay, coat",verb,47,yes,no,piel,6823,extended
+W0879,6,129,סַף,,doorstep,noun,25,yes,yes,,5592 b,extended
+W0880,6,130,בָּלַל,בלל,mix,verb,42,yes,no,,1101 a,extended
+W0881,6,131,דַּל,,"poor, weak",adjective,47,yes,no,,1800,extended
+W0882,6,132,פַּח,,trap,noun,25,yes,yes,,6341 a,extended
+W0883,6,133,פֶּחָה,,governor,noun,28,yes,no,,6346,extended
+W0884,6,134,הִכְעִיס,כעס,make angry,verb,54,yes,no,hifil; qal כָּעַס = be angry,3707,extended
+W0885,6,135,חֹרֶף,חרף,winter,everyday,7,yes,yes,,2779,core
+W0886,6,136,בָּרָא,ברא,create,verb,53,yes,no,,1254 a,extended
+W0887,6,137,יָתֵד,,"peg, stake",noun,24,yes,yes,,3489,extended
+W0888,6,138,חֲמִישִׁי,חמש,fifth,adjective,45,yes,no,,2549,extended
+W0889,6,139,רִנֵּן,רנן,sing for joy,verb,53,yes,no,piel,7442 b,extended
+W0890,6,140,נִיחֹחַ,נוח,pleasing (smell),noun,43,no,no,,5207,extended
+W0891,6,141,מְנוֹרָה,נור,menorah,noun,42,yes,yes,,4501,extended
+W0892,6,142,חָזָה,חזה,see (a vision),verb,51,yes,no,,2372,extended
+W0893,6,143,שָׁנִי,שנה,scarlet,noun,42,yes,no,,8144,extended
+W0894,6,144,הֶחֱרִים,חרם,destroy (cherem),verb,51,yes,no,hifil,2763 a,extended
+W0895,6,145,נָכְרִי,נכר,foreign; foreigner,adjective,45,yes,no,,5237,extended
+W0896,6,146,סוּף,,reeds (Yam Suf),noun,28,yes,yes,,5488,extended
+W0897,6,147,חַת,חתת,be dismayed,verb,51,no,no,,2865,extended
+W0898,6,148,שִׁטָּה,,acacia (wood),noun,28,yes,yes,,7848,extended
+W0899,6,149,הִדִּיחַ,נדח,drive away,verb,51,yes,no,hifil,5080,extended
+W0900,6,150,אֵיפָה,,eifah (measure),noun,40,no,no,,374,extended
+W0901,7,1,צָהֳרַיִם,,noon,everyday,23,yes,no,lemma form צֹהַר,6672 a,core
+W0902,7,2,נָקִי,נקה,clean; innocent,adjective,41,yes,no,,5355 a,extended
+W0903,7,3,נִקָּה,נקה,"clear, acquit",verb,44,yes,no,piel,5352,extended
+W0904,7,4,בֶּרֶךְ,ברך,knee,noun,25,yes,yes,,1290,extended
+W0905,7,5,הִשִּׂיג,נשג,"reach, overtake",verb,50,yes,no,hifil,5381,extended
+W0906,7,6,נָגַף,נגף,strike,verb,49,no,no,,5062,extended
+W0907,7,7,שְׁמֹנִים,,eighty,number,38,yes,no,,8084,extended
+W0908,7,8,מָשִׁיחַ,משח,anointed (Moshiach),noun,39,yes,no,,4899,extended
+W0909,7,9,בָּגַד,בגד,betray,verb,49,yes,no,,898,extended
+W0910,7,10,יָקָר,,"precious, dear",adjective,35,yes,no,modern = expensive,3368,extended
+W0911,7,11,קַיִץ,,summer,everyday,20,yes,yes,,7019,core
+W0912,7,12,פָּרָה,פרר,cow,noun,26,yes,yes,,6510,extended
+W0913,7,13,הֵפֵר,פרר,break (a promise),verb,47,yes,no,hifil,6565 a,extended
+W0914,7,14,גֵּרֵשׁ,גרש,drive out,verb,47,yes,no,piel,1644,extended
+W0915,7,15,חָסִיד,חסד,"pious, kind",adjective,32,yes,no,,2623,extended
+W0916,7,16,הֶחֱרִישׁ,חרש,be silent,verb,47,yes,no,hifil,2790 b,extended
+W0917,7,17,אַרְגָּמָן,,purple,noun,38,yes,no,,713,extended
+W0918,7,18,פְּנִימִי,פנה,inner,adjective,32,yes,no,,6442,extended
+W0919,7,19,עֵט,,pen,everyday,4,yes,yes,,5842,core
+W0920,7,20,סָלַח,סלח,forgive,verb,47,yes,no,,5545,extended
+W0921,7,21,עָצוּם,עצם,"mighty, huge",adjective,31,yes,no,,6099,extended
+W0922,7,22,עָשָׁן,,smoke,noun,25,yes,yes,,6227,extended
+W0923,7,23,עֲשִׂירִי,עשר,tenth,adjective,29,yes,no,,6224,extended
+W0924,7,24,עָשִׁיר,עשר,rich,adjective,23,yes,no,,6223,extended
+W0925,7,25,עִשָּׂרוֹן,עשר,tenth measure,noun,33,no,no,,6241,extended
+W0926,7,26,מַעֲשֵׂר,עשר,maaser (tithe),noun,32,yes,no,,4643,extended
+W0927,7,27,רִחַם,רחם,have mercy,verb,47,yes,no,piel,7355,extended
+W0928,7,28,דֶּגֶל,,flag,everyday,14,yes,yes,,1714,core
+W0929,7,29,דִּמְעָה,,tear (crying),noun,23,yes,yes,,1832,extended
+W0930,7,30,שִׁשִּׁי,שדש,sixth,adjective,28,yes,no,,8345,extended
+W0931,7,31,רָצַח,רצח,murder,verb,47,yes,no,,7523,extended
+W0932,7,32,טֻמְאָה,טמא,impurity,noun,36,yes,no,,2932,extended
+W0933,7,33,שְׁמִינִי,שמן,eighth,adjective,28,yes,no,,8066,extended
+W0934,7,34,שָׁבָה,שבה,take captive,verb,47,no,no,,7617,extended
+W0935,7,35,שְׁבִי,שבה,captivity,noun,47,yes,no,,7628 a,extended
+W0936,7,36,מַטְמוֹן,,hidden treasure,everyday,5,yes,yes,,4301,core
+W0937,7,37,שָׁלֵם,שלם,"whole, complete",adjective,28,yes,no,,8003,extended
+W0938,7,38,פָּגַע,פגע,meet; hit,verb,46,yes,no,,6293,extended
+W0939,7,39,תְּרוּעָה,רוע,trumpet blast,noun,36,yes,no,,8643,extended
+W0940,7,40,אַדִּיר,,mighty,adjective,27,yes,no,,117,extended
+W0941,7,41,קִוָּה,קוה,hope,verb,46,yes,no,piel,6960 a,extended
+W0942,7,42,צָרַעַת,,tzaraas,noun,35,no,no,,6883,extended
+W0943,7,43,חִידָה,,riddle,everyday,17,yes,no,,2420,core
+W0944,7,44,רָפָה,רפה,weaken; let go,verb,46,yes,no,,7503,extended
+W0945,7,45,אֱוִיל,אול,foolish,adjective,26,yes,no,,191,extended
+W0946,7,46,מַעְיָן,עין,spring (water),noun,23,yes,yes,,4599,extended
+W0947,7,47,מָרָה,מרה,rebel,verb,45,no,no,,4784,extended
+W0948,7,48,עִוֵּר,עור,blind,adjective,26,yes,no,,5787,extended
+W0949,7,49,גִּיל,גיל,rejoice,verb,44,yes,no,Tanach uses future יָגִיל,1523,extended
+W0950,7,50,כַּדּוּר,,ball,everyday,1,yes,yes,once in Tanach (Yeshayahu 22:18),,core
+W0951,7,51,חִיצוֹן,חוץ,outer,adjective,25,yes,no,,2435,extended
+W0952,7,52,עַז,עזז,"strong, fierce",adjective,24,yes,no,,5794,extended
+W0953,7,53,מִזְרָק,,bowl,noun,32,yes,yes,,4219,extended
+W0954,7,54,יִסֵּר,יסר,discipline,verb,43,yes,no,piel,3256,extended
+W0955,7,55,שָׁעוֹן,,"clock, watch",everyday,,yes,yes,modern,,core
+W0956,7,56,עֶלְיוֹן,עלה,"upper, high",adjective,23,yes,no,the Divine title use (Strong's 5945 b) is left out,5945 a,extended
+W0957,7,57,בָּזָה,בזה,despise,verb,43,yes,no,,959,extended
+W0958,7,58,בָּזַז,בזז,loot,verb,43,yes,no,,962,extended
+W0959,7,59,סֻכָּה,,"sukkah, hut",noun,31,yes,yes,,5521,extended
+W0960,7,60,תִּשְׁעִים,,ninety,number,20,yes,no,,8673,extended
+W0961,7,61,גֶּשֶׁר,,bridge,everyday,,yes,yes,modern,,core
+W0962,7,62,זָב,זוב,flow,verb,42,yes,no,,2100,extended
+W0963,7,63,עָנָו,ענה,humble,adjective,20,yes,no,,6035,extended
+W0964,7,64,יָסַד,יסד,"found, lay down",verb,42,yes,no,,3245,extended
+W0965,7,65,מִשְׁקָל,שקל,weight,noun,49,yes,no,,4948,extended
+W0966,7,66,שָׁכֵן,שכן,neighbor,adjective,20,yes,yes,,7934,extended
+W0967,7,67,הִכִּיר,נכר,recognize,verb,42,yes,no,hifil,5234 a,extended
+W0968,7,68,רַכֶּבֶת,,train,everyday,,yes,yes,modern,,core
+W0969,7,69,אֱמוּנָה,אמן,"faith, trust",noun,49,yes,no,,530,extended
+W0970,7,70,חָסֵר,,lacking,adjective,19,yes,no,,2638,extended
+W0971,7,71,הִבְדִּיל,בדל,separate,verb,42,yes,no,hifil,914,extended
+W0972,7,72,אֵמֶר,אמר,"saying, word",noun,49,yes,no,,561,extended
+W0973,7,73,הֶאֱזִין,אזן,listen,verb,41,yes,no,hifil,238,extended
+W0974,7,74,שָׁפָל,,low,adjective,19,yes,no,,8217,extended
+W0975,7,75,מְכוֹנִית,,car,everyday,,yes,yes,modern,,core
+W0976,7,76,חָמַל,חמל,"pity, spare",verb,41,yes,no,,2550,extended
+W0977,7,77,תַּחְתִּי,,"lower, bottom",adjective,19,yes,no,,8482,extended
+W0978,7,78,עָבוּר,עבר,for the sake of,noun,49,yes,no,mostly בַּעֲבוּר,5668,extended
+W0979,7,79,מֵאֵן,מאן,refuse,verb,41,yes,no,piel,3985,extended
+W0980,7,80,תְּשִׁיעִי,,ninth,adjective,18,yes,no,,8671,extended
+W0981,7,81,פַּחַד,,"fear, terror",noun,49,yes,no,,6343,extended
+W0982,7,82,מָטוֹס,,airplane,everyday,,yes,yes,modern,,core
+W0983,7,83,אָמֵץ,אמץ,be brave,verb,41,yes,no,as in חֲזַק וֶאֱמָץ,553,extended
+W0984,7,84,נָבָל,נבל,scoundrel,adjective,18,yes,no,,5036,extended
+W0985,7,85,נְבֵלָה,נבל,carcass,noun,48,yes,no,,5038,extended
+W0986,7,86,פָּשַׁע,פשע,rebel; sin,verb,41,yes,no,,6586,extended
+W0987,7,87,מַכָּה,נכה,"blow, wound",noun,48,yes,no,,4347,extended
+W0988,7,88,חָפְשִׁי,,free,adjective,17,yes,no,,2670,extended
+W0989,7,89,צָדֵק,צדק,be right,verb,41,yes,no,modern צָדַק,6663,extended
+W0990,7,90,טֶלֶפוֹן,,telephone,everyday,,yes,yes,modern,,core
+W0991,7,91,אָרֵךְ,ארך,"long, slow",adjective,15,yes,no,as in אֶרֶךְ אַפַּיִם,750,extended
+W0992,7,92,רָגַז,רגז,tremble; get upset,verb,41,yes,no,,7264,extended
+W0993,7,93,דַּק,,thin,adjective,14,yes,no,,1851,extended
+W0994,7,94,שָׁקַט,שקט,be quiet,verb,41,yes,no,,8252,extended
+W0995,7,95,תִּיק,,"bag, schoolbag",everyday,,yes,yes,modern,,core
+W0996,7,96,עָצֵל,,lazy,adjective,14,yes,no,,6102,extended
+W0997,7,97,יִחֵל,יחל,"wait, hope",verb,40,yes,no,piel,3176,extended
+W0998,7,98,נְעוּרִים,נער,youth,noun,46,yes,no,,5271 a,extended
+W0999,7,99,פִּסֵּחַ,פסח,lame,adjective,13,yes,no,,6455,extended
+W1000,7,100,נָטַשׁ,נטש,abandon,verb,40,yes,no,,5203,extended
