@@ -13,10 +13,14 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 7 | Book 6, The King Who Chose (Grade 7) | not started |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | not started |
 | 9 | Art and design | not started |
-| 10 | Checker, teacher guide, tests | not started |
+| 10 | Checker, teacher guide, tests | Checker ready: `python3 tools/check.py books/book-N/chNN.md` (one chapter) or `--book N` (whole book + comebacks). Word checks switch on when `words/core.csv` lands. Next: teacher guide. |
 
 ## Notes from account 1
 - 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
 
+## Checker is ready (writers, read this)
+Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines must be fixed; NOTE lines are for you to look at. It checks: front matter, length, longest sentence, every Hebrew word is on the list at your level and already taught, nekudos, the first 3 uses in the book glossed "(meaning)" and later ones not, new_words taught here first, Notebook (5 words max), Code corner, Pictures, and the Divine Name (hard stop). `--book N` also checks comebacks (1, 3, 7, 15, 30 chapters later, +/-1).
+
 ## Problems found by the checker
-(none yet)
+### Book 1
+- Ch 1 (sample): 3 sentences over the 12-word limit: "Every Thursday night, Zeidy learned with Kivi at the long table by the window." (14), "It was full of torn old pages that were too holy to throw away." (14), "A long scar ran across the back of it, white and jagged, like a lightning bolt." (16). Length 827 words: fine.
