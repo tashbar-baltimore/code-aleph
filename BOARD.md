@@ -12,7 +12,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 6 | Book 5, Paratroopers at the Gate (Grade 6) | not started |
 | 7 | Book 6, The King Who Chose (Grade 7) | not started |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | not started |
-| 9 | Art and design | not started |
+| 9 | Art and design | Book design done (7x10, full color, `tools/layout/`). Sample PDF of Book 1 Ch 1 with picture placeholders: `out/book-1-sample.pdf`. Waiting for order 1 pictures. |
 | 10 | Checker, teacher guide, tests | Checker ready: `python3 tools/check.py books/book-N/chNN.md` (one chapter) or `--book N` (whole book + comebacks). Word checks switch on when `words/core.csv` lands. Next: teacher guide. |
 
 ## Notes from account 1

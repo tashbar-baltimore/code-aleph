@@ -1,0 +1,154 @@
+/* Code Aleph book design. Trim 7 x 10 in, full color. --bleed and --body-pt are set by build.js. */
+
+@font-face { font-family: Literata; src: url('fonts/literata-latin-400-normal.woff2'); font-weight: 400; }
+@font-face { font-family: Literata; src: url('fonts/literata-latin-700-normal.woff2'); font-weight: 700; }
+@font-face { font-family: Literata; src: url('fonts/literata-latin-400-italic.woff2'); font-weight: 400; font-style: italic; }
+@font-face { font-family: Literata; src: url('fonts/literata-latin-700-italic.woff2'); font-weight: 700; font-style: italic; }
+@font-face { font-family: 'Noto Serif Hebrew'; src: url('fonts/noto-serif-hebrew-hebrew-400-normal.woff2'); font-weight: 400; }
+@font-face { font-family: 'Noto Serif Hebrew'; src: url('fonts/noto-serif-hebrew-hebrew-700-normal.woff2'); font-weight: 700; }
+@font-face { font-family: 'Alfa Slab One'; src: url('fonts/alfa-slab-one-latin-400-normal.woff2'); }
+@font-face { font-family: 'Patrick Hand'; src: url('fonts/patrick-hand-latin-400-normal.woff2'); }
+
+:root {
+  --navy: #1b2a4a;
+  --ink: #1f1d1a;
+  --red: #b3261e;      /* Kivi's scarf */
+  --gold: #c9971c;
+  --gold-hi: #f3cf63;
+  --paper: #fffdf7;
+  --note: #fbf4dc;
+  --rule: #9fb8d6;
+  --muted: #6b6457;
+}
+
+/* ---------- pages ---------- */
+@page {
+  size: calc(7in + 2 * var(--bleed)) calc(10in + 2 * var(--bleed));
+  margin: calc(0.8in + var(--bleed)) calc(0.7in + var(--bleed)) calc(0.85in + var(--bleed)) calc(0.85in + var(--bleed));
+  @top-left, @top-right, @bottom-left, @bottom-right {
+    font: 700 8.5pt Literata, serif; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase;
+  }
+}
+@page :left {
+  margin-left: calc(0.7in + var(--bleed)); margin-right: calc(0.85in + var(--bleed));
+  @bottom-left { content: counter(page); font: 11pt 'Alfa Slab One', serif; color: var(--navy); letter-spacing: 0; }
+}
+@page :right {
+  @top-right { content: "Code Aleph"; }
+  @bottom-right { content: counter(page); font: 11pt 'Alfa Slab One', serif; color: var(--navy); letter-spacing: 0; }
+}
+@page { background: var(--paper); }
+@page full { margin: 0; @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-right { content: none } }
+@page plain { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-right { content: none } }
+
+html, body { margin: 0; padding: 0; }
+body { background: var(--paper); color: var(--ink); font-family: Literata, Georgia, serif; font-size: var(--body-pt); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* ---------- title page ---------- */
+.title-page { page: plain; height: 8.3in; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--navy); }
+.tp-series { font: 30pt 'Alfa Slab One', serif; letter-spacing: 0.04em; }
+.tp-aleph { font: 700 96pt 'Noto Serif Hebrew', serif; color: var(--gold); line-height: 1.1; margin: 0.15in 0; }
+.tp-book { font: 700 12pt Literata, serif; letter-spacing: 0.3em; text-transform: uppercase; color: var(--red); }
+.tp-title { font: 26pt 'Alfa Slab One', serif; margin: 0.1in 0 0.6in; font-weight: 400; }
+.tp-pub { font: italic 13pt Literata, serif; color: var(--muted); }
+.tp-sample { margin-top: 0.9in; font: 9pt Literata, serif; color: var(--muted); border: 1px dashed var(--muted); padding: 4pt 10pt; border-radius: 4pt; }
+
+/* ---------- chapter opener ---------- */
+.spread-left, .spread-right, .opener-page {
+  page: full; position: relative; overflow: hidden;
+  width: calc(7in + 2 * var(--bleed)); height: calc(10in + 2 * var(--bleed));
+}
+.spread-left { break-before: left; }
+.spread-right, .opener-page { break-before: page; }
+.opener-page { break-before: right; }
+.pic { position: relative; background-size: cover; background-position: center; container-type: inline-size; overflow: hidden; }
+.pic.half, .pic.full { position: absolute; inset: 0; }
+.pic.half { background-size: 200% 100%; }
+.pic.half.left { background-position: left center; }
+.pic.half.right { background-position: right center; }
+
+.opener-title {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6in calc(0.7in + var(--bleed)) calc(0.75in + var(--bleed)) 0.6in;
+  background: linear-gradient(to bottom, transparent, rgba(8, 12, 28, 0.88) 55%);
+  color: #fff; text-align: right;
+}
+.ch-num { font: 700 13pt Literata, serif; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold-hi); }
+.opener-title h1 { font: 46pt/1.02 'Alfa Slab One', serif; font-weight: 400; margin: 6pt 0 0; text-shadow: 0 3pt 12pt rgba(0,0,0,0.6); }
+
+/* placeholder until the picture arrives */
+.pic.placeholder {
+  background:
+    repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 14px, transparent 14px 28px),
+    radial-gradient(ellipse at 60% 35%, #3a4f7a, #121a2e 70%);
+  outline: 1.5pt dashed rgba(255,255,255,0.45); outline-offset: -10pt;
+}
+.pic.half.placeholder { background-size: 200% 100%; }
+.ph-label { position: absolute; top: 1in; left: 0.8in; right: 0.8in; color: rgba(255,255,255,0.85); font: 10pt/1.4 Literata, serif; }
+.ph-label b { font: 13pt 'Alfa Slab One', serif; font-weight: 400; letter-spacing: 0.15em; color: var(--gold-hi); }
+.ph-label small { font-size: 9pt; color: rgba(255,255,255,0.7); }
+.pic.half.right .ph-label { display: none; }
+.pic.inline .ph-label { top: auto; bottom: 7%; left: 8%; right: 8%; text-align: center; }
+
+/* a letter the designer sets into a picture (pictures never contain letters) */
+.set-letter {
+  position: absolute; transform: translate(-50%, -50%); line-height: 1;
+  font-family: 'Noto Serif Hebrew', serif; font-weight: 700;
+  background: linear-gradient(160deg, #fff4c2, var(--gold-hi) 35%, var(--gold) 65%, #8a6410);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 6pt rgba(243, 207, 99, 0.55));
+}
+
+/* ---------- story ---------- */
+.story { break-before: page; }
+.story p { margin: 0 0 0.62em; line-height: 1.62; hyphens: none; orphans: 2; widows: 2; }
+.story p.first::first-letter {
+  float: left; font: 4.1em/0.82 'Alfa Slab One', serif; color: var(--red); margin: 0.06em 0.08em 0 0;
+}
+.story em { font-style: italic; }
+.he { font-family: 'Noto Serif Hebrew', serif; font-weight: 700; font-size: 1.2em; color: var(--navy); line-height: 1; unicode-bidi: isolate; }
+.pair { white-space: nowrap; }
+.gloss { font-style: italic; font-size: 0.86em; color: var(--muted); }
+.big-letter { text-align: center; font: 700 64pt/1.2 'Noto Serif Hebrew', serif; color: var(--gold); margin: 0.1in 0 !important; }
+
+.pic.inline { width: 100%; aspect-ratio: 3 / 2; margin: 0.15in 0 0.22in; border-radius: 6pt; break-inside: avoid; }
+.pic.inline.square { width: 82%; aspect-ratio: 1; margin-left: auto; margin-right: auto; }
+.pic.inline.placeholder { outline-offset: -8pt; }
+
+.end-mark { text-align: center; color: var(--gold); letter-spacing: 0.6em; margin-top: 0.2in; font-size: 11pt; }
+
+/* ---------- Keeper Notebook ---------- */
+.back-matter { break-before: page; }
+.notebook {
+  position: relative; transform: rotate(-1.2deg); margin: 0.1in 0.05in 0.35in;
+  background:
+    linear-gradient(to right, transparent 0.62in, rgba(179, 38, 30, 0.55) 0.62in 0.64in, transparent 0.64in),
+    repeating-linear-gradient(to bottom, var(--note) 0 0.37in, var(--rule) 0.37in 0.38in);
+  background-color: var(--note);
+  padding: 0.5in 0.45in 0.4in 0.85in;
+  clip-path: var(--torn);
+  filter: drop-shadow(0 3pt 5pt rgba(0,0,0,0.25));
+}
+.nb-head { font: 25pt 'Patrick Hand', cursive; color: var(--navy); line-height: 1; }
+.nb-sub { font: italic 9pt Literata, serif; color: var(--muted); margin: 4pt 0 10pt; }
+.nb-row { display: flex; align-items: center; justify-content: space-between; height: 0.76in; border-bottom: 1.5pt dotted rgba(27, 42, 74, 0.3); }
+.nb-row:last-child { border-bottom: none; }
+.nb-he { font: 700 30pt/1.4 'Noto Serif Hebrew', serif; color: var(--navy); }
+.nb-mean { display: inline-block; transform: rotate(180deg); font: 22pt 'Patrick Hand', cursive; color: var(--red); min-width: 1.6in; text-align: left; }
+
+.qr-row { display: flex; align-items: center; gap: 0.2in; margin: 0 0 0.3in 0.1in; }
+.qr-box { width: 0.85in; height: 0.85in; flex: none; border: 1.5pt dashed var(--navy); border-radius: 4pt; display: flex; flex-direction: column; align-items: center; justify-content: center; font: 13pt 'Alfa Slab One', serif; color: var(--navy); line-height: 1.1; text-align: center; }
+.qr-box small { font: 8pt Literata, serif; }
+.qr-text { font-size: 10.5pt; line-height: 1.45; color: var(--ink); }
+
+/* ---------- Code Corner ---------- */
+.code-corner {
+  position: relative; border: 3pt solid var(--navy); border-radius: 8pt; padding: 0.32in 0.3in 0.2in;
+  background: repeating-linear-gradient(45deg, #fff8e1 0 10px, #fdf1cc 10px 20px);
+  margin-top: 0.2in; break-inside: avoid;
+}
+.cc-tab {
+  position: absolute; top: -0.19in; left: 0.25in; background: var(--navy); color: var(--gold-hi);
+  font: 12pt 'Alfa Slab One', serif; letter-spacing: 0.08em; padding: 3pt 12pt 3pt 9pt; border-radius: 5pt;
+  display: flex; align-items: center; gap: 5pt; text-transform: uppercase;
+}
+.code-corner p { margin: 0 0 0.5em; line-height: 1.55; font-size: 0.92em; }
