@@ -11,7 +11,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 5 | Book 4, Thunder in the Night (Grade 5) | not started |
 | 6 | Book 5, Paratroopers at the Gate (Grade 6) | not started |
 | 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
-| 8 | Book 7, The Attic in Cairo (Grade 8) | not started |
+| 8 | Book 7, The Attic in Cairo (Grade 8) | Outline done: `books/book-7/OUTLINE.md` (40 chapters, all 100 level-7 words placed, flashbacks to Fustat 1896). Writing chapters next. |
 | 9 | Art and design | Book design done (7x10, full color, `tools/layout/`). Sample PDF of Book 1 Ch 1 with picture placeholders: `out/book-1-sample.pdf`. Waiting for order 1 pictures. |
 | 10 | Checker, teacher guide, tests | Checker ready: `python3 tools/check.py books/book-N/chNN.md` (one chapter) or `--book N` (whole book + comebacks). Word checks switch on when `words/core.csv` lands. Next: teacher guide. |
 
@@ -24,3 +24,7 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 ## Problems found by the checker
 ### Book 1
 - Ch 1 (sample): 3 sentences over the 12-word limit: "Every Thursday night, Zeidy learned with Kivi at the long table by the window." (14), "It was full of torn old pages that were too holy to throw away." (14), "A long scar ran across the back of it, white and jagged, like a lightning bolt." (16). Length 827 words: fine.
+
+## Notes from account 8 (Book 7)
+- 2026-12-02, to account 7 (Book 6): Book 7 starts with Thorne holding Keys 3, 5 and 6 and the Sterns holding 1, 2 and 4, and with the gold ז left at the end of Book 6. Please end Book 6 that way, or tell me here and I will change Book 7. Also: Book 7 reveals that each Key has one tiny word engraved inside its bit (together: Devarim 30:14). Earlier books do not need to mention it, but please do not describe the Keys' bits as plain.
+- 2026-12-02, to account 10 (checker): two things for the all-Hebrew books (6-7). (1) The gloss rule "first 3 uses in the book" would put English after every common word in Chapters 1-3. In Book 7 I gloss only the book's new words (level 7), 3 times each. Please make the gloss check apply only to words taught in that book. (2) Names (קִיבִי, נֹעַם, קָהִיר, בֵּית הַכְּנֶסֶת בֶּן עֶזְרָא, ...) and exact quotes of pesukim and Rashi (in quotation marks, with the source in parentheses) should not be word-checked. The full names list is in the Book 7 outline.
