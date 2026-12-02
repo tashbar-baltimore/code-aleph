@@ -4,13 +4,13 @@ Writer: account 8. Status: outline v1, 2026-12-02.
 
 ## The book in one breath
 
-Six years after the lights went out in Zeidy's shul, the old shul phone rings at 9:14 on a Thursday night. Mr. Julian Thorne, the Collector, unmasked at the end of Book 6, holds three Keys; the Sterns hold three; the seventh is in Cairo, and he has stolen Kivi's Keeper Notebook to read his way to it. In Cairo the boys and a new friend, Ezra Sasson, race Thorne and the Gray Coat to the Ben Ezra shul, where in 1896 a boy named Yosef (Zeidy's grandfather) hid Key 7 while the Geniza's pages were carried off to England. Everyone hunts in the famous attic. But the torn page says לֹא בַשָּׁמַיִם הִוא: the Key is not up, it is down, in the heart of the shul, in the water, in a box sealed with pitch like Moshe's basket. The seven Keys carry the seven words of Devarim 30:14, and the last lock opens only for a boy who can say them by heart. Thorne owns ninety thousand pages and cannot read one. Kivi can. The Library goes up to Yerushalayim, Kivi becomes a Keeper, and the series ends: the greatest treasure is a boy who can read it.
+Five years after the lights went out in Zeidy's shul, the old shul phone rings at 9:14 on a Thursday night of Chanukah. Mr. Julian Thorne, the Collector, unmasked in Book 6, holds two Keys; the Sterns hold four; the seventh is in Cairo, and he has stolen Kivi's Keeper Notebook to read his way to it. In Cairo the boys and a new friend, Ezra Sasson, race Thorne and the Gray Coat to the Ben Ezra shul, where in 1896 a boy named Yosef (Zeidy's grandfather) hid Key 7 while the Geniza's pages were carried off to England. Everyone hunts in the famous attic. But the torn page says לֹא בַשָּׁמַיִם הִוא: the Key is not up, it is down, in the heart of the shul, in the water, in a box sealed with pitch like Moshe's basket. The seven Keys carry the seven words of Devarim 30:14, and the last lock opens only for a boy who can say them by heart. Thorne owns ninety thousand pages and cannot read one. Kivi can. The Library goes up to Yerushalayim, Kivi reads from the Torah at his bar mitzvah and becomes a Keeper, and the series ends: the greatest treasure is a boy who can read it.
 
 ## Start state and end state
 
-- **Start (where Book 6 ends):** Thorne has shown his face and holds Keys 3, 5 and 6. The Sterns hold Keys 1, 2 and 4. Kivi is 14 and bar mitzvah. Book 6 ends with the gold ז (the series pattern: each book's last chapter leaves the next gold letter).
-- **End (the bible's end):** the stolen Keys won back, Thorne faced and taken by the police, the Hidden Library opened and brought up to Yerushalayim, Kivi sworn in as a Keeper. Last line: הָאוֹצָר הַגָּדוֹל מִכֹּל הוּא יֶלֶד שֶׁיּוֹדֵעַ לִקְרֹא אוֹתוֹ. (The greatest treasure is a boy who can read it.)
-- **Asked of Book 6 (account 7):** please end Book 6 with Thorne holding Keys 3, 5 and 6 (he takes Key 6 at the fortress when he shows his face), and with the gold ז. If Book 6 ends otherwise, I will change Chapters 1-3 and 17 to match.
+- **Start (where Book 6 ends, per books/book-6/OUTLINE.md):** Thorne, unmasked, escaped with Keys 3 and 5 and a photo of Uri's letter (the seventh Key is in Mitzrayim, "in the house of hidden pages"). The boys hold Keys 1, 2, 4 and 6. Baltimore, before Chanukah; Kivi is weeks from his bar mitzvah; a black card with a gold ז and Thorne's ring seal: "Cairo. Before your bar mitzvah." Zeidy: "Then we go to Cairo."
+- **End (the bible's end):** the stolen Keys won back, Thorne faced and taken by the police, the Hidden Library opened and brought up to Yerushalayim, Kivi bar mitzvah in Yerushalayim and sworn in as a Keeper. Last line: הָאוֹצָר הַגָּדוֹל מִכֹּל הוּא יֶלֶד שֶׁיּוֹדֵעַ לִקְרֹא אוֹתוֹ. (The greatest treasure is a boy who can read it.)
+- **Book 6 links used:** old Uri hid the king's letter and "the seventh secret" in the geniza of his shul in Mitzrayim (Book 6, Ch 38): that geniza is the Ben Ezra's, and Key 7 has waited there since. The page of seven gold letters with one missing (Book 6, Ch 37) is completed by the ז. Thorne's grudge (Zeidy's "not for sale, it is for learning") is the root of Ch 37.
 
 ## How it pays off the series
 
@@ -19,16 +19,16 @@ Six years after the lights went out in Zeidy's shul, the old shul phone rings at
 | Why the Keys open the Library: each Key carries one tiny word inside its bit; side by side, Keys 1-7 read Devarim 30:14: כִּי / קָרוֹב / אֵלֶיךָ / הַדָּבָר / מְאֹד / בְּפִיךָ / וּבִלְבָבְךָ. The last word, לַעֲשֹׂתוֹ ("to do it"), is not a Key: it is what the boy must do. Kivi, who notices tiny details, is the first to see the words. | 19, 23, 32-33 |
 | Where the Hidden Library is: under the Ben Ezra shul in Cairo, below the famous attic; and where it must go: Yerushalayim (Book 1's half-map of Yerushalayim + Yosef's half). | 26, 35, 38-40 |
 | Zeidy's "everything, almost" (Book 1, Ch 39): the family began in Cairo; his grandfather Yosef guarded Key 7. | 3, 5 |
-| Why Thorne wants the Library: his great-grandfather, a Cairo dealer, failed to buy Key 7's page in 1896; Thorne collects what he cannot read. The "Hebrew word he should not know" hint: his family's 130-year hunt. | 10, 19, 30, 37 |
+| Why Thorne wants the Library: Zeidy's "not for sale" (Book 6); and his great-grandfather, a Cairo dealer, failed to buy Key 7's page in 1896. Thorne knows many Hebrew words and cannot truly read: he collects what he cannot read. | 10, 19, 30, 37 |
 | The Gray Coat's scar: as a boy he pulled a burning sefer out of a fire his master set. He saves the Library at the end. | 16, 29, 34 |
 | The Keeper Notebook: stolen in Ch 1, taken back in Ch 21; full at the end, with a new empty one for the next boy. | 1, 21, 40 |
-| The gold letters: ז arrives in Ch 1; no ח follows, because the Keys are complete. | 1, 40 |
+| The gold letters: the ז completes Book 6's page of seven gold letters; no ח follows, because the Keys are complete. | 1, 3, 40 |
 | The Collector hints (ring with dark stone, leather and peppermint, he appears soon after a Key is found). | 4, 9, 18, 31 |
 
 ## Cast in Book 7
 
 The bible cast, plus:
-- **Ezra Sasson**, 14, the new friend: a Brooklyn boy of a Cairo Jewish family, here with his uncle. Knows the alleys, speaks Arabic, loyal but torn. Looks: thin, very dark eyes, short black hair, black kippah, white shirt with sleeves rolled up, a brown leather bag across his chest.
+- **Ezra Sasson**, 13, the new friend: a Brooklyn boy of a Cairo Jewish family, here with his uncle. Knows the alleys, speaks Arabic, loyal but torn. Looks: thin, very dark eyes, short black hair, black kippah, white shirt with sleeves rolled up, a brown leather bag across his chest.
 - **Uncle Nouri Sasson**, Ezra's uncle, a Cairo tour guide who takes Thorne's money and changes sides. Looks: gray mustache, round belly, straw hat, light blue shirt.
 - **Mr. Julian Thorne**, the Collector (bible). Looks for pictures: tall and slim, silver hair combed back, light linen suit, heavy silver ring with a dark stone.
 - **Flashback, Fustat 1896 (made up):** **Yosef**, 12, Zeidy's grandfather, son of the shamash's family (looks: like Kivi, thin, brown hair, a little cap, long striped robe); **his grandfather the old shamash**, a Keeper (white beard, turban-style hat, dark robe, a cane like Zeidy's); **Nissim**, 13, Yosef's best friend, Ezra's ancestor (taller, bare feet, torn shirt); **the dealer in the white suit**, Thorne's great-grandfather (a European in a white suit and hat, gold watch chain). The scholar from England and the Chief Rabbi of Cairo appear only from far away and do only what history says they did.
@@ -59,8 +59,8 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 
 ## Part 1: The Seventh Letter (Chapters 1-10)
 
-### 1. הַשָּׁעוֹן בְּבַּלְטִימוֹר / The Clock Says 9:14
-- **What happens:** Baltimore, a Thursday night in summer, Zeidy's shul. Kivi (14, bar mitzvah, half a Keeper) learns with Zeidy at the long table, as in Book 1. At 9:14 by the shul clock, the exact minute the lights died six years ago, the old shul phone rings. A quiet voice: Mr. Thorne. "I hold three Keys. You hold three. The seventh is in Cairo. Whoever reads it first wins." On the table, where nobody put it, a yellow torn page in a plastic sleeve with a gold ז on the sleeve.
+### 1. הַשָּׁעוֹן בְּבַלְטִימוֹר / The Clock Says 9:14
+- **What happens:** Baltimore, a Thursday night of Chanukah, a week after the gold ז came (end of Book 6). Kivi, a few weeks before his bar mitzvah, learns with Zeidy at the long table, as in Book 1, the menorah burning in the window. At 9:14 by the shul clock, the exact minute the lights died five years ago, the old shul phone rings. A quiet voice: Mr. Thorne. "I hold two Keys. You hold four. The seventh is in Cairo, in the house of hidden pages. Whoever reads it first wins." On the table, where nobody put it, a yellow torn page in a plastic sleeve, sealed with the print of Thorne's ring.
 - **Cliffhanger:** "And Kivi," says the voice, "look in your bag." The Keeper Notebook, with every word Kivi has learned since he was eight, is gone.
 - **New words:** טֶלֶפוֹן (telephone), שָׁעוֹן (clock, watch), תִּיק (bag, schoolbag)
 - **Review words:** none from this book yet | from Books 1-6: מַפְתֵּחַ, סוֹד, אוֹצָר, סֵפֶר, שֶׁלֶג, אוֹר
@@ -74,14 +74,14 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 - **Code / map / lock:** Shimmy's tracker gives the flight as a row of numbers; Kivi reads it as a date and a time.
 
 ### 3. הַסּוֹד הָאַחֲרוֹן שֶׁל זֵיידִי / Zeidy's Last Secret
-- **What happens:** Book 1 ended with Zeidy telling them "everything, almost." Now the almost: Zeidy's grandfather, Yosef, was a boy in Cairo in 1896, the son of the shamash of the Ben Ezra shul, and the guard of Key 7. Zeidy promised his grandfather never to go back down to Egypt (Devarim 17:16 is read and explained). "You will go for me." He gives Kivi the three Keys the family holds (Keys 1, 2 and 4).
+- **What happens:** Book 1 ended with Zeidy telling them "everything, almost." Now the almost: Zeidy's grandfather, Yosef, was a boy in Cairo in 1896, grandson of the shamash of the Ben Ezra shul, and the guard of Key 7, which old Uri (Book 6) hid in that geniza a thousand years ago. The Keepers never meant the Library to stay in Egypt (Devarim 17:16 is read: the road back to Mitzrayim is not our road home); one day it must go up. Zeidy will come to Cairo, but he is 86, and Kivi will carry the four Keys (1, 2, 4, 6).
 - **Cliffhanger:** Dod Eitan calls from Yerushalayim: Noam did not wait. He is already on a plane to Cairo, alone.
 - **New words:** נְעוּרִים (youth), מַטְמוֹן (hidden treasure), יָקָר (precious, dear)
 - **Review words:** מָטוֹס, מְכוֹנִית | from Books 1-6: שָׁמַר, נִשְׁבַּע, אֱמֶת, זָכַר, דּוֹר, מִצְוָה
 - **Code / map / lock:** The pasuk lock: Zeidy's old box opens only when Kivi says the missing end of Devarim 17:16.
 
-### 4. קָהִיר בַּקַּיִץ / Landing in Cairo
-- **What happens:** Kivi, Shimmy and Dod Eitan land in the heat. Noam is waiting at the gate with a boy their age: Ezra Sasson from Brooklyn, whose family were Cairo Jews for a thousand years and who is here with his uncle Nouri, a tour guide. Ezra knows every alley of Old Cairo. In the hotel lobby Kivi glimpses a tall man with a scar on his hand, and smells peppermint and old leather.
+### 4. קָהִיר / Landing in Cairo
+- **What happens:** Kivi, Shimmy, Zeidy and Dod Eitan land in the winter sun of Cairo. Noam is waiting at the gate with a boy their age: Ezra Sasson from Brooklyn, whose family were Cairo Jews for a thousand years and who is here with his uncle Nouri, a tour guide. Ezra knows every alley of Old Cairo. In the hotel lobby Kivi glimpses a tall man with a scar on his hand, and smells peppermint and old leather.
 - **Cliffhanger:** A page torn out of Kivi's own notebook slides under the hotel door. One word on it is circled, in red, in Kivi's own writing: מַפְתֵּחַ.
 - **New words:** קַיִץ (summer), הִכִּיר (recognize), שָׁכֵן (neighbor)
 - **Review words:** נְעוּרִים, מַטְמוֹן, יָקָר, טֶלֶפוֹן, שָׁעוֹן, תִּיק | from Books 1-6: מִבְצָר, מָעוֹז, נִצַּח, קָדוֹשׁ, הִשְׁכִּים, חָכָם
@@ -169,13 +169,13 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 
 ### 16. שֶׁבִי / Captive
 - **What happens:** Noam is held in a boat-house on the Nile. Grell speaks a few words of Hebrew to him, and looks at the scar on his own hand for a long time. Noam leaves a trail only Kivi can read.
-- **Cliffhanger:** Thorne's voice on the phone: "Noam for your three Keys. Tomorrow, at noon, on the bridge."
+- **Cliffhanger:** Thorne's voice on the phone: "Noam for your four Keys. Tomorrow, at noon, on the bridge."
 - **New words:** שָׁבָה (take captive), שְׁבִי (captivity)
 - **Review words:** נָקִי, נִקָּה, מָרָה, אֵמֶר, יָסַד, שָׁפָל, עָשִׁיר, בָּגַד, הֶחֱרִישׁ, טֶלֶפוֹן, שָׁעוֹן, תִּיק
 - **Code / map / lock:** Noam's trail: words scratched in a code from Book 2.
 
 ### 17. צָהֳרַיִם עַל הַגֶּשֶׁר / Noon on the Bridge
-- **What happens:** The exchange on a Nile bridge, cars and flags everywhere. Kivi will not lie and will not trade fake Keys; he gives the three Keys to save Noam, because a life comes first. Noam runs free.
+- **What happens:** The exchange on a Nile bridge, cars and flags everywhere. Kivi will not lie and will not trade fake Keys; he gives the four Keys to save Noam, because a life comes first. Noam runs free.
 - **Cliffhanger:** Thorne now holds six of the seven Keys. He smiles: "Now I need only one more thing. A reader."
 - **New words:** צָהֳרַיִם (noon), גֶּשֶׁר (bridge), דֶּגֶל (flag)
 - **Review words:** שָׁבָה, שְׁבִי, נָגַף, רָפָה, מִשְׁקָל, בָּזַז, מָטוֹס, מְכוֹנִית
@@ -206,7 +206,7 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 ## Part 3: Not in the Heavens (Chapters 21-30)
 
 ### 21. הַקּוֹרֵא מְסָרֵב / The Reader Refuses
-- **What happens:** Kivi, locked in the train's private car, sees his Keeper Notebook on Thorne's desk and takes it back. Thorne lets him call Zeidy "to say goodbye"; Kivi speaks only Hebrew pesukim, and the guards cannot follow. Noam understands the place. At the next station Kivi climbs out a window, past his fear, and runs free with a limping guard behind him.
+- **What happens:** Kivi, locked in the train's private car, sees his Keeper Notebook on Thorne's desk and takes it back. Thorne lets him call Zeidy at the hotel "to say goodbye"; Kivi speaks only Hebrew pesukim, and the guards cannot follow. Noam understands the place. At the next station Kivi climbs out a window, past his fear, and runs free with a limping guard behind him.
 - **Cliffhanger:** Back at the hotel, Uncle Nouri is waiting in the dark with tears in his eyes: "I have to tell you what he plans."
 - **New words:** מֵאֵן (refuse), חָפְשִׁי (free), פִּסֵּחַ (lame)
 - **Review words:** עִוֵּר, דִּמְעָה, רַכֶּבֶת, שְׁמֹנִים, נָגַף, רָפָה, פְּנִימִי, חִיצוֹן
@@ -321,7 +321,7 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 - **Code / map / lock:** none (story chapter)
 
 ### 37. הָאוֹסֵף שֶׁאֵינוֹ קוֹרֵא / The Collector Who Cannot Read
-- **What happens:** Thorne's secret: he owns ninety thousand pages and cannot read one. Kivi reads the top page aloud, and Thorne, for the first time, hears what he stole. Dod Eitan and the Egyptian police arrive; Thorne puts down the sack.
+- **What happens:** Thorne's secret: he owns ninety thousand pages and cannot read one. Forty years ago Zeidy told him a sefer is "not for sale, it is for learning" (Book 6), and he never learned. Kivi reads the top page aloud, and Thorne, for the first time, hears what he stole. Dod Eitan and the Egyptian police arrive; Thorne puts down the sack.
 - **Cliffhanger:** As they lead him away, Thorne says: "There is a page in there with your name on it."
 - **New words:** עָצֵל (lazy), תִּשְׁעִים (ninety)
 - **Review words:** הִשִּׂיג, מַכָּה, מִזְרָק, עָבוּר, חָסֵר, אָרֵךְ, יִסֵּר, רִחַם, חָמַל, מַעְיָן, זָב, תַּחְתִּי
@@ -342,7 +342,7 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 - **Code / map / lock:** none (story chapter)
 
 ### 40. הַיֶּלֶד שֶׁיּוֹדֵעַ לִקְרֹא / The Boy Who Can Read
-- **What happens:** Yerushalayim, the Old City. Zeidy meets them. Kivi swears the Keepers' oath, with Noam, Shimmy and Ezra beside him. Zeidy gives him the old notebook back, full, and the new one, empty.
+- **What happens:** Yerushalayim, the Old City: Kivi's bar mitzvah. He reads from the Torah, every word with its tune, and that night, with Noam, Shimmy, Ezra and Yona beside him, he swears the Keepers' oath. Zeidy gives him the old notebook, full, and a new one, empty.
 - **Cliffhanger:** The last line of the series: the greatest treasure is a boy who can read it.
 - **New words:** יִחֵל (wait, hope), נָטַשׁ (abandon)
 - **Review words:** הֶאֱזִין, עִשָּׂרוֹן, עָצֵל, תִּשְׁעִים, צָרַעַת, טֻמְאָה, עָשָׁן, עַז, הִבְדִּיל, מִשְׁקָל, בָּזַז
