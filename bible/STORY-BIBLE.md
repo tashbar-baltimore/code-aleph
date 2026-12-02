@@ -112,6 +112,34 @@ Four parts of 10 chapters. Every chapter ends on a cliffhanger.
 39. **What the Keepers Swear.** Zeidy tells them everything, almost.
 40. **Next Stop, Yerushalayim.** An invitation to the bar mitzvah, and a gold ב under Kivi's pillow.
 
+## The pull: why a boy cannot put it down (binding)
+
+Mrs. Tendler (2026-12-02): "use the elements ... that make it appealing and addictive to kids." The great children's series hook readers with a hidden world beside the ordinary one, an ordinary boy who finds he belongs to it, details a child can collect, mysteries that run across every book, a threat that grows, loyal friends and humor. Code Aleph uses those same forces, built from Torah, lashon hakodesh, real history and real craft. It copies no famous series: no borrowed names, schools, houses, wands, sports, creatures or look.
+
+**The hidden world (canon; every writer uses it the same way)**
+- **The Keepers.** Nobody knows how old they are; Zeidy says only "older than anyone remembers." Their job is to save sefarim and treasures from every exile. They are ordinary Jews: a baker, a watchmaker, a shamash, a grandfather.
+- **The oath** (Kivi learns it in Book 1, Chapter 39): אֲנִי שׁוֹמֵר. הַסּוֹד בְּלִבִּי. ("I am a Keeper. The secret is in my heart.")
+- **The signs.** The Keeper knock: two quick taps, a pause, one tap. A tiny ש scratched where only a Keeper would look marks a safe place. A Keeper safe house keeps one small lamp burning in a window all night.
+- **The ranks.** A Keeper rises one letter at a time, from א to ז. Kivi earns one rank per book (Aleph after Book 1, ... Zayin, a full Keeper, at his bar mitzvah in Book 7). **The boy reading earns the same rank**: the teacher guide gives a rank card for each book's final Mission Check. He collects all seven.
+
+**What a boy collects**
+- His Keeper Notebook of words (the Word Vault pages).
+- Seven rank cards, one per book.
+- One piece of the map of the Hidden Library in each book (printed on the endpaper), complete only in Book 7.
+- The seven tiny words on the Keys' bits (Devarim 30:14), found one per book, read together in Book 7.
+
+**Mysteries across all 7 books** (planted early, paid off late; never answered early)
+1. Who is the Collector? (Mr. Thorne; revealed Book 6.)
+2. Where is the Hidden Library, and what is in it? (Book 7.)
+3. What do the words on the Keys' bits say? (Book 7.)
+4. What happened to Zeidy in 1948, and why the cane? (A hint in Book 1, part in Book 2, the whole story in Book 5.)
+
+**Morals the pull must never bend**
+- The boys never lie to their parents and never sneak behind them. When they break a rule, it costs them, they own it, and they make it right.
+- The grown-ups who love them are wise, not foolish; the boys' courage works with them, not against them.
+- No revenge and no love of darkness. The villain is never cool, never admired, never funny.
+- Doing right costs something, and it is worth it. The power is Torah, lashon hakodesh, cleverness and emunah; never magic (see Wonder).
+
 ## Decisions between books (account 1, 2026-12-02)
 
 - The Keys: each is small Keeper metalwork with its letter on the head (א Key 1 ... ז Key 7). Key 3 is dark silver with ג. Key 5 is small silver with ה. A tiny word is cut into each Key's bit; together the seven words make Devarim 30:14 (כִּי קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ), revealed in Book 7. Never call the bits plain.

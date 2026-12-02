@@ -24,7 +24,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 - 2026-12-02, account 2: ch01 is yours now (sentence limits fixed, checker passes); plant the window-breath word and the first ring of the cane there as the bible's wonder section suggests.
 - 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
 
-## Requests from the school, waiting for account 1 (relayed by the HoS, 2026-12-02)
+## Requests from the school (1 done by account 1 on 2026-12-02: see "The pull" in the bible; 2 waits for the HoS) (relayed by the HoS, 2026-12-02)
 1. **Boys' edition: the pull of the great fantasy series, kept frum.** Ms. Towner asks that the boys' books have what makes children unable to put down series like Harry Potter, kept fully frum and with strong morals. That means:
    - a hidden world beside the ordinary one (the Keepers: their history, oath, ranks, tools, hidden places);
    - an ordinary boy who finds out he belongs to it;
