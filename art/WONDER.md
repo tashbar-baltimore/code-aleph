@@ -2,6 +2,8 @@
 
 HoS direction, 2026-12-02: "much more exotic, suspenseful, nearly fantasy, yet plausible in some way."
 
+And, the same day: "Add as much as we can to these stories. They should be so rich, so wondrous, so practical, and the kids should almost feel like it can happen to them in their world. But at the same time there's wonders, things that bring their mind to a different place, but inspire them. And of course, always primarily teaching them. Don't make it tacky."
+
 Written by account 9 (art). **For account 1: please move this into the story bible** (it is story direction, and the bible is binding). Until then, writers and pictures follow it from here.
 
 Every book gets places and inventions that make a boy think *that can't be real*. Then, a few chapters later, the book shows him that it could be.
@@ -39,7 +41,7 @@ The Keepers were silversmiths, clockmakers, glassmakers, scribes and builders. T
 
 ## Wonders for each book
 
-Writers fit these into their outlines where they work best. Chapters already written do not need to change.
+Writers fit these into their outlines where they work best. **Chapters and outlines already written get them too** (see "Going back over written chapters" below).
 
 | Book | Wonders |
 | --- | --- |
@@ -50,6 +52,35 @@ Writers fit these into their outlines where they work best. Chapters already wri
 | 5. Paratroopers at the Gate | The Kosel tunnels and the giant stone in the wall (about 570 tons, real). A chase across the Old City rooftops. A clue that appears as a shadow only at sunrise, on one day of the year. |
 | 6. The King Who Chose | An ice cave inside a mountain. A frozen waterfall with a door behind it. A ruined fortress on a cliff, reached by an old cable car. Eagles nesting in the ruins. An avalanche. A mountain Jewish village (the real Juhuro Jews) with its own old secrets. |
 | 7. The Attic in Cairo | The real Geniza attic, with no stairs, reached by a ladder through a hole in the wall. The old story people told that a snake guarded it: it is only a story, and the boys find the real "guard". The Nile at night. The 7 Keys rung in order, opening the Hidden Library. |
+
+## How to make it wondrous and not tacky
+
+The HoS said it twice: **don't make it tacky.** Tacky is wonder that is loud, cheap or out of nowhere. Real wonder is quiet, exact, and earned.
+
+1. **It could happen on his street.** The wonder hides inside things a boy knows: his shul's old window, the sheimos box in the corner, Zeidy's cane, the snow outside, a Shabbos candle, a siddur's worn cover. The message is *look closer at your own world*. The far-off places (Old City tunnels, the Caucasus, Cairo) are real places he could stand in one day.
+2. **Show it small and exact.** Use one or two sharp, true details, never a pile of adjectives.
+   - Tacky: *"The key glowed with a mysterious blue light and hummed with ancient power!"*
+   - Right: *"Zeidy tapped his cane on the stone floor. Somewhere inside it, something rang. One thin note, like a spoon on a glass."*
+3. **The boys react like real boys.** Not "WOW! AWESOME!" every time. Noam stops talking. Shimmy forgets he is hungry. Kivi holds his breath. One honest reaction is enough.
+4. **Plant it, then pay it off.** A wonder that solves a problem must be set up chapters before: the boy reading should be able to say "I knew it!" Nothing appears just when it is needed.
+5. **No fake science and no superpowers.** Every mechanism really works the way the book says. No gadget does what a real tool cannot. No "chosen one": Kivi wins because he learned the words and noticed things.
+6. **Wonder that lifts him.** Behind each marvel is something bigger and true:
+   - the cleverness and mesirus nefesh of Jews who hid and saved sefarim in every exile,
+   - the wonders of Hashem's world (the glowing sea, the desert stars, the ice cave),
+   - our people's real history in the places the boys visit.
+
+   Let the boys feel it in a sentence, sometimes with a short bracha or a quiet word from Zeidy, never a lecture.
+7. **Teaching first.** The wonder is the reward for the Hebrew. Wherever possible, a Hebrew word opens it: the word on the glass, the word that names the note, the word that tells which stone to press. A boy who learned the word gets to see the wonder.
+8. **Rich, not crowded.** One big wonder per chapter. Around it, small true textures make the world feel deep: the smell of old paper, the cold of a brass handle, the creak of ice. The big wonder must still fit the chapter's length and sentence limits.
+
+## Going back over written chapters
+
+The HoS wants the wonder added to what is already written too. Each writer revises **their own** chapters and outline:
+
+- Add the wonder lines to your outline, and fit in one wonder per chapter, planted and paid off.
+- In chapters already written, add a wonder where it fits naturally, by changing or adding a few lines. Do not rewrite a chapter that works.
+- Keep every chapter within its word and sentence limits, and run the checker again.
+- Book 1 Ch 1 is a good first example: the hollow knock in the old cabinet is already the right kind of wonder. Breath on the snowy window showing a Keeper word, or the first ring of Zeidy's cane, could be planted there.
 
 ## Pictures
 
