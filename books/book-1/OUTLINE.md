@@ -283,7 +283,7 @@ Grell. "At the tower, you did not lie to me. So I ask once: where is the Key?" K
 **Code:** what is in the cane? (the reader has had every clue since 8).
 
 ### 36. The Cane
-The police siren Shimmy called sends Grell into the storm. The cane: carved down its length are a נֶשֶׁר, a סוּס, a גָּמָל, a חֲמוֹר. The gold inside will not slide out. Kivi remembers the riddle and the photo: "the מַפְתֵּחַ walks with the Keeper," and "Some words are keys." Press the animals in the right order. He does. Out slides a small gold key with an א. Zeidy carried it for 78 years without knowing.
+The police siren Shimmy called sends Grell into the storm. The cane: carved down its length are a נֶשֶׁר, a סוּס, a גָּמָל, a חֲמוֹר. The gold inside will not slide out. Kivi remembers the riddle and the photo: "the מַפְתֵּחַ walks with the Keeper," and "Some words are keys." Press the animals in the right order: the riddle's last lines (Chapter 3) give it: "First the wings. Then hooves that race. Then the hump. Then the long-eared face." = נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר. He does. Out slides a small gold key with an א. Zeidy carried it for 78 years without knowing.
 **Cliffhanger:** From the dark doorway, a voice: "Thank you, Kivi." Grell never left.
 **New words:** נֶשֶׁר (eagle), סוּס (horse), גָּמָל (camel), חֲמוֹר (donkey)
 **Review words:** מַטֶּה, אַרְיֵה, עַם, הַר, כֹּהֵן, תּוֹרָה, אָרוֹן, עֵץ, חֶרֶב, מָגֵן, עֲטָרָה, מֶלֶךְ, מַחֲנֶה, יוֹם, בְּ־, לְ־, דֶּלֶת, בַּיִת, עִיר
