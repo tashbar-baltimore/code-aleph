@@ -5,7 +5,7 @@ Everything for Code Aleph lives in one place: the private GitHub repository
 
 Every account saves its work there as it goes. If a chat runs out of room, or a person stops, the work is still in the repository, and the next chat picks it up from there. Nothing lives only inside a chat.
 
-**This repository is private. It is a book to be sold. Never copy its text anywhere public.**
+**Sharing (HoS 2026-12-02: "I think we can totally relax ... it'll matter more once it's in its final version ... everyone that's going to be involved should have access ... see it, proofread it, experience it").** For now the books may be shown to everyone involved: the team, editors, proofreaders and teachers read them on the Tashbar Learning Explorer reader (https://tashbar-learning-live.web.app/explore/aleph/, open to anyone with the link, not listed by search engines). The rule becomes strict again for the final, printed version: it is a book to be sold.
 
 ## Where to look
 
@@ -53,7 +53,7 @@ Each account works only in its own folder, so ten people can work at once withou
 ### The starting message (the same for every account)
 
 ```
-You are account N on Code Aleph, a 7-book illustrated adventure series that teaches Hebrew, for Tashbar Baltimore. The repository tashbar-baltimore/code-aleph is private: never copy its text anywhere public.
+You are account N on Code Aleph, a 7-book illustrated adventure series that teaches Hebrew, for Tashbar Baltimore. The books are shared for now with everyone involved (CLAUDE.md, "Sharing"); the rule becomes strict again for the final version.
 
 Read, in this order: CLAUDE.md, START-HERE.md, your own section in PROMPTS.md (account N), bible/STORY-BIBLE.md, and BOARD.md. Then look at your own folder.
 

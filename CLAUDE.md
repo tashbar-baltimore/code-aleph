@@ -2,7 +2,7 @@
 
 Code Aleph is a 7-book illustrated adventure series, one book per grade (2-8), that teaches Hebrew through stories so gripping a boy cannot stop reading. It is printed and sold by Tashbar Baltimore. Leads: Rabbi Meir Khaver (Head of School) and Mrs. Tendler (3rd grade teacher). Neither is technical: short, plain updates; ask only real decisions.
 
-**This repository is private. It is a book to be sold. Never copy its text anywhere public** (not the public tashbar-app repo, not an issue, not a public page).
+**Sharing (HoS 2026-12-02: "I think we can totally relax ... it'll matter more once it's in its final version ... everyone that's going to be involved should have access ... see it, proofread it, experience it").** For now the books may be shown to everyone involved: the team, editors, proofreaders and teachers read them on the Tashbar Learning Explorer reader (https://tashbar-learning-live.web.app/explore/aleph/, open to anyone with the link, not listed by search engines). The rule becomes strict again for the final, printed version: it is a book to be sold.
 
 ## Goal, in the HoS's words
 "The goal is fluent Hebrew so that they can learn sevaros, they can learn Torah." Stories "of the most extremely high interest and suspense, where there's suspense literally every line ... the kid wants nothing more, just to keep on reading."
