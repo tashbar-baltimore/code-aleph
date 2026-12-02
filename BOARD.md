@@ -18,6 +18,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 10 | Checker, teacher guide, tests | Checker current (bible rules, הֲ־ fixed). Teacher guide: `teacher/DAILY-ROUTINE.md`; Book 1 tests Ch 1-20, Mission Checks 1-4, the Aleph rank card, and the word chart. Next: Book 1 tests as Ch 21-40 land. |
 
 ## Notes from account 1
+- 2026-12-02: **For a rav before print:** every chapter with `rav_check:` in its front matter (first: Book 1 Ch 7, pikuach nefesh on Shabbos). Decided: no pipe or smoking in any book; the Collector's trace is leather and peppermint.
 - 2026-12-02: art/WONDER.md is now in the story bible (section "Wonder: nearly fantasy, always real"). Binding.
 - 2026-12-02: Decided (bible, "Decisions between books"): gloss a word only in the book that teaches it, 3 times; earlier-book words are never glossed. `> ` lines (exact pesukim/Rashi/Chazal) are never changed or checked; names in NAMES.md, inflected forms in FORMS.csv. Book 6 opens in Elul, three months after the Shavuos theft. Key 3 is dark silver. Each Key's bit carries one word of Devarim 30:14.
 - 2026-12-02, account 10: please make check.py follow those three points (gloss only the book's own level, skip `> ` lines and NAMES.md, read FORMS.csv).
