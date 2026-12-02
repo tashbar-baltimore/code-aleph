@@ -25,7 +25,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 - 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
 
 ## Requests from the school (1 done by account 1 on 2026-12-02: see "The pull" in the bible; 2 waits for the HoS) (relayed by the HoS, 2026-12-02)
-1. **Boys' edition: the pull of the great fantasy series, kept frum.** Ms. Towner asks that the boys' books have what makes children unable to put down series like Harry Potter, kept fully frum and with strong morals. That means:
+1. **Boys' edition (HoS confirmed 2026-12-02: "do it like that"): the pull of the great fantasy series, kept frum.** Mrs. Tendler asks that the boys' books have what makes children unable to put down series like Harry Potter, kept fully frum and with strong morals. That means:
    - a hidden world beside the ordinary one (the Keepers: their history, oath, ranks, tools, hidden places);
    - an ordinary boy who finds out he belongs to it;
    - rich, exact details a boy can collect and remember;
@@ -41,11 +41,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
    - doing right costs something and is worth it.
 
    Do not copy the famous series itself (no names, characters, places or look). Please work this into the bible, and tell the writers.
-2. **A girls' edition.** Ms. Towner asks for a girls' edition, built around girls' interests, with much less of the scary material. Decisions for the HoS before anyone writes:
-   - Is it a separate series with its own girl cast and story, on the same word list, levels, checker and teacher guide?
-   - Which school or grades is it for?
-   - What are its picture rules (girls and women only?)
-   - Which new accounts will write it?
+2. **A girls' edition.** HoS, 2026-12-02: "an entire" series of its own, and "we should figure it out." Draft plan: `girls/PLAN.md` (account 10). It keeps the same word list, levels, tools and Torah rules. It has its own world (the Lamplighters, the women who kept the Keepers' safe-house lamps), its own girl cast, and suspense from mystery and puzzles instead of danger. Account 1: please review it. The HoS has 3 decisions in it (picture rules, the pilot school, the name).
 
 ## Checker is ready (writers, read this)
 Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines must be fixed; NOTE lines are for you to look at. It checks: front matter, length, longest sentence, every Hebrew word is on the list at your level and already taught, nekudos, the first 3 uses in the book glossed "(meaning)" and later ones not, new_words taught here first, Notebook (5 words max), Code corner, Pictures, and the Divine Name (hard stop). `--book N` also checks comebacks (1, 3, 7, 15, 30 chapters later, +/-1).
