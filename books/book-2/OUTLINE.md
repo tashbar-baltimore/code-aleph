@@ -40,6 +40,35 @@
 
 ---
 
+## Depth plan (depth/DEPTH.md, binding)
+
+**The big mystery:** where did eleven-year-old Mordechai hide Key 2, and why can't Zeidy remember? Answer (Ch 20, 29): he hid a fake key in the eye stone and the real box in the spring. The words he wrote, "The Key sleeps in the עַיִן", meant both.
+
+**Three threads braided around it**
+1. **The stranger in the long coat (1948).** He watches Reb Shmuel's shop (Ch 9). He grabs Mordechai in the dark (Ch 21, 25) and smells of tobacco and old wool. Who sent him? Book 2 never says; it is a seed for Book 5 (Zeidy's whole 1948 story).
+2. **Benny: friend or enemy?** He is friendly, "loses" his pad, and taps the Keeper knock (Ch 8). Is he a Keeper? The answer is no: Grell taught him the knock (Ch 35).
+3. **Zeidy's promise.** What did Reb Shmuel make Mordechai promise, and why did he never go back for the Key in 78 years? Zeidy carries guilt he has never told Abba. In Ch 36-37 we learn that he named Abba after Reb Shmuel, and that the promise was "Remember the word." Kivi keeps the promise for him (Ch 37).
+
+**False leads:** (1) the gates, because Grell's copy of the map says שַׁעַר; (2) the copper key in the eye stone, a fake (Ch 17-19); (3) Benny "the Keeper" (Ch 8 knock). There is also a fourth, small one: Yosef Chai, so suspicious at his door, seems to be against them (Ch 5).
+
+**The turn in the middle (Ch 19-20):** the Key they risked everything for is a fake. עַיִן also means "spring", so the hunt changes from stones to water.
+
+**The ending twist that rewards a re-read:** the password תִּקְוָה, from the glass (Ch 6) and the cellar song (Ch 9), is also the box's lock (Ch 37). Other details gain new meaning: Zeidy's "one word changed" (Ch 1); Key 1's ring (Ch 2) against the fake key's clack (Ch 20); Mr. Thorne asking on the plane, "The Hurva. Do you know it?" (Ch 1), then later "a spring, an עַיִן, as you say" (Ch 39); the לֹא carved on the eye stone (Ch 17), which was Mordechai's own warning (Ch 18).
+
+**Seeds for later books:** the 1948 stranger (Book 5); the micrography eagle and the third Key (Book 3); the four tiny letters on Key 2's bit (Book 7); Thorne's peppermint and ring (Book 6).
+
+**Torah heart:** תִּקְוָה, hope and emunah when everything is falling. The boys of 1948 kept the word under bombs. Emes: Kivi will not lie, even to Grell (Ch 30). Kibbud av: every night trip has Abba's yes.
+
+**Halacha (bible, Depth):** if a life may be in danger, even a little, they call for help at once, on Shabbos too, and the story shows that this is what the Torah wants. Scenes that must show it:
+- Ch 13: locked in the cellar, they phone Dod Eitan and the police at once.
+- Ch 17-19: Dod Eitan has already called the police before he comes down; the police arrive at the end of Ch 19, and a doctor checks his cut.
+- Ch 23-24: Grell, who kidnapped Zeidy in Book 1, is in the shul on Shabbos. Abba calls the police at once, and Zeidy says that this is the halacha. The police come; Grell is gone.
+- Ch 27-28: as the flood comes, Avner radios for rescue at once.
+- Ch 30-38: the police are called each time.
+In 1948, the wounded go to the doctor.
+
+**Every chapter passes the DEPTH checklist:** it opens in the middle and ends on a hook; every line does a job; it answers one old question, moves one mystery and opens one new question; it has a turn; it has one Keeper world detail with its Hebrew name; it has one clue the reader can catch, paid off within 5 chapters; a character shows a want, fear or flaw in action; halacha is right.
+
 ## Part 1: The Map in the Scarf (Chapters 1-10)
 
 ### 1. Night Flight
