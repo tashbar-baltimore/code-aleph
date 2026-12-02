@@ -37,10 +37,10 @@ Sources: [Jewish Museum of Maryland, The Lloyd Street Synagogue](https://jewishm
 
 ## Part 1: The Gold Letter (1-10)
 
-### 1. Lights Out (written, the sample)
+### 1. Lights Out (written; the sample, now account 2's)
 Thursday night, 9:14. The lights die in Zeidy's shul. The Gray Coat searches the old cabinet of worn-out holy pages and finds a hollow spot (*thunk*). Kivi pulls the alarm; the man runs. A black card with a gold א lies on the pages.
 **Cliffhanger:** "Tonight," Zeidy says, "we run."
-**Wonder:** the hollow knock in the old cabinet (paid off in 33).
+**Wonder:** the hollow knock in the old cabinet (paid off in 33). Two light plants: Kivi's breath on the cold shul window shows, for one second, thin lines like a letter (explained in 7-8: Keeper glass; paid off in 33); and as Zeidy walks back, a tiny ring seems to come from his cane (heard again in 3).
 **New words:** שֶׁלֶג (snow), אוֹר (light)
 **Review words:** none
 **Code:** the gold letter on the card.
