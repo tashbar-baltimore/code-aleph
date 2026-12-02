@@ -140,6 +140,10 @@ Mrs. Tendler (2026-12-02): "use the elements ... that make it appealing and addi
 - No revenge and no love of darkness. The villain is never cool, never admired, never funny.
 - Doing right costs something, and it is worth it. The power is Torah, lashon hakodesh, cleverness and emunah; never magic (see Wonder).
 
+## Depth (binding, HoS 2026-12-02)
+
+The HoS read the first chapters: "not bad", but he wants "every line suspenseful ... very deep ... layers ... very ambitious, very creative ... a whole other level", with every book updated from Chapter 1. The standard is `depth/DEPTH.md` (8 layers, the line test, and a checklist every chapter must pass); `depth/book-1-ch01-model.md` shows Book 1 Chapter 1 at that level. Every chapter, new or already written, meets it before it is done. Halacha in the stories (HoS 2026-12-02): if a life may be in danger, even a little, the characters call for help at once, on Shabbos too, and the story shows it as what the Torah wants.
+
 ## Decisions between books (account 1, 2026-12-02)
 
 - The Keys: each is small Keeper metalwork with its letter on the head (א Key 1 ... ז Key 7). Key 3 is dark silver with ג. Key 5 is small silver with ה. A tiny word is cut into each Key's bit; together the seven words make Devarim 30:14 (כִּי קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ), revealed in Book 7. Never call the bits plain.
