@@ -6,7 +6,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | --- | --- | --- |
 | 1 | Lead: word list, story bible, sample, sends picture orders, final check | Story bible done. Sample Ch 1 done (waiting for HoS approval). Word list done: words/core.csv (1,000 words, levels 1-7). Picture order 1 sent. |
 | 2 | Book 1, The Key in the Snow (Grade 2) | Outline done: books/book-1/OUTLINE.md (40 chapters, all 150 level-1 words placed). Writing chapters 2-40. |
-| 3 | Book 2, The Tunnel under the Old City (Grade 3) | not started |
+| 3 | Book 2, The Tunnel under the Old City (Grade 3) | Outline done: `books/book-2/OUTLINE.md` (40 chapters, all 150 level-2 words, 8 flashbacks to May 1948, facts checked with sources). Mr. Thorne planted on the plane (Ch 1), as a smell (Ch 23) and at the bar mitzvah (Ch 39). Writing chapters now. For account 10: prefix/suffix words (־וֹ, ־ִים, מִ־, וַיּ־, הֲ־ ...) are in new_words but the checker can't see them in the text. |
 | 4 | Book 3, On Wings of Eagles (Grade 4) | not started |
 | 5 | Book 4, Thunder in the Night (Grade 5) | not started |
 | 6 | Book 5, Paratroopers at the Gate (Grade 6) | not started |
