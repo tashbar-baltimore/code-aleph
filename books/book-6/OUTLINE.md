@@ -2,30 +2,24 @@
 
 Grade 7. All Hebrew, simple. 40 chapters, 4 parts of 10. Writer: account 7.
 
-## WHO THE COLLECTOR IS (writers of Books 1-5, please plant these hints)
+## The Collector is revealed: Mr. Julian Thorne
 
-**The Collector is Dr. Julian Hale (הֵייל), the kind, quiet director of the old-shul museum in Baltimore.** He is the expert on old Hebrew manuscripts who helps the boys in every book. He reads Lashon HaKodesh perfectly. In Book 6, chapter 30, he shows his face.
+As the story bible decides, the Collector is **Mr. Julian Thorne** (in the Hebrew text: תּוֹרְן), the rich, charming collector of old books, donor of the Jewish Museum on Lloyd Street, "a friend of the Jewish people". He is not Jewish. In Book 6 he is the boys' helpful expert until chapter 30, where he shows his face.
 
-His story (told in Book 6, ch 31): forty years ago he was a poor young scholar who found out about the Keepers and begged Zeidy to make him one. Zeidy saw that he wanted to *own* the treasures, not guard them, and said no. Ever since, Hale has wanted every Key, and wanted Zeidy to watch him win. (Book 6 never says whether he is Jewish. Please don't say it either.)
+**How Book 6 uses the hints Books 1-5 plant** (writers of Books 1-5: these are the ones I pay off, so please plant at least these):
+- **The ring:** a heavy silver ring with a dark stone. In ch 29 the boys hear a ring tap twice on stone in the dark, the sound from the Collector's calls.
+- **Old leather and peppermint:** the smell in Zeidy's ransacked room (ch 7) and in the dark behind the door (ch 29).
+- **He always turns up soon after a Key is found** (ch 2 he "happens" to be in Yerushalayim; ch 7 he arrives right after the Keys' box is opened).
+- **He knows a Hebrew word he should not know:** in ch 23 he reads a carved word before Kivi does.
+- **Never in the same room as the Collector's calls:** in ch 17 the Collector's voice comes from "the little box" while Thorne is "out walking".
 
-Hints to plant, so the surprise is fair. Each book needs at least two; none should point at him too hard.
-
-| Hint | Where |
-| --- | --- |
-| **He is someone the boys know from Book 1.** He gives the class trip its tour of the old shul (Book 1 ch 9), and the guard who lies (Book 1 ch 23) is *his* museum's guard. Kivi likes him. | Book 1 |
-| **The ring.** Hale wears a heavy silver ring with a dark stone and turns it when he thinks. On the Collector's phone calls, Kivi hears a small *tap, tap* in the silence, like a ring on a table. Nobody connects them. | Books 1-5, once per book |
-| **"Young man."** Hale calls Kivi "young man". The Collector's quiet voice on the phone says it once too (Book 1 ch 17, "Give me the Key, young man, or lose what you love"). | Book 1, again in Book 4 or 5 |
-| **He is always nearby when a Key is lost.** He "happens" to be in Yerushalayim (Book 2, at a conference), comes to identify the stolen Yemenite sefer (Book 3, the Key the Collector wins), and is in the Yom Tov crowd at the Kosel when Key 5 is stolen (Book 5). He is always helpful and always arrives a little after the trouble. | Books 2, 3, 5 |
-| **He knows a detail he could not know.** Once per book or two, Hale mentions something only the Collector or the Gray Coat knew. Kivi notices, frowns, and lets it go because Hale has a good explanation. | Book 4 or 5 |
-| **The Gray Coat never hurts Hale.** If Hale and the boys are caught together, Grell somehow leaves Hale alone. | any |
-
-Please do NOT: let Hale be seen doing anything evil before Book 6; give him the Gray Coat's scar; or name him "the Doctor" in a villain's mouth.
+**His story (ch 31):** forty years ago young Thorne, son of a rich man, found out about the Keepers. He came to young Mordechai Stern (Zeidy) with a bag of money for one old sefer. Zeidy, poor then, said: "It is not for sale. It is for learning." Nobody had ever said no to Thorne. He has wanted every Key since, and wanted Zeidy to watch him win.
 
 ## Start and end of Book 6
 
 **Start state (from the bible: where Book 5 ends):** Key 5 was found and then stolen at the Kosel in the Yom Tov crowd. The Collector holds **Keys 3 and 5**; the boys hold **Keys 1, 2 and 4**. Book 6 opens in Yerushalayim in Elul, one week later. Kivi saw the words carved on Key 5 before it was taken; that is how the trail goes north. (Book 5 writer: if you can, let Kivi see words on Key 5 like *"the next is in the fortress of the king who chose"*. If you end differently, tell me in BOARD.md and I will adapt chapters 1-2.)
 
-**End state (where Book 7 begins):** The boys hold **Keys 1, 2, 4 and 6**. The Collector, now unmasked as Dr. Hale, escaped with **Keys 3 and 5** and a photo of Uri's letter, which says the seventh Key is in Mitzrayim, "in the house of hidden pages" (the Cairo Geniza). The king's chest of sefarim is safe with the Keepers. Yona of the Red Village is the new young Gatekeeper. Last scene: Baltimore, before Chanukah; Kivi (12 in this book, bar mitzvah coming in the winter, so that he is bar mitzvah in Book 7 as the bible says) gets a black card with a gold ז and Hale's ring seal: "Cairo. Before your bar mitzvah." Zeidy: "Then we go to Cairo."
+**End state (where Book 7 begins):** The boys hold **Keys 1, 2, 4 and 6**. The Collector, now unmasked as Mr. Thorne, escaped with **Keys 3 and 5** and a photo of Uri's letter, which says the seventh Key is in Mitzrayim, "in the house of hidden pages" (the Cairo Geniza). The king's chest of sefarim is safe with the Keepers. Yona of the Red Village is the new young Gatekeeper. Last scene: Baltimore, before Chanukah; Kivi (12 in this book, bar mitzvah coming in the winter, so that he is bar mitzvah in Book 7 as the bible says) gets a black card with a gold ז and Thorne's ring seal: "Cairo. Before your bar mitzvah." Zeidy: "Then we go to Cairo."
 
 ## New characters
 
@@ -41,7 +35,7 @@ Please do NOT: let Hale be seen doing anything evil before Book 6; give him the 
 - **New words:** all 150 words with level 6 in `words/core.csv`, 3-4 per chapter (1 in chapters 39-40). Each new word appears at least 3 times in the chapter that teaches it, glossed in English the first 3 times only: מִבְצָר (fortress).
 - **Comebacks:** each new word returns 1, 3, 7, 15 and 30 chapters after it is taught (listed per chapter below; comebacks after chapter 40 go to Book 7's first chapters).
 - **Chapters 1-5** also bring back the most important words of Books 1-5 (listed there).
-- **No words above level 6.** So: no "airplane", "car", "telephone", "train", "bridge", "clock", "quiet", "fear" (all level 7). The book makes that fun: the airplane is "the iron bird" (צִפּוֹר שֶׁל בַּרְזֶל), the jeep is "the iron wagon", and the Collector sends his voice "in a little box". Names of people and places (קִיבִי, נֹעַם, הֵייל, קוּבָּה) are the only words outside the list.
+- **No words above level 6.** So: no "airplane", "car", "telephone", "train", "bridge", "clock", "quiet", "fear" (all level 7). The book makes that fun: the airplane is "the iron bird" (צִפּוֹר שֶׁל בַּרְזֶל), the jeep is "the iron wagon", and the Collector sends his voice "in a little box". Names of people and places (קִיבִי, נֹעַם, תּוֹרְן, קוּבָּה) are the only words outside the list.
 - **Never the Divine Name.** In pesukim it is written ה׳.
 
 ## Real history in the flashbacks (checked; sources at the end)
@@ -71,8 +65,8 @@ Yerushalayim, Elul, one week after Key 5 was stolen at the Kosel. Kivi cannot sl
 - **Code / password / map:** YES: the raven's note (a short Hebrew message the reader decodes with Kivi)
 
 ### 2. מִי הַמֶּלֶךְ? — Who Is the King?
-Breakfast council with Zeidy, Dod Eitan, Noam and Shimmy. Which king 'chose'? Zeidy tells of a nation in the far north whose king chose Torah: the Khazars. Their land touched the Caucasus mountains. Dr. Hale, the kind museum expert from Baltimore who 'happens' to be in Yerushalayim, joins them and knows of an all-Jewish village in those mountains, the Red Village. He turns his silver ring as he talks.
-- **Cliffhanger:** Kivi opens his Keeper Notebook to show Dr. Hale his drawing of Key 5. The page has been cut out.
+Breakfast council with Zeidy, Dod Eitan, Noam and Shimmy. Which king 'chose'? Zeidy tells of a nation in the far north whose king chose Torah: the Khazars. Their land touched the Caucasus mountains. Mr. Mr. Thorne, the charming book collector and museum donor from Baltimore who 'happens' to be in Yerushalayim, joins them and knows of an all-Jewish village in those mountains, the Red Village. He turns his silver ring as he talks.
+- **Cliffhanger:** Kivi opens his Keeper Notebook to show Mr. Thorne his drawing of Key 5. The page has been cut out.
 - **New words:** לְאֹם (nation), רָצָה (want; accept), זָר (stranger), שָׂחַק (laugh; play)
 - **Review words:** עוֹרֵב מִבְצָר חֹרֶף שֹׁעֵר
 - **Brought back from Books 1-5:** מֶלֶךְ מַלְכוּת סֵפֶר תּוֹרָה בָּחַר זָכַר טַבַּעַת אוֹיֵב
@@ -110,7 +104,7 @@ An old man in a fox-fur hat watches them everywhere. The villagers call him 'the
 - **Code / password / map:** YES: a password the Gatekeeper whispers at the door
 
 ### 7. שַׁבָּת בָּהָרִים — Shabbos in the Mountains
-Shabbos in the old shul of the Red Village: warm food, songs in a tune Kivi never heard, a stone in the wall with Hebrew letters nobody can read. Zeidy is quiet and watchful. Dr. Hale arrives on Motzei Shabbos, 'to help'.
+Shabbos in the old shul of the Red Village: warm food, songs in a tune Kivi never heard, a stone in the wall with Hebrew letters nobody can read. Zeidy is quiet and watchful. Mr. Thorne arrives on Motzei Shabbos, 'to help'.
 - **Cliffhanger:** After havdalah, Zeidy's room is upside down, and the box where the boys keep Keys 1, 2 and 4 is open.
 - **New words:** מַאֲכָל (food), טַבָּח (cook; guard), זִמֵּר (sing), חַת (be dismayed)
 - **Review words:** עֲגָלָה אוֹפָן תָּעָה מְסִלָּה שׁוּעָל הוֹכִיחַ נָכְרִי יָשָׁר
@@ -182,7 +176,7 @@ Kivi rescues Shimmy by thinking: Grell's men cannot read Hebrew. He shouts order
 - **Code / password / map:** YES: the Hebrew orders Kivi shouts (the reader decodes them)
 
 ### 17. אֵיפֹה דּוֹד אֵיתָן? — Where Is Dod Eitan?
-Dod Eitan is found at the foot of a slope, his leg hurt: someone pushed him. Dr. Hale is very kind and very helpful, and offers to keep the Keys 'in a safe place'. Zeidy says no, gently. Hale's eyes go cold for one second, and only Kivi sees it.
+Dod Eitan is found at the foot of a slope, his leg hurt: someone pushed him. Mr. Thorne is very kind and very helpful, and offers to keep the Keys 'in a safe place'. Zeidy says no, gently. Thorne's eyes go cold for one second, and only Kivi sees it.
 - **Cliffhanger:** In the morning, Yona's bed is empty, and his window is open.
 - **New words:** הִכְעִיס (make angry), סָמַךְ (lean; rely on), רָחַק (be far), יָרֵךְ (thigh)
 - **Review words:** לְאֹם רָצָה זָר שָׂחַק קָשַׁר עֹרֶף דָּבַק אֶצְבַּע גַּל טַל נָע מָעוֹז הִקְשִׁיב פָּדָה נִצַּח נְמָלָה
@@ -226,7 +220,7 @@ FLASHBACK. Uri and Tuvi hide the chest deep under the fortress, behind a door Ur
 - **Code / password / map:** no
 
 ### 23. עֲלִיָּה בַּלַּיְלָה — Climb by Night
-Night climb to the fortress. Dr. Hale insists on coming 'for safety' and brings lamps. Kivi leads. Hale knows the way a little too well.
+Night climb to the fortress. Mr. Thorne insists on coming 'for safety' and brings lamps. Kivi leads. Thorne knows the way a little too well.
 - **Cliffhanger:** At the top, the gate of the fortress stands open, and Grell's camp is empty. Too empty.
 - **New words:** שִׁשִּׁים (sixty), הִתְיַצֵּב (stand firm), חָגַר (put on (a belt)), הֵאִיר (light up)
 - **Review words:** קָדוֹשׁ בָּרָא תָּמִים חָזָה הִקְשִׁיב פָּדָה נִצַּח נְמָלָה פָּרַץ אָבָה הֵרִיעַ הִדִּיחַ שֹׁרֶשׁ עֵשֶׂב יָצַק צִפָּה
@@ -248,7 +242,7 @@ Noam falls into deep water under the fortress. Darkness, cold, a frog's croak, a
 
 ### 26. הַדֶּלֶת שֶׁל הַזַּיִת — The Door of the Olive
 Kivi finds Noam on a ledge; together they find the forty steps down. At the bottom: the door Uri made, carved with olive, fig and grain, and a lock with places for many keys.
-- **Cliffhanger:** Kivi counts the holes: one is the shape of Key 5. Behind them, Hale's voice: 'I can help you with that.'
+- **Cliffhanger:** Kivi counts the holes: one is the shape of Key 5. Behind them, Thorne's voice: 'I can help you with that.'
 - **New words:** זַיִת (olive), תְּאֵנָה (fig), תְּבוּאָה (crop, produce), כָּרַע (kneel)
 - **Review words:** מָשַׁךְ צֵלָע עַכְבָּר צַוָּאר לְבוּשׁ שֵׂעָר נָחַל בֶּשֶׂם שִׁשִּׁים הִתְיַצֵּב חָגַר הֵאִיר פַּח תְּהוֹם בָּלַע צְפַרְדֵּעַ
 - **Code / password / map:** YES: the carved door
@@ -261,7 +255,7 @@ FLASHBACK. The Rus reach the fortress gate. Tuvi is too old to fight. Uri could 
 - **Code / password / map:** no
 
 ### 28. מַפְתֵּחַ מִסְפָּר חֲמִשָּׁה — Key Number Five
-Hale has Key 5 'bought back from a dealer'. Zeidy is uneasy but agrees. The Keys go in, one by one. The lock turns. Every boy's reader is shouting 'Don't!' on this page.
+Thorne has Key 5 'bought back from a dealer'. Zeidy is uneasy but agrees. The Keys go in, one by one. The lock turns. Every boy's reader is shouting 'Don't!' on this page.
 - **Cliffhanger:** The door opens. The air smells of cedar and old parchment.
 - **New words:** פָּעַל (do, act), הִצְלִיחַ (succeed), יָצַר (form, shape), יָרֵא (fearing)
 - **Review words:** גְּדוּד שָׁדַד הֵפִיץ חֵיק אַרְבָּעִים שְׁלִישִׁי רְבִיעִי חֲמִישִׁי פַּח תְּהוֹם בָּלַע צְפַרְדֵּעַ כְּפִיר הִשְׂכִּיל חָדַל נָתַץ
@@ -275,8 +269,8 @@ Inside: the king's chest, a small gold menorah, cloth of blue and scarlet, sefar
 - **Code / password / map:** YES: Uri's letter (only the first half can be read now)
 
 ### 30. הַפָּנִים — The Face
-The Collector shows his face: Dr. Julian Hale. Grell steps from the dark with Zeidy. Hale takes the Keys. Kivi remembers every clue he missed.
-- **Cliffhanger:** Hale holds out his hand to Kivi: 'Now you choose, young man. Like the king.'
+The Collector shows his face: Mr. Julian Thorne. Grell steps from the dark with Zeidy. Thorne takes the Keys. Kivi remembers every clue he missed.
+- **Cliffhanger:** Thorne holds out his hand to Kivi: 'Now you choose, young man. Like the king.'
 - **New words:** אָרַר (curse), תַּם (be finished), הֶחֱרִים (destroy (cherem)), מֵעֶה (insides)
 - **Review words:** אָרַב כְּסִיל עָצַר גָּנַב שִׁשִּׁים הִתְיַצֵּב חָגַר הֵאִיר כְּפִיר הִשְׂכִּיל חָדַל נָתַץ מְנוֹרָה תְּכֵלֶת שָׁנִי שִׁטָּה
 - **Code / password / map:** no
@@ -284,15 +278,15 @@ The Collector shows his face: Dr. Julian Hale. Grell steps from the dark with Ze
 ## Part 4: The Choice (31-40)
 
 ### 31. הַהַצָּעָה — The Offer
-Hale tells his story: forty years ago, a poor young scholar, he begged Zeidy to make him a Keeper; Zeidy saw he wanted to own the treasures, not guard them, and said no. Hale offers Kivi everything if he joins him. Kivi says no. Hale locks them in with the sefarim and goes up.
-- **Cliffhanger:** They smell smoke: Hale has set the wooden stair on fire.
+Thorne tells his story: forty years ago, a rich young man, he offered poor young Zeidy a bag of money for one old sefer; Zeidy said 'It is not for sale. It is for learning.' Nobody had ever told Thorne no. Thorne offers Kivi everything if he joins him. Kivi says no. Thorne locks them in with the sefarim and goes up.
+- **Cliffhanger:** They smell smoke: Thorne has set the wooden stair on fire.
 - **New words:** עָנִי (poor), אֶבְיוֹן (needy), דַּל (poor, weak), טָמֵא (impure)
 - **Review words:** עוֹרֵב מִבְצָר חֹרֶף שֹׁעֵר הִקְשִׁיב פָּדָה נִצַּח נְמָלָה גֹּרֶן דָּגָן חִטָּה שְׂעֹרָה פָּעַל הִצְלִיחַ יָצַר יָרֵא אָרַר תַּם הֶחֱרִים מֵעֶה
 - **Code / password / map:** no
 
 ### 32. דֶּרֶךְ הַשּׁוּעָל — The Way of the Fox
 Uri's letter, read by firelight, tells of a second way out: 'the way of the fox'. Bees in a crack, a shirt off to wrap the oldest sefer, a crawl through stone. They save the sefarim they can carry.
-- **Cliffhanger:** They come out on the mountain at dawn and see Hale's convoy below, carrying the king's chest away.
+- **Cliffhanger:** They come out on the mountain at dawn and see Thorne's convoy below, carrying the king's chest away.
 - **New words:** דְּבוֹרָה (bee), לִקֵּט (collect), פָּשַׁט (take off), כֻּתֹּנֶת (tunic, shirt)
 - **Review words:** לְאֹם רָצָה זָר שָׂחַק הִכְעִיס סָמַךְ רָחַק יָרֵךְ פַּח תְּהוֹם בָּלַע צְפַרְדֵּעַ מְנוֹרָה תְּכֵלֶת שָׁנִי שִׁטָּה עָנִי אֶבְיוֹן דַּל טָמֵא
 - **Code / password / map:** YES: Uri's letter, second half
@@ -305,8 +299,8 @@ FLASHBACK. The riders leave with the false treasure. Uri, now grown, gives the f
 - **Code / password / map:** no
 
 ### 34. הַגֶּשֶׁם — The Rain
-A storm breaks over the mountain. Hale's wagons must cross the river ford below the village. Yona knows a goat path that gets there first. The boys run with Yona's donkey through the rain.
-- **Cliffhanger:** The river is rising, and Hale's first wagon is already in it.
+A storm breaks over the mountain. Thorne's wagons must cross the river ford below the village. Yona knows a goat path that gets there first. The boys run with Yona's donkey through the rain.
+- **Cliffhanger:** The river is rising, and Thorne's first wagon is already in it.
 - **New words:** עָב (cloud), גֶּשֶׁם (rain), אָתוֹן (donkey (female)), עֵגֶל (calf)
 - **Review words:** עֲגָלָה אוֹפָן תָּעָה מְסִלָּה לְבוּשׁ שֵׂעָר נָחַל בֶּשֶׂם כְּפִיר הִשְׂכִּיל חָדַל נָתַץ עָנִי אֶבְיוֹן דַּל טָמֵא תֵּבֵל אִי סוּף פֶּסַח
 - **Code / password / map:** no
@@ -319,8 +313,8 @@ Dod Eitan, limping, plans with the village men. The boys block the ford road wit
 - **Code / password / map:** no
 
 ### 36. פָּנִים אֶל פָּנִים — Face to Face
-Kivi and Hale, face to face on the riverbank. Kivi tells only the truth; Shimmy, for once, talks the right amount at the right moment. The king's chest and Key 6 are saved. Hale escapes over the hills with Keys 3 and 5 and a photograph of Uri's letter.
-- **Cliffhanger:** Hale's last words across the water: 'See you in Mitzrayim, young man.'
+Kivi and Thorne, face to face on the riverbank. Kivi tells only the truth; Shimmy, for once, talks the right amount at the right moment. The king's chest and Key 6 are saved. Thorne escapes over the hills with Keys 3 and 5 and a photograph of Uri's letter.
+- **Cliffhanger:** Thorne's last words across the water: 'See you in Mitzrayim, young man.'
 - **New words:** אָשָׁם (guilt; asham), טָהוֹר (pure), כִּבֵּס (wash (clothes))
 - **Review words:** שׁוּעָל הוֹכִיחַ נָכְרִי יָשָׁר אַרְבָּעִים שְׁלִישִׁי רְבִיעִי חֲמִישִׁי מְנוֹרָה תְּכֵלֶת שָׁנִי שִׁטָּה תֵּבֵל אִי סוּף פֶּסַח הָרַס שִׁבְעִים תּוֹלֵעָה
 - **Code / password / map:** no

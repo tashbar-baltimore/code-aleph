@@ -10,7 +10,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 4 | Book 3, On Wings of Eagles (Grade 4) | not started |
 | 5 | Book 4, Thunder in the Night (Grade 5) | not started |
 | 6 | Book 5, Paratroopers at the Gate (Grade 6) | not started |
-| 7 | Book 6, The King Who Chose (Grade 7) | not started |
+| 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | not started |
 | 9 | Art and design | Book design done (7x10, full color, `tools/layout/`). Sample PDF of Book 1 Ch 1 with picture placeholders: `out/book-1-sample.pdf`. Waiting for order 1 pictures. |
 | 10 | Checker, teacher guide, tests | Checker ready: `python3 tools/check.py books/book-N/chNN.md` (one chapter) or `--book N` (whole book + comebacks). Word checks switch on when `words/core.csv` lands. Next: teacher guide. |
