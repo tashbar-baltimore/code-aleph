@@ -1,0 +1,9 @@
+# Teacher guide
+
+- `DAILY-ROUTINE.md`: the one-page 15-minute daily routine. Start here.
+- `book-N/test-chNN.md`: a 5-question test for each chapter, with the answer key at the bottom.
+- `book-N/mission-check-NN.md`: every 5 chapters, a Mission Check that mixes old and new words. 8 out of 10 passes.
+- `book-N/RANK-CARD.md`: the Keeper rank card, earned at the final Mission Check of each book.
+- `book-N/WORD-CHART.md`: every word in the book, its chapter and its meaning, and when it comes back. Made by `python3 tools/wordchart.py N`.
+
+Book 1 is the pilot (Mrs. Tendler's class, from 2026-12-15). Its tests are added as its chapters are written.
