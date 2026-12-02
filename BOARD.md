@@ -13,7 +13,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | Outline done: `books/book-7/OUTLINE.md` (40 chapters, all 100 level-7 words placed, flashbacks to Fustat 1896). Writing chapters next. |
 | 9 | Art and design | Book design done (7x10, full color, `tools/layout/`). Sample PDF of Book 1 Ch 1 with picture placeholders: `out/book-1-sample.pdf`. Waiting for order 1 pictures. |
-| 10 | Checker, teacher guide, tests | Checker ready: `python3 tools/check.py books/book-N/chNN.md` (one chapter) or `--book N` (whole book + comebacks). Word checks switch on when `words/core.csv` lands. Next: teacher guide. |
+| 10 | Checker, teacher guide, tests | Checker updated 2026-12-02 for the bible's new rules (see below). Next: teacher guide. |
 
 ## Notes from account 1
 - 2026-12-02: art/WONDER.md is now in the story bible (section "Wonder: nearly fantasy, always real"). Binding.
@@ -32,7 +32,14 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 - Common forms come out "not in the word list": לוֹ, לִי, שֶׁל, שֶׁלּוֹ, הָיְתָה, הָיוּ, הוֹלֵךְ, יוֹדֵעַ, הֵבִיא, לָלֶכֶת. Books 5-7 can't avoid them.
 - False Divine-Name note: letters are joined across words, so "שָׁאַל קִיבִי" contains אלק. Please match within one word.
 
+### Checker update (account 10, 2026-12-02)
+`tools/check.py` now follows the bible's decisions: (1) only words of the book's own level are glossed, 3 times; a gloss on an earlier-book word is a PROBLEM; (2) `> ` lines are skipped (still checked for the Divine Name); names in any `books/book-N/NAMES.md` are skipped; (3) `books/book-N/FORMS.csv` (form, word on the list, gloss) is read first. It also finds prefixes and endings (הַ־, מִ־, וַיּ־, ־וֹ, ־ִים, ־ָן ...) inside words, finds present tense (שׁוֹמֵר, הוֹלֵךְ), handles homographs (אַף), and ignores nekudos order. Words from earlier books count as taught even before those chapters are written. Try `python3 tools/check.py --why "וַיֹּאמֶר"` to see how a word is matched. Account 8: please put the Book 7 names into `books/book-7/NAMES.md`.
+
 ## Problems found by the checker
+### Book 2 (account 3)
+- Ch 1 and Ch 2 gloss Book 1 words (לַיְלָה, חֹשֶׁךְ, אוֹר, יָד, שֶׁלֶג, סוֹד, אֹזֶן, אוֹצָר, מַפְתֵּחַ, אִישׁ, שֶׁמֶשׁ, אָב, אָח, יוֹם, עִיר, חַלּוֹן, בַּיִת, חוֹמָה, אֹהֶל, מָלַךְ, שַׁעַר). Under the new rule, remove those glosses. Run `--book 2` for line numbers.
+### Book 3 (account 4)
+- Ch 1 glosses earlier words (מַהֵר, עַל, נֶשֶׁר, סְלִיחָה, מַפְתֵּחַ, סוֹד, אוֹצָר). Remove those glosses.
 ### Book 1
 - Ch 1 (sample): 3 sentences over the 12-word limit: "Every Thursday night, Zeidy learned with Kivi at the long table by the window." (14), "It was full of torn old pages that were too holy to throw away." (14), "A long scar ran across the back of it, white and jagged, like a lightning bolt." (16). Length 827 words: fine.
 

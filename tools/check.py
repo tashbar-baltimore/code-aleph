@@ -5,16 +5,28 @@ Usage:
   python3 tools/check.py books/book-1/ch01.md [more files...]
   python3 tools/check.py --book 1        # every chapter of Book 1, plus the comeback report
   python3 tools/check.py --words other.csv books/book-1/ch01.md   # use another word list
+  python3 tools/check.py --why "שׁוֹמְרִים"   # show how one Hebrew word is matched to the list
 
 Prints plain-language problems. Exit code: 0 = passed, 1 = problems, 2 = the Divine Name was found.
 PROBLEM lines must be fixed. NOTE lines are for the writer to look at; they do not fail the chapter.
+
+Rules it follows (bible, "Hebrew"):
+- A word is glossed "(meaning)" only in the book that teaches it (its level): its first 3 uses
+  in that book. Words from earlier books are never glossed.
+- Lines starting with "> " (exact pesukim, Rashi, Chazal) are not word-checked, gloss-checked
+  or sentence-checked. They are still checked for the Divine Name.
+- Names listed in books/book-N/NAMES.md are skipped.
+- books/book-N/FORMS.csv (form, word on the list, gloss) is read before the checker's own lookup.
+- Prefixes and endings on the list (הַ־, וַיּ־, ־וֹ, ־ִים ...) are found inside the words they are attached to.
 """
 import argparse
 import csv
+import functools
 import glob
 import os
 import re
 import sys
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_WORDS = os.path.join(ROOT, "words", "core.csv")
@@ -36,37 +48,63 @@ COMEBACKS = (1, 3, 7, 15, 30)
 GLOSSED_USES = 3
 NOTEBOOK_MAX = 5
 
-NIKUD = re.compile(r"[֑-ׇ]")  # cantillation and vowel points (keeps letters only)
-HEB_LETTERS = "א-ת"
-# A Hebrew token: letters with nikud, may include geresh / gershayim / quote marks inside.
-HEB_TOKEN = re.compile(r"[א-ת][א-ת֑-ׇ׳״'\"]*")
+# Points and cantillation, without maqaf (05BE), paseq (05C0), sof pasuq (05C3), nun hafukha (05C6).
+MARKS = "֑-ׇֽֿׁׂׅׄ͏"
+NIKUD = re.compile(f"[{MARKS}]")
+HEB_TOKEN = re.compile(f"[א-ת][א-ת{MARKS}׳״'\"]*")
 FINALS = str.maketrans("ךםןףץ", "כמנפצ")
 PREFIX_LETTERS = set("ובלמהכש")
-SUFFIXES = sorted(
-    [
-        # pronoun endings
-        "י", "ך", "ו", "ה", "נו", "כם", "כן", "הם", "הן", "ם", "ן",
-        "יו", "יה", "יך", "ינו", "יכם", "יכן", "יהם", "יהן",
-        # plural / feminine / construct
-        "ים", "ות", "ת", "יים", "ותי", "ותיו", "ותיה", "ותינו", "ותיהם",
-        # past-tense verb endings
-        "תי", "תם", "תן",
-    ],
-    key=len,
-    reverse=True,
-)
 FUTURE_PREFIXES = set("אתינ")
+
+DAGESH, SHEVA, PATACH, KAMATZ, TSERE, HATAF_PATACH, SIN_DOT = (
+    "ּ", "ְ", "ַ", "ָ", "ֵ", "ֲ", "ׂ")
+
+# Endings the lookup may strip, and which list endings (tags, see AFFIX_TAGS) they show.
+SUFFIX_TAGS = {
+    "י": ["י"], "ים": ["ים"], "יים": ["ים"], "ו": ["ו"], "יו": ["ו"], "הו": ["ו"],
+    "ם": ["ם"], "הם": ["ם"], "יהם": ["ם"], "ן": ["ן"], "הן": ["ן"], "יהן": ["ן"],
+    "ך": ["ך?"], "יך": ["ך?"], "ות": ["ות"], "ה": ["ה?"], "יה": ["הּ"],
+    "כם": ["כם"], "יכם": ["כם"], "כן": [], "יכן": [], "נו": ["נו"], "ינו": ["נו"],
+    "ת": [], "תי": [], "תם": [], "תן": [],
+    "ותי": ["ות", "י"], "ותיו": ["ות", "ו"], "ותיה": ["ות", "הּ"], "ותינו": ["ות", "נו"],
+    "ותיהם": ["ות", "ם"], "ותיכם": ["ות", "כם"],
+}
+SUFFIXES = sorted(SUFFIX_TAGS, key=len, reverse=True)
 
 SECTION_NOTEBOOK = "## Kivi's Keeper Notebook"
 SECTION_CODE = "## Code corner"
 SECTION_PICTURES = "## Pictures"
 
-# ---------------------------------------------------------------- Divine Name
+
+def norm(s):
+    """Unicode NFC (so dagesh/vowel order does not matter), without the CGJ mark."""
+    return unicodedata.normalize("NFC", s).replace("͏", "").strip()
 
 
 def _letters_only(s):
-    return re.sub(r"[^א-ת]", "", NIKUD.sub("", s))
+    return re.sub(r"[^א-ת]", "", s)
 
+
+def plain_key(heb):
+    return _letters_only(heb).translate(FINALS)
+
+
+def clusters(tok):
+    """[(letter, marks)] for a pointed token."""
+    out = []
+    for ch in norm(tok):
+        if "א" <= ch <= "ת":
+            out.append([ch, ""])
+        elif out:
+            out[-1][1] += ch
+    return out
+
+
+def is_quote_line(line):
+    return line.lstrip().startswith(">")
+
+
+# ---------------------------------------------------------------- Divine Name
 
 DIVINE_ENGLISH = re.compile(
     r"\b(God|god|GOD|Jehovah|Yahweh|Yahveh|YHWH|YHVH|Elohim|Eloheinu|Adonai|Adonoi|"
@@ -88,10 +126,11 @@ def divine_name_hits(text):
     for n, line in enumerate(text.splitlines(), 1):
         for m in DIVINE_ENGLISH.finditer(line):
             hits.append((n, m.group(0)))
-        plain = NIKUD.sub("", line)
+        plain = re.sub(r"[֑-ׇ͏]", "", line)
         if DIVINE_HEB_LOOSE.search(plain):
             hits.append((n, "the four-letter Name"))
         for tok in HEB_TOKEN.findall(line):
+            tok = norm(tok)
             letters = _letters_only(tok)
             if "יהוה" in letters:
                 hits.append((n, tok))
@@ -105,14 +144,15 @@ def divine_name_hits(text):
                     core = core[1:]
                 else:
                     break
-            # Pointed forms that are Names (unpointed spellings are ordinary words).
-            if letters == "אדני" and "ָ" in tok.split("נ")[-1]:  # kamatz under nun: Ado-nai
+            # Pointed forms that are Names (the unpointed spellings are ordinary words).
+            cl = clusters(tok)
+            if letters == "אדני" and KAMATZ in cl[2][1]:  # Ado-nai, not אֲדֹנִי (my master)
                 hits.append((n, tok))
-            if letters == "שדי" and "\u05BC" in tok and "\u05C2" not in tok:  # Shad-dai (not שָׂדַי, my field)
-                hits.append((n, tok))  # Shad-dai with dagesh
-            if letters == "אל" and "ֵ" in tok:  # tzere: the Name, not אֶל
+            if letters == "שדי" and DAGESH in cl[1][1] and SIN_DOT not in cl[0][1]:  # not שָׂדַי (my field)
                 hits.append((n, tok))
-            if letters == "יה" and "ּ" in tok and "ָ" in tok:  # yud-heh with mappik
+            if letters == "אל" and TSERE in cl[0][1]:  # not אֶל (to)
+                hits.append((n, tok))
+            if letters == "יה" and DAGESH in cl[1][1] and KAMATZ in cl[0][1]:  # with mappik
                 hits.append((n, tok))
     return hits
 
@@ -124,91 +164,247 @@ def soft_name_notes(text):
             notes.append(f"line {n}: 'G-d'. Our books write 'Hashem' in English.")
         if re.search(r"\bgods\b", line, re.I):
             notes.append(f"line {n}: 'gods'. Check this is really needed.")
-        if "אלק" in _letters_only(line) or "ד׳" in line or "ד'" in line:
+        if re.search(r"(?<![א-ת])[ול]?אלק", _letters_and_spaces(line)) or "ד׳" in line:
             notes.append(f"line {n}: a substitute Name (אלקים / ד׳). Our books use ה׳ in Hebrew; check it.")
     return notes
 
 
-# ---------------------------------------------------------------- word list
+def _letters_and_spaces(s):
+    return re.sub(r"[֑-ׇ͏]", "", s)
 
 
-class WordList:
-    def __init__(self, path):
-        self.path = path
-        self.ok = os.path.exists(path)
-        self.by_plain = {}  # letters-only (finals normalized) -> list of rows
-        self.by_pointed = {}  # pointed form -> row
-        if not self.ok:
-            return
-        with open(path, encoding="utf-8-sig", newline="") as f:
+# ---------------------------------------------------------------- the lexicon
+
+
+def affix_tag(row):
+    """A short tag for a prefix/suffix row on the list, e.g. 'ה' for הַ־, 'וי' for וַיּ־."""
+    h = norm(row["hebrew"])
+    letters = _letters_only(h)
+    if row["_pos"] == "prefix":
+        if letters == "ה" and HATAF_PATACH in h:
+            return "p:ה?"
+        return "p:" + letters
+    if letters == "ך":
+        return "s:ךָ" if KAMATZ in h.split("ך")[-1] else "s:ךְ"
+    if letters == "ה":
+        return "s:הּ" if DAGESH in h else "s:ה"
+    return "s:" + letters.translate(FINALS).replace("מ", "ם").replace("נ", "ן") if letters in ("מ", "נ") else "s:" + letters
+
+
+class Lexicon:
+    def __init__(self, words_path):
+        self.path = words_path
+        self.ok = os.path.exists(words_path)
+        self.rows = []
+        self.by_id = {}
+        self.by_pointed = {}  # NFC pointed form -> [rows]
+        self.by_plain = {}  # letters only, finals normalized -> [rows] (no affixes)
+        self.verbs_by_root = {}  # root letters -> [verb rows]
+        self.affix = {}  # tag -> row
+        self.forms = {}  # NFC pointed form -> (list word, gloss, file)
+        self.forms_plain = {}  # plain -> (list word, gloss, file)
+        self.names_single = set()  # plain keys
+        self.names_multi = []  # tuples of plain keys
+        if self.ok:
+            self._load_words()
+        self._load_forms_and_names()
+
+    def _load_words(self):
+        with open(self.path, encoding="utf-8-sig", newline="") as f:
             for row in csv.DictReader(f):
-                heb = (row.get("hebrew") or "").strip()
+                heb = norm(row.get("hebrew") or "")
                 if not heb:
                     continue
+                row["hebrew"] = heb
+                row["id"] = (row.get("id") or heb).strip()
                 try:
                     row["_level"] = int(str(row.get("level", "")).strip())
                 except ValueError:
                     row["_level"] = 99
                 row["_pos"] = (row.get("pos") or "").strip().lower()
-                self.by_pointed.setdefault(heb, row)
+                row["_affix"] = row["_pos"] in ("prefix", "suffix")
+                self.rows.append(row)
+                self.by_id[row["id"]] = row
+                self.by_pointed.setdefault(heb.replace("־", ""), []).append(row)
+                self.by_pointed.setdefault(heb, []).append(row)
+                if row["_affix"]:
+                    self.affix.setdefault(affix_tag(row), row)
+                    continue
                 self.by_plain.setdefault(plain_key(heb), []).append(row)
+                if self.is_verb(row):
+                    for k in {plain_key(heb), plain_key(row.get("root") or "")}:
+                        if len(k) >= 2:
+                            self.verbs_by_root.setdefault(k, []).append(row)
 
+    @staticmethod
+    def is_verb(row):
+        p = row["_pos"]
+        return "verb" in p or p == "v" or "פועל" in p
+
+    def _load_forms_and_names(self):
+        for p in sorted(glob.glob(os.path.join(BOOKS_DIR, "book-*", "FORMS.csv"))):
+            with open(p, encoding="utf-8-sig", newline="") as f:
+                rd = csv.reader(f)
+                for rec in rd:
+                    if len(rec) < 2 or not re.search("[א-ת]", rec[0]):
+                        continue  # header or blank
+                    form, word = norm(rec[0]), norm(rec[1])
+                    gloss = rec[2].strip() if len(rec) > 2 else ""
+                    val = (word, gloss, os.path.relpath(p, ROOT))
+                    self.forms.setdefault(form, val)
+                    self.forms_plain.setdefault(plain_key(form), val)
+        for p in sorted(glob.glob(os.path.join(BOOKS_DIR, "book-*", "NAMES.md"))):
+            text = open(p, encoding="utf-8").read()
+            for line in text.splitlines():
+                for piece in re.split(r"[,;()\[\]|:׃.]", line):
+                    toks = [plain_key(t) for t in HEB_TOKEN.findall(piece)]
+                    toks = [t for t in toks if t]
+                    if len(toks) == 1:
+                        self.names_single.add(toks[0])
+                    elif len(toks) > 1:
+                        self.names_multi.append(tuple(toks))
+
+    # -- lookups
+
+    def word_rows(self, s, book=None):
+        """Rows for a word written in new_words / review_words / FORMS.csv."""
+        s = norm(s)
+        rows = self.by_pointed.get(s) or self.by_pointed.get(s.replace("־", ""))
+        if not rows:
+            rows = self.by_plain.get(plain_key(s)) or []
+        if book is not None and rows:
+            same = [r for r in rows if r["_level"] == book]
+            if same:
+                return same
+            return [min(rows, key=lambda r: r["_level"])]
+        return list(rows)
+
+    def is_name(self, plain):
+        if plain in self.names_single:
+            return True
+        for rest, _ in prefix_options(plain):
+            if rest in self.names_single and rest != plain:
+                return True
+        return False
+
+    @functools.lru_cache(maxsize=None)
     def lookup(self, token):
-        """Find the word-list row for a token in the text. Returns (row, how) or (None, None)."""
-        if token in self.by_pointed:
-            return self.by_pointed[token], "exact"
-        letters = _letters_only(token)
+        """Match a token from the text. Returns (rows, affix tags, how)."""
+        t = norm(token)
+        rows = [r for r in self.by_pointed.get(t, []) if not r["_affix"]]
+        if rows:
+            return rows, (), "exact"
+        if t in self.forms:
+            return self.word_rows(self.forms[t][0]), (), "FORMS.csv"
+        letters = _letters_only(t)  # keep final letters so endings like ־ים match
+        cl = clusters(t)
         best = None
-        for stem, stripped, is_future in candidates(letters):
-            rows = self.by_plain.get(stem.translate(FINALS))
-            if not rows:
-                continue
-            if is_future:
-                rows = [r for r in rows if "verb" in r["_pos"] or r["_pos"].startswith("v") or "פועל" in r["_pos"]]
-                if not rows:
-                    continue
-            row = min(rows, key=lambda r: r["_level"])
-            if best is None or stripped < best[1]:
-                best = (row, stripped)
-            if stripped == 0:
-                break
-        if best:
-            return best[0], ("exact" if best[1] == 0 else "form")
-        return None, None
-
-
-def plain_key(heb):
-    return _letters_only(heb).translate(FINALS)
-
-
-def candidates(letters):
-    """Yield (stem, letters stripped, used future prefix) from a token, simplest first."""
-    seen = set()
-    out = []
-    pre_options = [(letters, 0)]
-    p = letters
-    k = 0
-    while len(p) > 2 and p[0] in PREFIX_LETTERS and k < 3:
-        p = p[1:]
-        k += 1
-        pre_options.append((p, k))
-    for base, k in pre_options:
-        bases = [(base, k, False)]
-        if len(base) > 3 and base[0] in FUTURE_PREFIXES:
-            bases.append((base[1:], k + 1, True))
-        for b, kk, fut in bases:
+        for pre, pre_letters in prefix_options(letters):
+            k = len(pre_letters)
+            ptags = self._prefix_tags(cl, k, future=False)
+            # FORMS.csv after a prefix: וְלִי, בְּאוֹתוֹ ...
+            if k and pre.translate(FINALS) in self.forms_plain:
+                cand = (k, self.word_rows(self.forms_plain[pre.translate(FINALS)][0]), ptags, "FORMS.csv")
+                best = _better(best, cand)
             for suf in [""] + SUFFIXES:
-                if suf and not b.endswith(suf):
+                if suf and not pre.endswith(suf):
                     continue
-                stem = b[: len(b) - len(suf)] if suf else b
+                stem = (pre[: len(pre) - len(suf)] if suf else pre).translate(FINALS)
                 if len(stem) < 2:
                     continue
-                key = (stem, fut)
-                if key in seen:
-                    continue
-                seen.add(key)
-                out.append((stem, kk + len(suf), fut))
-    out.sort(key=lambda x: (x[1], x[2]))
+                stags = self._suffix_tags(cl, suf) if suf else []
+                cost = k + len(suf)
+                rows = self.by_plain.get(stem)
+                if rows:
+                    tags = ptags + stags
+                    if "ה?" in [x[2:] for x in tags]:
+                        tags = [x for x in tags if x != "s:ה?"]
+                        if any(r["_pos"] == "noun" for r in rows):
+                            tags.append("s:ה")
+                    best = _better(best, (cost, rows, tags, "list"))
+                # Verb forms: present tense (שׁוֹמֵר), future (יֹאמַר), hollow verbs.
+                vrows = self.verbs_by_root.get(stem) or self.verbs_by_root.get(_drop_mater(stem))
+                if vrows:
+                    extra = 0 if stem in self.verbs_by_root else 2
+                    best = _better(best, (cost + extra, vrows, ptags + stags, "verb form"))
+                if len(stem) >= 3 and stem[0] in FUTURE_PREFIXES:
+                    fs = stem[1:]
+                    frows = self.verbs_by_root.get(fs) or self.verbs_by_root.get(_drop_mater(fs))
+                    if frows:
+                        ftags = self._prefix_tags(cl, k, future=True) + stags
+                        best = _better(best, (cost + 1 + (0 if fs in self.verbs_by_root else 2), frows, ftags, "verb form"))
+            if best and best[0] <= k:
+                break
+        if best is None:
+            return [], (), None
+        tags = tuple(dict.fromkeys(x for x in best[2] if not x.endswith("?")))
+        return best[1], tags, best[3]
+
+    @staticmethod
+    def _prefix_tags(cl, k, future):
+        tags = []
+        for i in range(k):
+            letter, marks = cl[i]
+            if letter == "ה":
+                tags.append("p:ה?" if HATAF_PATACH in marks else "p:ה")
+            elif letter == "ו" and future and i == k - 1 and PATACH in marks and len(cl) > i + 1 and cl[i + 1][0] == "י":
+                tags.append("p:וי")
+            else:
+                tags.append("p:" + letter)
+        return tags
+
+    @staticmethod
+    def _suffix_tags(cl, suf):
+        tags = []
+        for tg in SUFFIX_TAGS.get(suf, []):
+            if tg == "ך?":
+                tags.append("s:ךָ" if KAMATZ in cl[-1][1] else "s:ךְ")
+            elif tg == "ה?":
+                tags.append("s:הּ" if DAGESH in cl[-1][1] else "s:ה?")
+            else:
+                tags.append("s:" + tg)
+        return tags
+
+    def affix_rows(self, tags):
+        out = []
+        for tg in tags:
+            r = self.affix.get(tg)
+            if r:
+                out.append(r)
+        return out
+
+
+def _better(best, cand):
+    if best is None or cand[0] < best[0]:
+        return cand
+    return best
+
+
+def _drop_mater(stem):
+    """Drop a ו or י inside a short stem: שׁוֹמֵר -> שמר, בּוֹא -> בא."""
+    for i in range(1, len(stem)):
+        if stem[i] in "וי":
+            s = stem[:i] + stem[i + 1:]
+            if len(s) >= 2:
+                return s
+    return stem
+
+
+@functools.lru_cache(maxsize=None)
+def prefix_options(letters):
+    """All ways to read the front of a word as prefixes, in Hebrew order: ו, ש, (ב ל כ מ), ה."""
+    out = [(letters, "")]
+    slots = [("ו",), ("ש",), ("ב", "ל", "כ", "מ"), ("ה",)]
+
+    def walk(rest, taken, slot):
+        for s in range(slot, len(slots)):
+            if len(rest) > 2 and rest[0] in slots[s]:
+                nr, nt = rest[1:], taken + rest[0]
+                out.append((nr, nt))
+                walk(nr, nt, s + 1)
+
+    walk(letters, "", 0)
+    out.sort(key=lambda x: len(x[1]))
     return out
 
 
@@ -270,14 +466,28 @@ class Chapter:
             return None
         return (self.book - 1) * CHAPTERS_PER_BOOK + self.chapter
 
-    def hebrew_uses(self):
-        """Hebrew tokens in the story text, in order: (token, glossed, line number, gloss)."""
+    @functools.lru_cache(maxsize=None)
+    def hebrew_uses(self, lex):
+        """Hebrew words in the story text, in order, skipping '> ' quote lines and names.
+        Each: (token, glossed, line number, gloss)."""
         uses = []
         for off, line in enumerate(self.body.splitlines()):
-            for m in HEB_TOKEN.finditer(line):
-                tok = m.group(0).strip("'\"")
+            if is_quote_line(line):
+                continue
+            found = [(m, norm(m.group(0)).strip("'\"")) for m in HEB_TOKEN.finditer(line)]
+            skip = set()
+            plains = [plain_key(t) for _, t in found]
+            for name in lex.names_multi:
+                n = len(name)
+                for i in range(len(found) - n + 1):
+                    first_ok = plains[i] == name[0] or any(r == name[0] for r, _ in prefix_options(plains[i]))
+                    if first_ok and tuple(plains[i + 1:i + n]) == name[1:]:
+                        skip.update(range(i, i + n))
+            for i, (m, tok) in enumerate(found):
+                if i in skip or lex.is_name(plains[i]):
+                    continue
                 after = line[m.end():]
-                g = re.match(r"\s*\(([^)]*)\)", after)
+                g = re.match(r"[\"'”’]?\s*\(([^)]*)\)", after)
                 uses.append((tok, bool(g), self.body_start_line + off, g.group(1) if g else None))
         return uses
 
@@ -292,24 +502,27 @@ def is_letter_only(tok):
     return False
 
 
-def story_text_for_counting(body):
+def story_text_for_counting(body, drop_quotes=False):
+    if drop_quotes:
+        body = "\n".join("" if is_quote_line(l) else l for l in body.splitlines())
     t = re.sub(r"\s*\([^)]*\)", "", body)  # glosses do not count toward sentence length
+    t = re.sub(r"(?m)^\s*>\s?", "", t)
     t = t.replace("*", "").replace("_", "")
     for abbr in ("Mr.", "Mrs.", "Dr.", "Rav.", "R.", "St.", "Mt."):
         t = t.replace(abbr, abbr[:-1])
     return t
 
 
-WORD_RE = re.compile(r"[A-Za-z0-9א-ת][A-Za-z0-9א-ת֑-ׇ'’:\-]*")
+WORD_RE = re.compile(f"[A-Za-z0-9א-ת][A-Za-z0-9א-ת{MARKS}'’:\\-]*")
 
 
 def sentences(body):
     out = []
-    for para in re.split(r"\n\s*\n", story_text_for_counting(body)):
+    for para in re.split(r"\n\s*\n", story_text_for_counting(body, drop_quotes=True)):
         para = " ".join(para.split())
         if not para:
             continue
-        for s in re.split(r"(?<=[.!?…])[\"'”’)]*\s+", para):
+        for s in re.split(r"(?<=[.!?…:׃])[\"'”’)]*\s+", para):
             if s.strip():
                 out.append(s.strip())
     return out
@@ -332,11 +545,35 @@ def load_all_chapters():
     return chs
 
 
-def lemma_key(words, tok):
-    row, _ = words.lookup(tok) if words.ok else (None, None)
-    if row is not None:
-        return (row.get("id") or row["hebrew"]).strip(), row
-    return "?" + plain_key(tok), None
+class Series:
+    """What every chapter teaches and uses, by word id."""
+
+    def __init__(self, lex, chapters):
+        self.lex = lex
+        self.chapters = chapters
+        self.by_index = {c.global_index: c for c in chapters}
+        self.taught_at = {}  # id -> chapter
+        for c in chapters:
+            for w in c.list_meta("new_words"):
+                for r in lex.word_rows(w, c.book):
+                    self.taught_at.setdefault(r["id"], c)
+        self._used = {}
+
+    def used_ids(self, c):
+        if c.global_index not in self._used:
+            ids = set()
+            for tok, *_ in c.hebrew_uses(self.lex):
+                if is_letter_only(tok):
+                    continue
+                rows, tags, _ = self.lex.lookup(tok)
+                ids.update(r["id"] for r in rows)
+                ids.update(r["id"] for r in self.lex.affix_rows(tags))
+            self._used[c.global_index] = ids
+        return self._used[c.global_index]
+
+
+def where(c):
+    return f"Book {c.book} Ch {c.chapter}"
 
 
 # ---------------------------------------------------------------- the checks
@@ -366,12 +603,12 @@ class Report:
             print(f"  NOTE:    {s}")
 
 
-def check_chapter(path, words, all_chapters):
+def check_chapter(path, lex, series):
     ch = Chapter(path)
     rel = os.path.relpath(path, ROOT)
     r = Report(rel)
 
-    # Divine Name: whole file, front matter included.
+    # Divine Name: whole file, front matter and quote lines included.
     for n, what in divine_name_hits(ch.raw):
         r.divine.append(f"line {n}: '{what}'. Never write the Divine Name. Use 'Hashem' in English, ה׳ in Hebrew.")
     for s in soft_name_notes(ch.raw):
@@ -389,8 +626,8 @@ def check_chapter(path, words, all_chapters):
         r.problem(f"Front matter says book {book} but the file is in book-{fm.group(1)}.")
     if fm and chap is not None and int(fm.group(2)) != chap:
         r.problem(f"Front matter says chapter {chap} but the file is ch{fm.group(2)}.md.")
-    if book not in LIMITS:
-        r.problem("Front matter 'book' must be a number 1-7.")
+    if book not in LIMITS or chap is None:
+        r.problem("Front matter 'book' must be a number 1-7 and 'chapter' a number.")
         r.print()
         return r
 
@@ -400,7 +637,7 @@ def check_chapter(path, words, all_chapters):
         r.problem(f"No '{SECTION_NOTEBOOK}' section.")
     else:
         rows = [l for l in nb.splitlines() if l.strip().startswith("|")]
-        rows = [l for l in rows if not re.match(r"^\|\s*-", l.strip()) and "Hebrew" not in l]
+        rows = [l for l in rows if not re.match(r"^\|\s*:?-", l.strip()) and "Hebrew" not in l]
         if not rows:
             r.problem("The Keeper Notebook has no words in it.")
         if len(rows) > NOTEBOOK_MAX:
@@ -437,96 +674,125 @@ def check_chapter(path, words, all_chapters):
             short = s if len(s) < 90 else s[:87] + "..."
             r.problem(f"Sentence of {n} words (Book {book} limit {longest}): \"{short}\"")
 
-    # Hebrew words
     new_words = ch.list_meta("new_words")
     review_words = ch.list_meta("review_words")
     rng = NEW_WORDS_RANGE.get(book)
     if rng and not (rng[0] <= len(new_words) <= rng[1]):
         r.note(f"{len(new_words)} new words; the bible asks for {rng[0]}-{rng[1]} per chapter in Book {book}.")
 
-    uses = ch.hebrew_uses()
+    uses = ch.hebrew_uses(lex)
     for tok, glossed, ln, gloss in uses:
-        letters = _letters_only(tok)
         if not is_letter_only(tok) and not NIKUD.search(tok):
             r.problem(f"line {ln}: '{tok}' has no nekudos. Every Hebrew word needs full nekudos.")
 
-    if not words.ok:
-        r.note(f"Word list {os.path.relpath(words.path, ROOT)} not found yet: word, level, gloss and teaching checks skipped.")
+    if not lex.ok:
+        r.note(f"Word list {os.path.relpath(lex.path, ROOT)} not found: word, level, gloss and teaching checks skipped.")
         r.print()
         return r
 
-    # Everything in the series up to and including this chapter.
     gi = ch.global_index
-    taught_at = {}  # lemma -> global chapter index where first in new_words
-    for c in all_chapters:
-        for w in c.list_meta("new_words"):
-            k, _ = lemma_key(words, w)
-            taught_at.setdefault(k, (c.global_index, c))
+    taught_at = series.taught_at
 
-    def where(c):
-        return f"Book {c.book} Ch {c.chapter}"
+    def taught_by_now(row):
+        if row["_level"] < book:
+            return True  # an earlier book teaches it
+        t = taught_at.get(row["id"])
+        return t is not None and t.global_index <= gi
 
-    # Every word used: in list, level ok, taught already.
+    # Every word used: on the list, level ok, taught already.
     reported = set()
     for tok, glossed, ln, gloss in uses:
         if is_letter_only(tok):
             continue
-        k, row = lemma_key(words, tok)
-        if row is None:
+        rows, tags, how = lex.lookup(tok)
+        if not rows:
+            k = plain_key(tok)
             if k not in reported:
-                r.problem(f"line {ln}: '{tok}' is not in the word list (checked without prefixes and endings). "
-                          "Use a listed word, or ask account 1 to add it.")
+                r.problem(f"line {ln}: '{tok}' is not on the word list (checked without prefixes and endings). "
+                          f"Use a listed word, add the form to books/book-{book}/FORMS.csv, or a name to NAMES.md.")
                 reported.add(k)
             continue
-        if row["_level"] > book:
-            if k not in reported:
-                r.problem(f"line {ln}: '{tok}' ({row.get('english', '')}) is a level {row['_level']} word; Book {book} may use only level 1-{book}.")
-                reported.add(k)
+        key = tuple(sorted(x["id"] for x in rows))
+        ok_level = [x for x in rows if x["_level"] <= book]
+        if not ok_level:
+            if key not in reported:
+                x = rows[0]
+                r.problem(f"line {ln}: '{tok}' ({x.get('english', '')}) is a level {x['_level']} word; Book {book} may use only level 1-{book}.")
+                reported.add(key)
             continue
-        t = taught_at.get(k)
-        if (t is None or t[0] > gi) and (k, "taught") not in reported:
-            later = f" It is first taught in {where(t[1])}." if t else " It is not in any chapter's new_words."
-            r.problem(f"line {ln}: '{tok}' ({row.get('english', '')}) is used before it is taught.{later}")
-            reported.add((k, "taught"))
+        if not any(taught_by_now(x) for x in ok_level) and (key, "t") not in reported:
+            x = ok_level[0]
+            t = taught_at.get(x["id"])
+            later = f" It is first taught in {where(t)}." if t else " It is not in any chapter's new_words."
+            r.problem(f"line {ln}: '{tok}' ({x.get('english', '')}) is used before it is taught.{later}")
+            reported.add((key, "t"))
+        for a in lex.affix_rows(tags):
+            if a["_level"] > book and (a["id"], "l") not in reported:
+                r.problem(f"line {ln}: '{tok}' uses {a['hebrew']} ({a.get('english', '')}), a level {a['_level']} ending/prefix; Book {book} may use only level 1-{book}.")
+                reported.add((a["id"], "l"))
+            elif not taught_by_now(a) and (a["id"], "t") not in reported:
+                t = taught_at.get(a["id"])
+                later = f"first taught in {where(t)}" if t else "not in any chapter's new_words"
+                r.note(f"line {ln}: '{tok}' uses {a['hebrew']} ({a.get('english', '')}), {later}.")
+                reported.add((a["id"], "t"))
 
-    # new_words: in list, first time in the series, used in this chapter.
-    used_here = {lemma_key(words, t)[0] for t, *_ in uses if not is_letter_only(t)}
+    # new_words: on the list, first time in the series, used in this chapter.
+    used_here = series.used_ids(ch)
     for w in new_words:
-        k, row = lemma_key(words, w)
-        if row is None:
-            r.problem(f"new word '{w}' is not in the word list.")
+        wr = lex.word_rows(w, book)
+        if not wr:
+            r.problem(f"new word '{w}' is not on the word list.")
             continue
-        if row["_level"] > book:
-            r.problem(f"new word '{w}' is level {row['_level']}; Book {book} may teach only level 1-{book}.")
-        elif row["_level"] < book:
-            r.note(f"new word '{w}' is a level {row['_level']} word, taught here in Book {book}. Should an earlier book teach it?")
-        first = taught_at.get(k)
-        if first and first[0] != gi:
-            r.problem(f"new word '{w}' was already taught in {where(first[1])}.")
-        if k not in used_here:
-            r.problem(f"new word '{w}' is in new_words but never appears in the chapter text.")
+        x = wr[0]
+        if x["_level"] > book:
+            r.problem(f"new word '{w}' is level {x['_level']}; Book {book} may teach only level 1-{book}.")
+        elif x["_level"] < book:
+            r.note(f"new word '{w}' is a level {x['_level']} word, taught here in Book {book}. Should an earlier book teach it?")
+        first = taught_at.get(x["id"])
+        if first is not None and first.global_index != gi:
+            r.problem(f"new word '{w}' was already taught in {where(first)}.")
+        if x["id"] not in used_here:
+            r.problem(f"new word '{w}' is in new_words but the checker does not find it in the chapter text.")
     for w in review_words:
-        k, row = lemma_key(words, w)
-        if row is None:
-            r.problem(f"review word '{w}' is not in the word list.")
+        wr = lex.word_rows(w)
+        if not wr:
+            r.problem(f"review word '{w}' is not on the word list.")
             continue
-        t = taught_at.get(k)
-        if t is None or t[0] >= gi:
+        if not any(x["_level"] < book or (taught_at.get(x["id"]) is not None and taught_at[x["id"]].global_index < gi) for x in wr):
             r.problem(f"review word '{w}' has not been taught before this chapter.")
-        if k not in used_here:
-            r.problem(f"review word '{w}' is in review_words but never appears in the chapter text.")
+        if not any(x["id"] in used_here for x in wr):
+            r.problem(f"review word '{w}' is in review_words but the checker does not find it in the chapter text.")
 
-    # Glosses: first 3 uses in the whole book glossed, later uses not.
+    # Glosses: a word of this book's level is glossed in its first 3 uses in the book, then never.
+    # Words of earlier levels are never glossed.
     count = {}
-    for c in all_chapters:
+    homograph_noted = set()
+    for c in series.chapters:
         if c.book != book or c.global_index > gi:
             continue
-        for tok, glossed, ln, gloss in c.hebrew_uses():
+        for tok, glossed, ln, gloss in c.hebrew_uses(lex):
             if is_letter_only(tok):
                 continue
-            k, row = lemma_key(words, tok)
+            rows, tags, how = lex.lookup(tok)
+            rows = [x for x in rows if x["_level"] <= book]
+            if not rows:
+                continue
+            here = c.global_index == gi
+            this_level = [x for x in rows if x["_level"] == book]
+            if not this_level:
+                if here and glossed:
+                    r.problem(f"line {ln}: '{tok}' ({gloss}) is a level {rows[0]['_level']} word from an earlier book; "
+                              "earlier words are never glossed.")
+                continue
+            if len(rows) > 1 and not glossed:
+                # Same spelling as another word (e.g. אַף nose / also): can't tell which, so don't count it.
+                if here and tok not in homograph_noted:
+                    r.note(f"line {ln}: '{tok}' is spelled like two words on the list; check its gloss by hand.")
+                    homograph_noted.add(tok)
+                continue
+            k = this_level[0]["id"]
             count[k] = count.get(k, 0) + 1
-            if c.global_index != gi or row is None or row["_level"] > book:
+            if not here:
                 continue
             nth = count[k]
             if nth <= GLOSSED_USES and not glossed:
@@ -538,46 +804,52 @@ def check_chapter(path, words, all_chapters):
     return r
 
 
-def comeback_report(book, words, all_chapters):
+def comeback_report(book, lex, series):
     r = Report(f"Book {book} comebacks (each word returns {', '.join(map(str, COMEBACKS))} chapters after it is taught, +/-1)")
-    if not words.ok:
-        r.note("Word list not found yet: comeback check skipped.")
+    if not lex.ok:
+        r.note("Word list not found: comeback check skipped.")
         r.print()
         return r
-    by_index = {c.global_index: c for c in all_chapters}
-    used = {}
-    for c in all_chapters:
-        used[c.global_index] = {lemma_key(words, t)[0] for t, *_ in c.hebrew_uses() if not is_letter_only(t)}
     lo_g = (book - 1) * CHAPTERS_PER_BOOK + 1
     hi_g = book * CHAPTERS_PER_BOOK
     waiting = 0
-    seen = set()
-    for c in all_chapters:
-        for w in c.list_meta("new_words"):
-            k, row = lemma_key(words, w)
-            if k in seen:
+    for wid, c in sorted(series.taught_at.items(), key=lambda kv: kv[1].global_index):
+        t = c.global_index
+        w = lex.by_id[wid]["hebrew"]
+        for gap in COMEBACKS:
+            due = t + gap
+            if not (lo_g <= due <= hi_g):
                 continue
-            seen.add(k)
-            t = c.global_index
-            for gap in COMEBACKS:
-                due = t + gap
-                if not (lo_g <= due <= hi_g):
-                    continue
-                window = [g for g in (due - 1, due, due + 1) if g > t]
-                written = [g for g in window if g in by_index]
-                if any(k in used[g] for g in written):
-                    continue
-                dch = (due - 1) % CHAPTERS_PER_BOOK + 1
-                dbk = (due - 1) // CHAPTERS_PER_BOOK + 1
-                if len(written) < len(window):
-                    waiting += 1
-                    continue  # part of the window is not written yet
-                r.problem(f"'{w}' (taught Book {c.book} Ch {c.chapter}) must come back {gap} chapters later: "
-                          f"Book {dbk} Ch {dch} (+/-1), but it does not.")
+            window = [g for g in (due - 1, due, due + 1) if g > t]
+            written = [g for g in window if g in series.by_index]
+            if any(wid in series.used_ids(series.by_index[g]) for g in written):
+                continue
+            if len(written) < len(window):
+                waiting += 1
+                continue  # part of the window is not written yet
+            dch = (due - 1) % CHAPTERS_PER_BOOK + 1
+            dbk = (due - 1) // CHAPTERS_PER_BOOK + 1
+            r.problem(f"'{w}' (taught {where(c)}) must come back {gap} chapters later: "
+                      f"Book {dbk} Ch {dch} (+/-1), but it does not.")
     if waiting:
         r.note(f"{waiting} comebacks fall in chapters not written yet; they will be checked when those chapters arrive.")
     r.print()
     return r
+
+
+def explain(lex, word):
+    rows, tags, how = lex.lookup(word)
+    t = norm(word)
+    if lex.is_name(plain_key(t)):
+        print(f"{word}: a name (NAMES.md), skipped.")
+        return
+    if not rows:
+        print(f"{word}: not found on the list.")
+        return
+    for x in rows:
+        print(f"{word}: {x['hebrew']} ({x.get('english', '')}), level {x['_level']}, id {x['id']}  [{how}]")
+    for a in lex.affix_rows(tags):
+        print(f"   with {a['hebrew']} ({a.get('english', '')}), level {a['_level']}")
 
 
 def main():
@@ -585,18 +857,23 @@ def main():
     ap.add_argument("files", nargs="*", help="chapter files")
     ap.add_argument("--book", type=int, help="check every chapter of this book plus comebacks")
     ap.add_argument("--words", default=DEFAULT_WORDS, help="word list CSV (default words/core.csv)")
+    ap.add_argument("--why", nargs="+", help="show how these Hebrew words are matched to the list")
     a = ap.parse_args()
+    lex = Lexicon(a.words)
+    if a.why:
+        for w in a.why:
+            explain(lex, w)
+        return 0
     if not a.files and not a.book:
         ap.print_help()
         return 1
-    words = WordList(a.words)
-    all_ch = load_all_chapters()
+    series = Series(lex, load_all_chapters())
     files = list(a.files)
     if a.book:
         files += chapter_files(a.book)
-    reports = [check_chapter(f, words, all_ch) for f in files]
+    reports = [check_chapter(f, lex, series) for f in files]
     if a.book:
-        reports.append(comeback_report(a.book, words, all_ch))
+        reports.append(comeback_report(a.book, lex, series))
     bad = sum(1 for r in reports if r.problems or r.divine)
     print(f"\n{len(reports) - bad} passed, {bad} with problems.")
     if any(r.divine for r in reports):
