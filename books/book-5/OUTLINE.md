@@ -4,7 +4,7 @@ Writer: account 6. Status: outline, ready for chapters.
 
 ## Where we start, where we end
 
-**Start (where Book 4 ends, per the bible):** Dod Eitan is free and Key 4 is safe. The Keepers hold Keys 1, 2 and 4; the Collector holds Key 3. Kivi is 12, Noam 13, Shimmy 12. (Details will be matched to `books/book-4/OUTLINE.md` when it appears.)
+**Start (where Book 4 ends):** Dod Eitan is free and Key 4 is safe. The Keepers hold Keys 1, 2 and 4; the Collector holds Key 3 and boasts he knows where Key 5 is. Under the lining of Key 4's box was a page in Rashi script in Binyamin's hand, with Tehillim 122:2 and the words שַׁעַר הָאֲרָיוֹת, and a gold ה lay under Kivi's pillow. That summer Zeidy took Kivi up to Yerushalayim to Binyamin, who only smiled: "לֹא עַכְשָׁו. When it is time, you will know." Book 5 opens the next spring, ten months later: Kivi is 12, Noam 13, Shimmy 12 (Grade 6). The page from Key 4's box is in Kivi's Keeper Notebook; the boys have been to the Lions' Gate twice and found nothing.
 
 **End (where Book 6 begins):** Key 5 has been found and then stolen on Shavuos morning at the Kosel, so the Collector holds Keys 3 and 5. The boys know that Key 6 lies "far north, in the mountains, with the king who chose", Kivi read the tiny words on Key 5 before it was taken: בְּהַר הַצָּפוֹן, אֵצֶל הַמֶּלֶךְ אֲשֶׁר בָּחַר (in the mountain of the north, with the king who chose), which Book 6 opens with. The book ends with the Collector's black card with a gold ו under Kivi's pillow (as in Books 1-2, the Collector's gold letter names the Key he hunts next).
 
@@ -26,7 +26,7 @@ Writer: account 6. Status: outline, ready for chapters.
 
 Binyamin's small army Tanach has pinholes pricked under single letters of certain pesukim. Hold the page to the light and they shine.
 
-1. Tehillim 122:2, "עֹמְדוֹת הָיוּ רַגְלֵינוּ בִּשְׁעָרַיִךְ יְרוּשָׁלָ͏ִם": pinholes spell שַׁעַר (Ch 3).
+1. Tehillim 122:2, "עֹמְדוֹת הָיוּ רַגְלֵינוּ בִּשְׁעָרַיִךְ יְרוּשָׁלָ͏ִם", from the page in Key 4's box (Book 4) with שַׁעַר הָאֲרָיוֹת; in the Tanach, pinholes on that page spell גּוּר (Ch 3).
 2. Bereishis 49:9 "גּוּר אַרְיֵה יְהוּדָה" with Rashi "בַּתְּחִלָּה גּוּר ... וּלְבַסּוֹף אַרְיֵה": the Lions' Gate, and a cub scratched on a stone there (Ch 7).
 3. Shmuel II 1:23 "מִנְּשָׁרִים קַלּוּ מֵאֲרָיוֹת גָּבֵרוּ": Ammunition Hill; pinholes spell מִגְדָּל (Ch 9).
 4. Shir HaShirim 4:4 "כְּמִגְדַּל דָּוִיד ... אֶלֶף הַמָּגֵן תָּלוּי עָלָיו": the Tower of David (Ch 13).
@@ -65,7 +65,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 
 **3. Holes of Light**
 - What happens: At the Levi apartment, Shimmy (just landed, starving) holds a page up to the lamp to read the tiny print, and the page sparkles: someone has pricked pinholes under single letters. Kivi notices they are only on certain pesukim. The boys write out the pricked letters from Tehillim 122.
-- Cliffhanger: The pricked letters spell שַׁעַר. And one page is missing: someone cut Bereishis 49 out with a razor, long ago.
+- Cliffhanger: The pricked letters spell גּוּר (cub). Not a gate: a cub. And one page is missing: someone cut Bereishis 49 out with a razor, long ago.
 - New words: אוֹת, חָשַׁב, סָפַר, נִפְלָא
 - Review words: מָהִיר, צָרָה, כִּיס, רְחוֹב, תְּפִלָּה, סֵפֶר, כָּתַב, מִכְתָּב, אֱמֶת
 - Code: the pinholes. The Code corner gives the letters in order; the boy reads the word before Kivi does.
