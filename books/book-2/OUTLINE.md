@@ -32,6 +32,8 @@
 
 **Collector hints (bible: Mr. Thorne):** Ch 1, Mr. Thorne on the plane, peppermint, a heavy silver ring with a dark stone, the night the map is stolen. Ch 23, the dark corridor where Grell stood smells of old leather and peppermint; Kivi thinks of the plane and shrugs. Ch 24, the Collector's voice on Grell's phone, and a ring tapping on wood. Ch 39, right after Key 2 is found, Mr. Thorne comes to the seudah as a Hurva donor and says "a spring, an עַיִן, as you say," a word nobody told him. Kivi notices, and lets it go.
 
+**Wonder (HoS, 2026-12-02; art/WONDER.md):** one real wonder per chapter, each explained within 5 chapters. No magic. Book 2's big ones: the giant quarry under the Old City, a cistern with a boat, a whispering passage, bats at dusk, a flash flood, a hand-cut water tunnel; and Keeper-work: Keys that ring a note, letters in glow paint, writing that shows on breath or over heat, a stone door on a pivot, a counterweight step, a shadow message.
+
 **Holy places:** the boys go through the Western Wall tunnels and old cisterns. They never go under or onto Har HaBayis. Zeidy draws that line in Chapter 27.
 
 ---
@@ -44,6 +46,7 @@ Somewhere over the sea, Kivi wakes in the dark plane. A hand with a jagged white
 - **New:** שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע
 - **Review:** from Book 1: מַפְתֵּחַ, סוֹד, אוֹצָר, שֶׁלֶג, אוֹר, חֹשֶׁךְ, לַיְלָה, יָד, אִישׁ
 - **Code:** no (the stolen map is the hook).
+- **Wonder:** In the dark plane, a faint green glow shows through Kivi's red scarf: the א on Key 1, painted long ago with paint that drinks light (explained Ch 3).
 
 ### 2. Welcome to Yerushalayim
 At the airport, Dod Eitan and Noam meet them; Ari is pale with bar mitzvah nerves. Zeidy, calm, unpicks one seam of Kivi's red scarf: the real half-map is sewn inside. The one stolen on the plane was a copy Zeidy drew, with one word changed. From the Levis' balcony they see the walls of the Old City.
@@ -51,6 +54,7 @@ At the airport, Dod Eitan and Noam meet them; Ari is pale with bar mitzvah nerve
 - **New:** תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת
 - **Review:** שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע; from Book 1: עִיר, חוֹמָה, שַׁעַר, אָב, אָח, בַּיִת, חַלּוֹן, יוֹם, שֶׁמֶשׁ
 - **Code:** a mini puzzle: which word did Zeidy change on the copy? The reader compares two lines.
+- **Wonder:** Zeidy taps Key 1 on the brass bed rail: it rings one thin, clear note, like a spoon on a glass. "Every Key sings its own note." (Paid off Ch 20, 33, 39.)
 
 ### 3. The Map in the Scarf
 Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the dark, counting steps. After the war, Jews could not enter the Old City for 19 years, and the streets he knew were rubble. Only half the map is his; the other half went with "the boy who carried the light," Yosef Chai. The map's Hebrew labels show north (צָפוֹן) and the Hurva. The real map has a little tent (אֹהֶל) where the copy says שַׁעַר: in 1948, Reb Shmuel's bookbinder shop had a canvas awning, and the boys called it "the Ohel". Zeidy does not yet know if the shop still stands.
@@ -58,6 +62,7 @@ Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the
 - **New:** עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Review:** תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת; from Book 1: מַפְתֵּחַ, סוֹד, הַר, מִגְדָּל, דֶּרֶךְ, אֶבֶן, מָקוֹם, שֵׁם, שְׁנַיִם
 - **Code:** yes, the map's labels (north, four, the gate) placed on a simple drawing.
+- **Wonder:** Zeidy holds the map near the hot lamp: brown lines appear that were not there, a tiny ב beside the tent. Lemon-juice writing browns with heat. He also explains the glow paint from Ch 1.
 
 ### 4. Flashback: The British Leave (May 13, 1948)
 Mordechai, 11, and Yosef Chai, 12, watch the British soldiers march out of the Jewish Quarter at evening. Now the Quarter's few defenders stand alone, with the enemy army (אוֹיֵב, צָבָא) outside. Reb Shmuel the bookbinder pulls Mordechai into his cellar and shows him a small copper key with a ב on its head. "Can you keep a secret even when the sky is falling?"
@@ -65,6 +70,7 @@ Mordechai, 11, and Yosef Chai, 12, watch the British soldiers march out of the J
 - **New:** נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Review:** עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה, שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע; from Book 1: נֵר, אֵשׁ, חֹשֶׁךְ, מִלְחָמָה, מַחֲנֶה, דֶּלֶת, סֵפֶר, יֶלֶד
 - **Code:** no.
+- **Wonder:** Reb Shmuel presses one letter on a carved stone in his cellar wall and the stone swings on a hidden pivot. Key 2 rings a lower note than Key 1.
 
 ### 5. The Old Man's Door
 Present. With Dod Eitan, the boys go to Yosef Chai's house in the Quarter; they meet Yair, his great-grandson, who speaks only Hebrew. Yosef Chai is fine, but his drawers were dumped. He will not open his door to Zeidy. "Anyone can wear a white beard. Mordechai would know the word."
@@ -72,6 +78,7 @@ Present. With Dod Eitan, the boys go to Yosef Chai's house in the Quarter; they 
 - **New:** עַל, סְלִיחָה, הָיָה, אֶת
 - **Review:** נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה, תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת; from Book 1: זָהָב, דֶּלֶת, יָשַׁב, רָאָה, אָמַר, טוֹב, קוֹל, שֵׁם, נַעַר
 - **Code:** the password (the reader may guess; answer in Ch 6).
+- **Wonder:** Yosef Chai's door has an old glass pane, always a little foggy. Kivi notices faint marks in it (pay-off Ch 6).
 
 ### 6. The Password
 Kivi notices what is on Yosef Chai's door: a faded paper with the first notes of Hatikvah, and a lamp that is always lit. He whispers to Zeidy: תִּקְוָה (hope). The door opens and the two old men hold each other and cry. Yosef Chai's half-map is safe: the thief missed it, because it is hidden where the two boys hid it in 1948, under the Hurva.
@@ -79,6 +86,7 @@ Kivi notices what is on Yosef Chai's door: a faded paper with the first notes of
 - **New:** תִּקְוָה, אַתָּה, כֵּן, אַיִן
 - **Review:** עַל, סְלִיחָה, הָיָה, אֶת, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Code:** yes, the password (solved).
+- **Wonder:** Kivi breathes on the glass pane: a word appears in the fog, cut so lightly into the glass it shows only on breath: תִּקְוָה. That is the password.
 
 ### 7. Rooftops
 Noam and Yair race over the flat roofs of the Quarter after the Gray Coat; Kivi, who hates heights, follows with Shimmy. They lose him at a gap between two roofs. Kivi finds what he dropped: a page from Benny's tour-booking pad. Benny is the friendly tour guide the family hired that morning.
@@ -86,6 +94,7 @@ Noam and Yair race over the flat roofs of the Quarter after the Gray Coat; Kivi,
 - **New:** מַהֵר, נָפַל, עָלָה, יָרַד
 - **Review:** תִּקְוָה, אַתָּה, כֵּן, אַיִן, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Code:** no (but a clue: the booking page).
+- **Wonder:** At dusk, thousands of bats pour out of a crack under an old dome and show the boys where Grell vanished: a hidden gap. (Bats sleep in old cisterns and cracks by day.)
 
 ### 8. The Hurva
 Noam catches Kivi's wrist. Next day, Benny gives the family a tour of the Hurva: built, burned, rebuilt (בָּנָה, חָדָשׁ). Kivi reads the stone plaque about 1948 and sees a tiny ב carved low on an old stone by the courtyard (חָצֵר) steps. Shimmy, chatting, tells Benny far too much.
@@ -93,6 +102,7 @@ Noam catches Kivi's wrist. Next day, Benny gives the family a tour of the Hurva:
 - **New:** חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ
 - **Review:** מַהֵר, נָפַל, עָלָה, יָרַד, עַל, סְלִיחָה, הָיָה, אֶת, שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע
 - **Code:** yes, the plaque puzzle: three dates, which one is the day the Hurva fell?
+- **Wonder:** At 4 o'clock, sun through holes in a metal plate on the Hurva courtyard wall throws a shadow-shape of a ב onto one step: a Keeper shadow message.
 
 ### 9. Flashback: Two Halves (May 16-18, 1948)
 The siege. Mordechai and Yosef Chai carry messages through small holes the defenders knocked between houses, so they don't have to cross open streets. Water and bread run short ("דַּי," says Yosef Chai, "enough!"). Reb Shmuel tears a map in two: one half for each boy. "If one of you is caught, the other still has half." He sets the password: תִּקְוָה.
@@ -100,6 +110,7 @@ The siege. Mordechai and Yosef Chai carry messages through small holes the defen
 - **New:** שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי
 - **Review:** חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ, תִּקְוָה, אַתָּה, כֵּן, אַיִן, תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת
 - **Code:** yes, the reader learns why the password is תִּקְוָה (pay-off of Ch 6).
+- **Wonder:** The holes knocked between houses make the whole Quarter a maze you can cross without going outside.
 
 ### 10. Into the Dark
 Kivi tells Dod Eitan everything; Dod Eitan comes with them at night. Before eleven, they slip into the Hurva's lower level with the shamash's permission. Behind the stone with the ב, a niche, and in it Yosef Chai's half-map wrapped in oilcloth. Footsteps on the stairs. A flashlight.
@@ -107,6 +118,7 @@ Kivi tells Dod Eitan everything; Dod Eitan comes with them at night. Before elev
 - **New:** פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל
 - **Review:** שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי, מַהֵר, נָפַל, עָלָה, יָרַד, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Code:** no.
+- **Wonder:** Kivi presses the carved ב and the niche stone swings on its pivot, like the one in Ch 4.
 
 ## Part 2: Under the Stones (Chapters 11-20)
 
@@ -116,6 +128,7 @@ They escape through a low side passage Yair knows. By the light of Shimmy's phon
 - **New:** שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה
 - **Review:** פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל, חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Code:** yes, read the route on the joined map (numbers and directions).
+- **Wonder:** A whispering passage: Grell, far down the tunnel, sounds as if he is right next to their ears (a curved stone wall carries sound; explained Ch 13).
 
 ### 12. The Eye in the Stone
 They search the Quarter for a carved eye. Yair remembers one: on an old doorpost of a little grocery under a canvas awning (the map's אֹהֶל!), once a bookbinder's shop. The grocer is friendly. Kivi notices fresh white dust on the cellar door.
@@ -123,6 +136,7 @@ They search the Quarter for a carved eye. Yair remembers one: on an old doorpost
 - **New:** מָצָא, יָדַע, כִּי, רִאשׁוֹן
 - **Review:** שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי, עַל, סְלִיחָה, הָיָה, אֶת
 - **Code:** no (but a clue: the eye on the doorpost).
+- **Wonder:** The carved eye on the doorpost has a tiny hole for a pupil; at noon, a thin beam of sun through it lands exactly on the bricked cellar door.
 
 ### 13. The Bookbinder's Cellar
 Dod Eitan honestly asks the grocer first and he agrees. Seven steps down, eight amos to the wall, the stone that moves. The tunnel opens. Dod Eitan stays at the top to guard the door. Shimmy confesses he told Benny about the grocery at supper.
@@ -130,6 +144,7 @@ Dod Eitan honestly asks the grocer first and he agrees. Seven steps down, eight 
 - **New:** נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ
 - **Review:** מָצָא, יָדַע, כִּי, רִאשׁוֹן, פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל, תִּקְוָה, אַתָּה, כֵּן, אַיִן
 - **Code:** yes, the step-and-amah count from the map.
+- **Wonder:** The seventh step down sinks under Kivi's weight, and a stone slides away: an old counterweight, a heavy stone on a rope.
 
 ### 14. Flashback: The Gate (May 19, 1948)
 In the night, fighters blast through Zion Gate and reach the Quarter with men and supplies. Hope! By morning the gate is shut again and the Quarter is cut off. Reb Shmuel is hurt by falling stones. He tells Mordechai to hide the Key alone: "Under the ruin, in the עַיִן."
@@ -137,6 +152,7 @@ In the night, fighters blast through Zion Gate and reach the Quarter with men an
 - **New:** חַיִל, נִלְחַם, גַּם, רַחֲמִים
 - **Review:** נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ, שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה, מַהֵר, נָפַל, עָלָה, יָרַד
 - **Code:** no.
+- **Wonder:** In the shelling, Reb Shmuel shows Mordechai the Key's letter glowing green in the dark, and teaches him how glow paint works.
 
 ### 15. Locked In
 Underground: a dry cistern, steps cut in rock, Hebrew numbers scratched on the walls. Shimmy's phone battery drops. Kivi davens, and his fear steadies. He reads the numbers as a path.
@@ -144,6 +160,7 @@ Underground: a dry cistern, steps cut in rock, Hebrew numbers scratched on the w
 - **New:** בּוֹר, מִן, עַד, כַּף
 - **Review:** חַיִל, נִלְחַם, גַּם, רַחֲמִים, מָצָא, יָדַע, כִּי, רִאשׁוֹן, חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ
 - **Code:** yes, scratched numbers: which tunnel?
+- **Wonder:** A cistern so huge an old wooden boat still floats in it: Yerushalayim stored all its winter rain for the dry summer.
 
 ### 16. The Boy's Mark
 The voice is Yair, who came another way, a passage only his family knows. On the wall, a small ב scratched by a boy, and an arrow pointing down into a pit (בּוֹר).
@@ -151,6 +168,7 @@ The voice is Yair, who came another way, a passage only his family knows. On the
 - **New:** הִכָּה, שָׁמַר, ־ָם, אִם
 - **Review:** בּוֹר, מִן, עַד, כַּף, נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי, שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע
 - **Code:** no (clue: the ב mark).
+- **Wonder:** When the phones go dark, the ב scratched by boy Mordechai glows faint green: he had rubbed it with glow paint from his teacher's shop.
 
 ### 17. The Pit
 Yair's rope. Kivi goes down, because he is lightest, and he hates every second. At the bottom, a stone carved with an eye; inside it, wrapped in cloth, a copper key with a ב. The Key?
@@ -158,6 +176,7 @@ Yair's rope. Kivi goes down, because he is lightest, and he hates every second. 
 - **New:** מֵאָה, נָשָׂא, עִם, כֹּה
 - **Review:** הִכָּה, שָׁמַר, ־ָם, אִם, חַיִל, נִלְחַם, גַּם, רַחֲמִים, פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל, תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת
 - **Code:** yes, the carved eye stone has four Hebrew words around it; which one is the warning?
+- **Wonder:** In the pit, every sound comes back again and again. Counting the echo tells Kivi how deep the pit is.
 
 ### 18. Flashback: The Candle (May 21, 1948)
 Mordechai, alone in the tunnel with a candle, counts his steps. A great blast shakes the earth: the big domed shul of the Quarter (Tiferes Yisrael) is blown up. His candle goes out. He finishes the job in the dark: he puts a copper key in the eye stone. Then he touches something else in his pocket.
@@ -165,6 +184,7 @@ Mordechai, alone in the tunnel with a candle, counts his steps. A great blast sh
 - **New:** נֶפֶשׁ, עֵת, ־ְךָ
 - **Review:** מֵאָה, נָשָׂא, עִם, כֹּה, בּוֹר, מִן, עַד, כַּף, שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Code:** no.
+- **Wonder:** The great blast shakes the tunnel, and dust falls like snow in the dark.
 
 ### 19. Dod Eitan
 Dod Eitan arrives through Yair's passage, calm as stone. He bargains in the dark: the key for the boys. Kivi sends up the key. The Gray Coat walks away, slowly, as always. The boys are crushed, until Zeidy looks at Kivi's pencil rubbing of it: "That is not the Key. I made that one myself. From the handle of my mother's copper pot."
@@ -172,6 +192,7 @@ Dod Eitan arrives through Yair's passage, calm as stone. He bargains in the dark
 - **New:** אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת
 - **Review:** נֶפֶשׁ, עֵת, ־ְךָ, הִכָּה, שָׁמַר, ־ָם, אִם, מָצָא, יָדַע, כִּי, רִאשׁוֹן, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Code:** no.
+- **Wonder:** Dod Eitan uses the whispering passage from Ch 11: he speaks softly into the curved wall, and Grell turns the wrong way.
 
 ### 20. The Second Meaning
 Kivi opens his Keeper Notebook to the word עַיִן: eye; spring. The Key is in water, a spring under the Quarter. The boys win by remembering a word. Then Dod Eitan's phone buzzes.
@@ -179,6 +200,7 @@ Kivi opens his Keeper Notebook to the word עַיִן: eye; spring. The Key is i
 - **New:** מָלֵא, שָׂם, אֲשֶׁר
 - **Review:** אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, מֵאָה, נָשָׂא, עִם, כֹּה, נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ, עַל, סְלִיחָה, הָיָה, אֶת
 - **Code:** yes, the double meaning (the reader can solve it before Kivi).
+- **Wonder:** Zeidy taps the fake key: no note, only a dull clink. A real Key rings. (Planted Ch 2.)
 
 ## Part 3: The Spring (Chapters 21-30)
 
@@ -188,6 +210,7 @@ The breathing was Yosef Chai, who followed to guard him. Together, by touch, the
 - **New:** אִשָּׁה, בַּת, אָחוֹת, קָרָא
 - **Review:** מָלֵא, שָׂם, אֲשֶׁר, נֶפֶשׁ, עֵת, ־ְךָ, חַיִל, נִלְחַם, גַּם, רַחֲמִים, תִּקְוָה, אַתָּה, כֵּן, אַיִן
 - **Code:** yes, the counting song (the reader keeps it for Ch 29).
+- **Wonder:** A spring wells up inside the rock under the Quarter, in total dark: cold, clear water rising from the stone.
 
 ### 22. Shabbos
 Ari's bar mitzvah Shabbos. All hunting stops: no phones, no flashlights. Mothers and sisters bake and fuss; Ari reads in a shaking voice that grows strong. Kivi sees Benny in shul, with chalk-white dust on his shoes.
@@ -195,6 +218,7 @@ Ari's bar mitzvah Shabbos. All hunting stops: no phones, no flashlights. Mothers
 - **New:** אֵלֶּה, הֵם, אַל, עָמַד
 - **Review:** אִשָּׁה, בַּת, אָחוֹת, קָרָא, אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, בּוֹר, מִן, עַד, כַּף, מַהֵר, נָפַל, עָלָה, יָרַד
 - **Code:** no.
+- **Wonder:** The white dust on Benny's shoes is the soft white stone of the giant quarry under the Old City (Tzidkiyahu's Cave): Yair knows it by touch.
 
 ### 23. Following on Shabbos
 Kivi follows with no light and nothing in his pockets. He hears Benny and the Gray Coat speaking Hebrew in the dark corridor, and he understands enough: Motzei Shabbos, the old channel by the Kosel, to the spring.
@@ -202,6 +226,7 @@ Kivi follows with no light and nothing in his pockets. He hears Benny and the Gr
 - **New:** מוֹפֵת, כְּ־, אֶל, מִ־
 - **Review:** אֵלֶּה, הֵם, אַל, עָמַד, מָלֵא, שָׂם, אֲשֶׁר, הִכָּה, שָׁמַר, ־ָם, אִם, חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ
 - **Code:** yes, the overheard Hebrew: what did they say? (The reader translates.)
+- **Wonder:** Through an old water pipe, Kivi hears Grell's voice from a room two floors away (pipes carry sound).
 
 ### 24. The Gray Coat Speaks
 In a crowded shul, the Gray Coat will not touch him. He speaks quietly: the Collector wants the Hidden Library, and "a boy cannot stop what has already begun." He offers a deal. Kivi says no. Kivi goes straight to Abba and Zeidy and tells the truth.
@@ -209,6 +234,7 @@ In a crowded shul, the Gray Coat will not touch him. He speaks quietly: the Coll
 - **New:** מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה
 - **Review:** מוֹפֵת, כְּ־, אֶל, מִ־, אִשָּׁה, בַּת, אָחוֹת, קָרָא, מֵאָה, נָשָׂא, עִם, כֹּה, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי
 - **Code:** no.
+- **Wonder:** Zeidy tells of Keeper locks that open only to the right note, the way a glass can ring when its own note is sung.
 
 ### 25. Flashback: Lag BaOmer (May 27, 1948)
 The hand in the dark was the stranger in the long coat; the boys twist free and run. Next day, on Lag BaOmer, the Hurva is taken and blown up. From a shelter Mordechai sees its great dome fall. The bookbinder's tunnel entrance is buried in rubble.
@@ -216,6 +242,7 @@ The hand in the dark was the stranger in the long coat; the boys twist free and 
 - **New:** קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי
 - **Review:** מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, אֵלֶּה, הֵם, אַל, עָמַד, נֶפֶשׁ, עֵת, ־ְךָ, פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל
 - **Code:** no.
+- **Wonder:** From a roof, Mordechai sees the great dome of the Hurva fall.
 
 ### 26. Motzei Shabbos
 Havdalah. Then a race through the night to the Kosel plaza; Dod Eitan's friend, a night guard, lets them into the Western Wall tunnels. Zeidy comes with his cane.
@@ -223,6 +250,7 @@ Havdalah. Then a race through the night to the Kosel plaza; Dod Eitan's friend, 
 - **New:** עָבַר, גְּבוּל, נָטָה, דָּרַךְ
 - **Review:** קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, מוֹפֵת, כְּ־, אֶל, מִ־, אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה
 - **Code:** yes, the guard's password, built from words the reader knows.
+- **Wonder:** Deep in the tunnels, an ancient water channel cut into the rock, with the chisel marks still in it, and water still running.
 
 ### 27. Under the Kosel
 Deep along the ancient stones, the boys stop and daven. Zeidy tells them of the קֹדֶשׁ, the עֹלָה and the זֶבַח, and draws a line with his cane: "Never past here, toward the Har HaBayis." The map's side passage turns away, down and south.
@@ -230,6 +258,7 @@ Deep along the ancient stones, the boys stop and daven. Zeidy tells them of the 
 - **New:** אַף, ־ָהּ, וַיּ־, רֵיחַ
 - **Review:** עָבַר, גְּבוּל, נָטָה, דָּרַךְ, מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, מָלֵא, שָׂם, אֲשֶׁר, מָצָא, יָדַע, כִּי, רִאשׁוֹן
 - **Code:** no.
+- **Wonder:** A roar from far down the dry tunnel: a flash flood. Rain on the roofs of the Old City drains into the old channels all at once.
 
 ### 28. Water Rising
 Knee-deep, then waist-deep, in a narrow old water channel (like the one dug under King Chizkiyahu). Dod Eitan takes Zeidy back; the boys must go on or lose the Key forever.
@@ -237,6 +266,7 @@ Knee-deep, then waist-deep, in a narrow old water channel (like the one dug unde
 - **New:** מָוֶת, מֵת, נָשִׂיא, אָדוֹן
 - **Review:** אַף, ־ָהּ, וַיּ־, רֵיחַ, קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, אִשָּׁה, בַּת, אָחוֹת, קָרָא, נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ
 - **Code:** no.
+- **Wonder:** Waist-deep in a winding water tunnel cut by hand long ago, like the real tunnel King Chizkiyahu dug from the Gihon spring.
 
 ### 29. The Spring
 Yair is safe on a ledge. Beyond it, a still pool in the rock: the spring, the עַיִן. The boys sing Mordechai's counting song to find the spot. Kivi reaches into the cold water.
@@ -244,6 +274,7 @@ Yair is safe on a ledge. Beyond it, a still pool in the rock: the spring, the ע
 - **New:** עֵדָה, עָבַד, סֹפֵר, כָּרַת
 - **Review:** מָוֶת, מֵת, נָשִׂיא, אָדוֹן, עָבַר, גְּבוּל, נָטָה, דָּרַךְ, אֵלֶּה, הֵם, אַל, עָמַד, חַיִל, נִלְחַם, גַּם, רַחֲמִים
 - **Code:** yes, the counting song from Ch 21 gives the place.
+- **Wonder:** The copper box, when Kivi lifts it out of the spring, rings faintly from inside: Key 2 is there.
 
 ### 30. Face to Face
 A standoff over the water. The Gray Coat offers Kivi a way out if he will say he found nothing. Kivi will not lie. The Gray Coat takes the copper box and walks into the dark. Kivi: "Let him. He can't open it without Key 1."
@@ -251,6 +282,7 @@ A standoff over the water. The Gray Coat offers Kivi a way out if he will say he
 - **New:** גּוֹי, אָדָם, אֲדָמָה, זֶרַע
 - **Review:** עֵדָה, עָבַד, סֹפֵר, כָּרַת, אַף, ־ָהּ, וַיּ־, רֵיחַ, מוֹפֵת, כְּ־, אֶל, מִ־, בּוֹר, מִן, עַד, כַּף
 - **Code:** no.
+- **Wonder:** Grell's thermal goggles see body heat in the dark; the boys stay hidden behind a sheet of cold falling water (thermal cameras cannot see through water).
 
 ## Part 4: The Key under the Ruin (Chapters 31-40)
 
@@ -260,6 +292,7 @@ The Quarter's leaders go out with a white flag. The fighters, and Yosef Chai's f
 - **New:** שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה
 - **Review:** גּוֹי, אָדָם, אֲדָמָה, זֶרַע, מָוֶת, מֵת, נָשִׂיא, אָדוֹן, מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, הִכָּה, שָׁמַר, ־ָם, אִם, שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע
 - **Code:** no.
+- **Wonder:** Smoke over the Quarter; Mordechai counts the gates and steps out so he will remember the way back one day.
 
 ### 32. Racing Up
 Out through Yair's family passage; Shimmy fixes his wet phone with a hair dryer trick. Zeidy doesn't answer; a message from him, in Hebrew words only, tells where he is.
@@ -267,6 +300,7 @@ Out through Yair's family passage; Shimmy fixes his wet phone with a hair dryer 
 - **New:** עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה
 - **Review:** שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה, עֵדָה, עָבַד, סֹפֵר, כָּרַת, קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, מֵאָה, נָשָׂא, עִם, כֹּה, תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת
 - **Code:** yes, Zeidy's Hebrew-words message.
+- **Wonder:** Out through the giant quarry under the Old City (Tzidkiyahu's Cave): a cave as big as a shul, cut by hand, with marks where stones were split off.
 
 ### 33. Midnight at the Kosel
 Zeidy and the Gray Coat speak quietly: neither can act in a lit plaza full of people and police. The boys run in. Kivi sees Benny behind Zeidy's chair.
@@ -274,6 +308,7 @@ Zeidy and the Gray Coat speak quietly: neither can act in a lit plaza full of pe
 - **New:** חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר
 - **Review:** עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, גּוֹי, אָדָם, אֲדָמָה, זֶרַע, עָבַר, גְּבוּל, נָטָה, דָּרַךְ, נֶפֶשׁ, עֵת, ־ְךָ, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Code:** no.
+- **Wonder:** At the Kosel at midnight, Zeidy taps his cane on the stone, and inside it something rings: the note of Key 1 (pay-off Ch 35).
 
 ### 34. The Chase through the Quarter
 Alleys, stairs, the Cardo; Noam over a wall, Kivi's red scarf flying. They corner Benny in the Hurva plaza. He rips the scarf's seam open.
@@ -281,6 +316,7 @@ Alleys, stairs, the Cardo; Noam over a wall, Kivi's red scarf flying. They corne
 - **New:** גָּדַל, יָלַד, נַעֲרָה
 - **Review:** חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר, שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה, אַף, ־ָהּ, וַיּ־, רֵיחַ, אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Code:** no.
+- **Wonder:** Racing through the Cardo, the old Roman main street, now under the Jewish Quarter.
 
 ### 35. Where Key 1 Is
 Zeidy, smiling, twists the lion-head handle of his cane (mended since Baltimore): Key 1 is back inside. After the Gray Coat took the box, Zeidy remembered Reb Shmuel's rule and moved Key 1 out of the scarf: "Nobody looks twice in the same place." The police take Benny. But the Gray Coat sends a message.
@@ -288,6 +324,7 @@ Zeidy, smiling, twists the lion-head handle of his cane (mended since Baltimore)
 - **New:** מִשְׁפָּט, לֵבָב, שָׂפָה
 - **Review:** גָּדַל, יָלַד, נַעֲרָה, עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, מָוֶת, מֵת, נָשִׂיא, אָדוֹן, מָלֵא, שָׂם, אֲשֶׁר, עַל, סְלִיחָה, הָיָה, אֶת
 - **Code:** yes, the message has a hidden word (first letters).
+- **Wonder:** Key 1 is back inside the mended lion-head cane: the ring in Ch 33 told the clever reader.
 
 ### 36. Flashback: The Word Lock (night of May 28, 1948)
 In the New City, safe for the night, Reb Shmuel tells Mordechai the box's last secret: it also opens without a key, by a four-letter word lock, the Keeper's word. "A key is not safe because it is hidden. It is safe because someone remembers." He teaches Mordechai the last line of the Keeper oath, and gives him his carved cane: "Never lose it." (Readers of Book 1 know what is inside; Mordechai does not.)
@@ -295,6 +332,7 @@ In the New City, safe for the night, Reb Shmuel tells Mordechai the box's last s
 - **New:** מִטָּה, כִּלָּה, ־ֵךְ, אַיִל
 - **Review:** מִשְׁפָּט, לֵבָב, שָׂפָה, חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר, עֵדָה, עָבַד, סֹפֵר, כָּרַת, אִשָּׁה, בַּת, אָחוֹת, קָרָא, תִּקְוָה, אַתָּה, כֵּן, אַיִן
 - **Code:** yes, which four-letter word? (The reader should remember Ch 6 and 9.)
+- **Wonder:** How the word lock works: four rings of letters, and only one word lines up the hidden pins inside.
 
 ### 37. Dawn at the Hurva
 Kivi goes, with Dod Eitan watching and the police on the way. The Gray Coat sets the box on the stone. Kivi kneels as if to give him Key 1, and spins the four letters: ת, ק, ו, ה.
@@ -302,6 +340,7 @@ Kivi goes, with Dod Eitan watching and the police on the way. The Gray Coat sets
 - **New:** דִּבֵּר, קָם, רָעָה
 - **Review:** מִטָּה, כִּלָּה, ־ֵךְ, אַיִל, גָּדַל, יָלַד, נַעֲרָה, גּוֹי, אָדָם, אֲדָמָה, זֶרַע, אֵלֶּה, הֵם, אַל, עָמַד, מַהֵר, נָפַל, עָלָה, יָרַד
 - **Code:** yes, the word lock (solved).
+- **Wonder:** At dawn, sunlight through the Hurva's windows walks across the floor, and the shadow plate from Ch 8 points to the box.
 
 ### 38. The Dome
 Kivi grabs Key 2 and runs up the stairs to the walkway around the Hurva's dome, high above the Quarter. He hates heights; he goes anyway. Noam, Shimmy and Yair cut off the stairs. The police arrive; the Gray Coat does not run. He walks away over the roofs, and nobody can follow.
@@ -309,6 +348,7 @@ Kivi grabs Key 2 and runs up the stairs to the walkway around the Hurva's dome, 
 - **New:** אֵת, אַחַר
 - **Review:** דִּבֵּר, קָם, רָעָה, מִשְׁפָּט, לֵבָב, שָׂפָה, שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה, מוֹפֵת, כְּ־, אֶל, מִ־, חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ
 - **Code:** no.
+- **Wonder:** The walkway around the Hurva's dome, high above the Quarter at sunrise: the whole Old City spread out like the map.
 
 ### 39. Ari's Bar Mitzvah
 The seudah: music, Zeidy and Yosef Chai dance together, Ari's dvar Torah on hope. Zeidy keeps his Book 1 promise and tells the boys the last line of the Keeper oath: וְהַתִּקְוָה לְעוֹלָם ("and the hope, forever"). A generous donor to the Hurva, Mr. Thorne, comes to wish mazel tov (Collector hint). In a quiet room Zeidy opens the copper box all the way. Under Key 2 lies a tiny rolled paper in an old hand.
@@ -316,6 +356,7 @@ The seudah: music, Zeidy and Yosef Chai dance together, Ari's dvar Torah on hope
 - **New:** יָשָׁן
 - **Review:** אֵת, אַחַר, מִטָּה, כִּלָּה, ־ֵךְ, אַיִל, עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי
 - **Code:** yes, the tiny paper (words from the whole book).
+- **Wonder:** Key 1 and Key 2, tapped together, ring two notes that sound like one. The tiny paper is micrography: the picture of an eagle made of tiny Hebrew letters.
 
 ### 40. On Wings
 Next morning, suitcases at the door. Dod Eitan's phone: a Yemenite shul in Rosh HaAyin was broken into in the night, and on its floor lay a black card with a gold ג. Abba looks at Ima. The tickets are changed.
@@ -323,6 +364,7 @@ Next morning, suitcases at the door. Dod Eitan's phone: a Yemenite shul in Rosh 
 - **New:** הֲ־
 - **Review:** יָשָׁן, דִּבֵּר, קָם, רָעָה, חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר, קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל
 - **Code:** yes, the gold ג card.
+- **Wonder:** The gold ג card is cut from real gold leaf on black.
 
 ---
 
