@@ -182,7 +182,7 @@ def affix_tag(row):
     letters = _letters_only(h)
     if row["_pos"] == "prefix":
         if letters == "ה" and HATAF_PATACH in h:
-            return "p:ה?"
+            return "p:הֲ"
         return "p:" + letters
     if letters == "ך":
         return "s:ךָ" if KAMATZ in h.split("ך")[-1] else "s:ךְ"
@@ -346,7 +346,7 @@ class Lexicon:
         for i in range(k):
             letter, marks = cl[i]
             if letter == "ה":
-                tags.append("p:ה?" if HATAF_PATACH in marks else "p:ה")
+                tags.append("p:הֲ" if HATAF_PATACH in marks else "p:ה")
             elif letter == "ו" and future and i == k - 1 and PATACH in marks and len(cl) > i + 1 and cl[i + 1][0] == "י":
                 tags.append("p:וי")
             else:

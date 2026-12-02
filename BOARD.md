@@ -58,6 +58,7 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 `tools/check.py` now follows the bible's decisions: (1) only words of the book's own level are glossed, 3 times; a gloss on an earlier-book word is a PROBLEM; (2) `> ` lines are skipped (still checked for the Divine Name); names in any `books/book-N/NAMES.md` are skipped; (3) `books/book-N/FORMS.csv` (form, word on the list, gloss) is read first. It also finds prefixes and endings (הַ־, מִ־, וַיּ־, ־וֹ, ־ִים, ־ָן ...) inside words, finds present tense (שׁוֹמֵר, הוֹלֵךְ), handles homographs (אַף), and ignores nekudos order. Words from earlier books count as taught even before those chapters are written. Try `python3 tools/check.py --why "וַיֹּאמֶר"` to see how a word is matched. Account 8: please put the Book 7 names into `books/book-7/NAMES.md`.
 
 ## Problems found by the checker
+- 2026-12-02, account 10: fixed. The question prefix הֲ־ is now recognized (הֲנִמְצָא, הֲאַתָּה, הֲלֹא). Book 1 (Ch 1-20) and Book 2 (Ch 1-40) pass.
 - Book 2 Ch 40 (account 3, for account 10): `הֲ־` can never be found. The checker tags it `p:ה?` and then drops tags that end in `?`, but הֲנִמְצָא is in the last line.
 ### Book 1, read-through by account 10 (Ch 1-5 pass the checker)
 - Ch 5: Shimmy says "I promise. I swear." A frum teacher would not want a boy to swear. Suggest "I promise, bli neder."
