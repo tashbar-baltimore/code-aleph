@@ -21,6 +21,10 @@ Each chapter has one wonder (the **Wonder:** line under each chapter). Three sou
 
 The old man in the 1948 photo is Reb Shmuel Baruch, a bookbinder and the Keeper of Yerushalayim (Book 2's outline).
 
+## The pull (bible, binding)
+
+The Keeper knock (8, 9, 10, 29), the ש safe mark (8, 22), the safe-house lamp (22), the oath and the Aleph rank (39), the Key's bit-word (36, 39), the first piece of the Hidden Library map (37), and Zeidy's 1948 secret (the cane: hint in 8, 30, 32; never explained in Book 1). The boys never lie to or sneak behind their parents: they have permission at the museum (9-10), Zeidy comes to the harbor (14-15), Ima knows about the bakery (21), Abba drives to the clock tower (27) and the warehouse (29). When they stay too long (10-12), they own it and accept the punishment.
+
 ## Word plan
 
 150 level-1 words: 2 in Chapter 1, 3 in each of Chapters 2-9, 4 in each of Chapters 10-40. Each word comes back 1, 3, 7, 15 and 30 chapters after it is taught (the review list under each chapter). The first 3 times a word appears in the book it is glossed: שֶׁלֶג (snow). After that, never. Prefixes come late, so that before Chapter 19 every Hebrew word stands alone: וְ־ in 19, בְּ־ and לְ־ in 21, הַ־ and ־ִי in 26. Chapter 26 is the first full Keeper sentence.
@@ -97,25 +101,26 @@ The chase must stop. Friday night at Zeidy's: the נֵר flames, Zeidy's niggun,
 Havdalah. Zeidy walks in, cold and smiling: he was sitting with a sick old friend (true, and kind). Relief. But at Zeidy's house, his closet stands open in the חֹשֶׁךְ. Coats have been cut open, an umbrella snapped, a בֶּגֶד pulled apart seam by seam. A puddle of melted snow on the floor has the V-notch heel. The closet smells strangely of peppermint and old leather (Kivi shrugs: Zeidy's cough drops?). The thief was in the חֶדֶר while they were in shul.
 **Cliffhanger:** He took only one thing: the old photo from Zeidy's wall. Zeidy as a boy in Yerushalayim, 1948, beside an old man leaning on a carved cane.
 **Wonder:** Zeidy breathes on his own study window to show how Keeper glass works: a faint word comes and goes. The thief missed Zeidy's closet's false back (a real old Keeper hiding place), where his 1948 tools are.
+**The pull:** that night Zeidy teaches the boys the Keeper knock, two quick taps, a pause, one tap, "how a Keeper says, it is me," and shows them the tiny ש scratched inside his front door frame: a Keeper safe place.
 **New words:** חֶדֶר (room), בֶּגֶד (clothing), חֹשֶׁךְ (darkness)
 **Review words:** שַׁבָּת, נֵר, כִּסֵּא, פֶּה, חָבֵר, מִי, שֶׁלֶג, אוֹר
 **Code:** what is missing from the wall? (the reader is shown the wall in 6).
 
 ### 9. The Oldest Shul
 Thursday, the class trip to the Lloyd Street shul. Tall white עַמּוּד pillars, an old matzah oven, a mikvah dug up under the floor. The tour is given by Mr. Julian Thorne, the museum's charming rich donor, who says he is "a friend of the Jewish people" and lends Shimmy a little silver flashlight "for the dark basement." The friendly guard, Mr. Pike, hands out candy and wears a black ring with a gold mark Kivi cannot quite see. Kivi counts seven doors from the front to the basement. On the basement stairs, one step answers Kivi's sneaker with a hollow קוֹל, like a drum. The step is carved, very small, with a gold-painted א.
-**Cliffhanger:** Rebbe calls everyone to the bus. The step sings again. Kivi looks at Noam and Shimmy. They do not get on the bus.
+**Cliffhanger:** Rebbe calls everyone to the bus. Shimmy's mother, a chaperone, is driving the three boys home later, and she says yes: five more minutes downstairs while she talks with Mr. Thorne. Kivi steps on the step again. It sings. And under the singing, something inside knocks back: two quick taps, a pause, one tap.
 **Wonder:** the real Lloyd Street wonders: an 1845 mikvah dug up from under the floor, an old matzah oven in the basement; and the step that sings.
 **New words:** עַמּוּד (pillar), אֶבֶן (stone), קוֹל (voice, sound)
 **Review words:** חֶדֶר, בֶּגֶד, חֹשֶׁךְ, דֶּלֶת, בַּיִת, עִיר, אֲנִי, לֹא, מָה
 **Code:** the step that sings (riddle, part 1, solved).
 
 ### 10. Locked In
-The boys only meant to stay one minute: Shimmy's mother is picking them up, so Rebbe counts them as gone. They pry at the step. The lights go off; the museum is closing. A door clicks locked above them. In the dark they use every sense: Kivi's עַיִן finds a line of gray light, Noam's אֹזֶן hears a step, Shimmy's יָד finds Mr. Thorne's flashlight, but its battery is dead. Kivi's לֵב pounds; he whispers a perek of Tehillim.
+The boys have permission for five minutes. They pry at the step (the knock was only the old wood settling, Kivi decides; or was it?). The lights go off. Upstairs, Mr. Pike tells Shimmy's mother the boys already went out to the car, and locks the basement door. (His lie pays off in 23. Shimmy's mother searches the street, frantic; the boys own it in 12.) In the dark they use every sense: Kivi's עַיִן finds a line of gray light, Noam's אֹזֶן hears a step, Shimmy's יָד finds Mr. Thorne's flashlight, but its battery is dead. Kivi's לֵב pounds; he whispers a perek of Tehillim.
 **Cliffhanger:** Upstairs, a flashlight beam moves through the dark museum. Someone else is inside. It is coming down the stairs.
 **Wonder:** a breath of freezing air from a crack in the basement wall, colder than the snow outside: a forgotten ice cellar under the old shul (made up). Explained in 11-12: before refrigerators, people cut ice from frozen rivers in winter and packed it in sawdust in deep cellars, where it lasted all summer.
 **New words:** עַיִן (eye; spring), יָד (hand), אֹזֶן (ear), לֵב (heart)
 **Review words:** עַמּוּד, אֶבֶן, קוֹל, שַׁבָּת, נֵר, כִּסֵּא, סוֹד, מַפְתֵּחַ, אוֹצָר
-**Code:** Noam's knock code (one knock = stop, two = go), used again in 22 and 29.
+**Code:** the Keeper knock (two quick taps, a pause, one tap): Zeidy taught it to them in 8 as "how a Keeper says, it is me." Kivi taps it on the pipe in the dark, and hears nothing back. Used again in 22 and 29.
 
 ## Part 2: The Hunt (11-20)
 
@@ -129,6 +134,7 @@ Kivi lifts the step. Under it: a small tin תֵּבָה, cold and dusty. "יֵש
 
 ### 12. Noam Climbs
 The boys burst out the far side of the oven into the mikvah room and run up the back stairs. The doors are locked. The only way out: a small window two floors up, by the roof. Noam climbs a pillar like a cat. Kivi, who hates heights, has to follow. Shimmy counts them up: אֶחָד, שְׁנַיִם, שְׁלֹשָׁה. They slide down the snowy גַּג into a snowbank as the Gray Coat's hand reaches out the window.
+Shimmy's mother is crying with relief; the boys tell her and Rebbe everything that happened, and that they stayed downstairs too long. They lose recess for a week and accept it.
 **Cliffhanger:** Safe in Shimmy's mother's car, Kivi unfolds the map. One corner is torn off. Someone has the missing piece.
 **Wonder:** the escape across the roof under a sky so clear after snow that the stars look close enough to touch.
 **New words:** גַּג (roof), אֶחָד (one), שְׁנַיִם (two), שְׁלֹשָׁה (three)
@@ -213,6 +219,7 @@ Under Kivi's table, their מַחֲנֶה, the boys make a plan for each יוֹם
 Uncle Rafi's kosher bakery: hot ovens, אֵשׁ, rows of לֶחֶם, a long שֻׁלְחָן, jars of שֶׁמֶן. Uncle Rafi says the basement door has been stuck for fifty years. On it: the loaf with three stones, and three letter tiles that slide. Kivi spells a word from the notebook and the lock clicks. Stone steps go down into the dark.
 **Cliffhanger:** Upstairs, the bakery bell rings. A cheerful voice: "Good morning! Have you seen three boys? I'm from the museum." Mr. Pike.
 **Wonder:** behind the stuck basement door, the passage is warm in the middle of winter: a brick channel carries heat from the bakery's ovens, and the Keepers used it (real old buildings did this). The letter-tile lock opens to a Hebrew word.
+**The pull:** in the bakery's front window a small lamp burns day and night; Uncle Rafi says his grandfather never let it go out. Inside the basement door frame, a tiny ש. Uncle Rafi is a Keeper's grandson and does not know it (Shimmy is stunned). The lamp means: a Keeper safe house.
 **New words:** לֶחֶם (bread), שֶׁמֶן (oil), אֵשׁ (fire), שֻׁלְחָן (table)
 **Review words:** מַחֲנֶה, יוֹם, בְּ־, לְ־, סֵפֶר, דָּבָר, וְ־, הָלַךְ, שֶׁמֶשׁ, רוּחַ, קָטָן, גָּדוֹל, שַׁבָּת, נֵר, כִּסֵּא
 **Code:** the letter-tile lock (the reader guesses the word before Kivi).
@@ -327,6 +334,7 @@ Grell. "At the tower, you did not lie to me. So I ask once: where is the Key?" K
 The police siren Shimmy called sends Grell into the storm. The cane: carved down its length are a נֶשֶׁר, a סוּס, a גָּמָל, a חֲמוֹר. The gold inside will not slide out. Kivi remembers the riddle and the photo: "the מַפְתֵּחַ walks with the Keeper," and "Some words are keys." Press the animals in the right order: the riddle's last lines (Chapter 3) give it: "First the wings. Then hooves that race. Then the hump. Then the long-eared face." = נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר. He does. Out slides a small gold key with an א. Zeidy carried it for 78 years without knowing.
 **Cliffhanger:** From the dark doorway, a voice: "Thank you, Kivi." Grell never left.
 **Wonder:** the carved animals press in like buttons in the riddle's order; the gold Key slides out. Struck lightly, it rings the same thin note as the cane. In the dark, its letter glows faint green (glow paint). Explained in the chapter.
+**The pull:** a tiny word is cut into the Key's bit, too small to read (one of the seven bit-words of the series; never called plain). Zeidy reads it with his loupe in 39.
 **New words:** נֶשֶׁר (eagle), סוּס (horse), גָּמָל (camel), חֲמוֹר (donkey)
 **Review words:** מַטֶּה, אַרְיֵה, עַם, הַר, כֹּהֵן, תּוֹרָה, אָרוֹן, עֵץ, חֶרֶב, מָגֵן, עֲטָרָה, מֶלֶךְ, מַחֲנֶה, יוֹם, בְּ־, לְ־, דֶּלֶת, בַּיִת, עִיר
 **Code:** the order of the animals (the reader solves it from the riddle).
@@ -335,6 +343,7 @@ The police siren Shimmy called sends Grell into the storm. The cane: carved down
 Noam leaps from the bimah and bangs the shofar cabinet; Grell turns; Kivi runs to the carved hands and turns the Key. A box slides from the wall. Inside: half a map of Yerushalayim, drawn long ago: the חוֹמָה of the Old City, small drawings of a כְּלִי, an אֹהֶל, and the words "the city where David מָלַךְ." It is only half.
 **Cliffhanger:** Grell blocks the door. "Give it to me." Behind him, the storm. Kivi stuffs the map into his red scarf.
 **Wonder:** the box slides out of the wall on a hidden pivot when the Key turns; the half map inside is drawn in micrography, like Zeidy's drawing in 6.
+**The pull:** under the half map lies a scrap of a different, much older map: stairs, a river, a seven-branched shape. Zeidy has never seen it. (The first piece of the Hidden Library map, printed on the endpaper.)
 **New words:** חוֹמָה (wall (of city)), כְּלִי (vessel, tool), אֹהֶל (tent), מָלַךְ (be king, rule)
 **Review words:** נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר, מִלְחָמָה, קִיר, קֶשֶׁת, חֵץ, יָשַׁב, אָכַל, כּוֹס, בָּא, לֶחֶם, שֶׁמֶן, אֵשׁ, שֻׁלְחָן, שַׁבָּת, נֵר, כִּסֵּא
 **Code:** the half map (the reader knows חוֹמָה from the drawings).
@@ -348,10 +357,11 @@ Out the back door into the blizzard. The boys run through the park, the גַּן
 **Code:** none; the ticket date is the puzzle (what happens next month?).
 
 ### 39. What the Keepers Swear
-Warm at last, Zeidy tells them everything, almost. The Keepers began long ago; they guard Jewish treasures the way a shepherd guards צֹאן and בָּקָר. The Hidden Library. The seven Keys. The Keeper oath, in Hebrew words they now know: הַסּוֹד בַּלֵּב, "the secret is in the heart." He speaks of the נָבִיא and the מִזְבֵּחַ only to say what was lost, and what was kept.
+Warm at last, Zeidy tells them everything, almost. The Keepers began long ago; they guard Jewish treasures the way a shepherd guards צֹאן and בָּקָר. The Hidden Library. The seven Keys. The Keeper oath (see The pull, below). He speaks of the נָבִיא and the מִזְבֵּחַ only to say what was lost, and what was kept.
 A bouquet arrives from Mr. Thorne of the museum, "so sorry to hear of your troubles." Zeidy sets it outside the door without a word.
 **Cliffhanger:** Zeidy stops at the last line of the oath. "That line, I tell you only in Yerushalayim."
 **Wonder:** Zeidy opens his closet's false back and shows the boys his 1948 Keeper tools: a loupe, a glass pen, a little brass bell.
+**The pull:** the oath (bible canon): Zeidy says it aloud, "Ani shomer. Hasod belibi." "I am a Keeper. The secret is in my heart." Kivi can already write the second half in Hebrew: הַסּוֹד בְּלִבִּי. The first word he will learn to write in Yerushalayim (שָׁמַר is a level-2 word, so it is given in English letters only). Zeidy's loupe shows the bit-word: two tiny letters, כ and י. "A word you will understand much later." Zeidy makes Kivi an Aleph, the first Keeper rank; Noam and Shimmy too. The boy reading earns his Aleph rank card at the Mission Check.
 **New words:** נָבִיא (prophet), מִזְבֵּחַ (altar), צֹאן (sheep, flock), בָּקָר (cattle)
 **Review words:** שָׁמַיִם, נָהָר, דָּם, גַּן, נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר, חֹדֶשׁ, שָׁנָה, מִדְבָּר, שָׂדֶה, רֶכֶב, צוּר, מְעָרָה, אֶרֶץ, עַמּוּד, אֶבֶן, קוֹל
 **Code:** the oath (the reader reads it in Hebrew).
