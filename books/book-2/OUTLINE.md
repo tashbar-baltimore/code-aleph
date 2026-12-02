@@ -26,6 +26,8 @@
 
 **Zeidy's age:** the bible calls him "about 80", but a boy of 11 in 1948 is over 85 today. The chapters never give his age or the present year.
 
+**Running facts from the written chapters:** they land on Sunday; the bar mitzvah is on Shabbos, six days later. The half-map and Key 1 (gold, א) are sewn into Kivi's red scarf (Ch 2). Grell has Zeidy's copy of the map, with שַׁעַר written where the real one has a tent (אֹהֶל), so he hunts at the gates first. Grell's coat is gray as always; he walks, never runs.
+
 **Key 2:** a small copper key with a ב on its head, locked in a copper box. The box opens with Key 1, or with a four-letter word lock that only a Keeper knows (תִּקְוָה). In 1948 Mordechai hid a fake copper key, which he made from a pot handle, in a stone carved with an eye. He hid the real box in an underground spring (עַיִן means both "eye" and "spring").
 
 **Collector hints (bible: Mr. Thorne):** Ch 1, Mr. Thorne on the plane, peppermint, a heavy silver ring with a dark stone, the night the map is stolen. Ch 23, the dark corridor where Grell stood smells of old leather and peppermint; Kivi thinks of the plane and shrugs. Ch 24, the Collector's voice on Grell's phone, and a ring tapping on wood. Ch 39, right after Key 2 is found, Mr. Thorne comes to the seudah as a Hurva donor and says "a spring, an עַיִן, as you say," a word nobody told him. Kivi notices, and lets it go.
@@ -51,7 +53,7 @@ At the airport, Dod Eitan and Noam meet them; Ari is pale with bar mitzvah nerve
 - **Code:** a mini puzzle: which word did Zeidy change on the copy? The reader compares two lines.
 
 ### 3. The Map in the Scarf
-Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the dark, counting steps. After the war, Jews could not enter the Old City for 19 years, and the streets he knew were rubble. Only half the map is his; the other half went with "the boy who carried the light," Yosef Chai. The map's Hebrew labels show north (צָפוֹן) and the Hurva.
+Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the dark, counting steps. After the war, Jews could not enter the Old City for 19 years, and the streets he knew were rubble. Only half the map is his; the other half went with "the boy who carried the light," Yosef Chai. The map's Hebrew labels show north (צָפוֹן) and the Hurva. The real map has a little tent (אֹהֶל) where the copy says שַׁעַר: in 1948, Reb Shmuel's bookbinder shop had a canvas awning, and the boys called it "the Ohel". Zeidy does not yet know if the shop still stands.
 - **Cliffhanger:** Dod Eitan reads a news alert: an old man's house in the Jewish Quarter was broken into last night. Yosef Chai Mizrachi.
 - **New:** עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Review:** תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת; from Book 1: מַפְתֵּחַ, סוֹד, הַר, מִגְדָּל, דֶּרֶךְ, אֶבֶן, מָקוֹם, שֵׁם, שְׁנַיִם
@@ -116,7 +118,7 @@ They escape through a low side passage Yair knows. By the light of Shimmy's phon
 - **Code:** yes, read the route on the joined map (numbers and directions).
 
 ### 12. The Eye in the Stone
-They search the Quarter for a carved eye. Yair remembers one: on an old doorpost of a little grocery that was once a bookbinder's shop. The grocer is friendly. Kivi notices fresh white dust on the cellar door.
+They search the Quarter for a carved eye. Yair remembers one: on an old doorpost of a little grocery under a canvas awning (the map's אֹהֶל!), once a bookbinder's shop. The grocer is friendly. Kivi notices fresh white dust on the cellar door.
 - **Cliffhanger:** the grocer says a tall man paid him a lot of money to open that cellar, tonight.
 - **New:** מָצָא, יָדַע, כִּי, רִאשׁוֹן
 - **Review:** שֵׁנִי, ־ָה, שִׁבְעָה, אַמָּה, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי, עַל, סְלִיחָה, הָיָה, אֶת
@@ -268,20 +270,20 @@ Out through Yair's family passage; Shimmy fixes his wet phone with a hair dryer 
 
 ### 33. Midnight at the Kosel
 Zeidy and the Gray Coat speak quietly: neither can act in a lit plaza full of people and police. The boys run in. Kivi sees Benny behind Zeidy's chair.
-- **Cliffhanger:** Benny snatches Zeidy's tallis bag, where Key 1 used to be kept, and runs.
+- **Cliffhanger:** Benny snatches Kivi's red scarf, with the seam where Key 1 is sewn, and runs.
 - **New:** חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר
 - **Review:** עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, גּוֹי, אָדָם, אֲדָמָה, זֶרַע, עָבַר, גְּבוּל, נָטָה, דָּרַךְ, נֶפֶשׁ, עֵת, ־ְךָ, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
 - **Code:** no.
 
 ### 34. The Chase through the Quarter
-Alleys, stairs, the Cardo; Noam over a wall, Kivi's red scarf flying. They corner Benny in the Hurva plaza. He tears the tallis bag open.
-- **Cliffhanger:** the bag is empty.
+Alleys, stairs, the Cardo; Noam over a wall, Kivi's red scarf flying. They corner Benny in the Hurva plaza. He rips the scarf's seam open.
+- **Cliffhanger:** the seam is empty.
 - **New:** גָּדַל, יָלַד, נַעֲרָה
 - **Review:** חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר, שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה, אַף, ־ָהּ, וַיּ־, רֵיחַ, אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
 - **Code:** no.
 
 ### 35. Where Key 1 Is
-Zeidy, smiling, unwinds Kivi's red scarf again: Key 1 has been sewn into the other end since Baltimore, next to where the map was. The police take Benny. But the Gray Coat sends a message.
+Zeidy, smiling, twists the lion-head handle of his cane (mended since Baltimore): Key 1 is back inside. After the Gray Coat took the box, Zeidy remembered Reb Shmuel's rule and moved Key 1 out of the scarf: "Nobody looks twice in the same place." The police take Benny. But the Gray Coat sends a message.
 - **Cliffhanger:** "Bring Key 1 to the Hurva at dawn, or the box goes into the fire."
 - **New:** מִשְׁפָּט, לֵבָב, שָׂפָה
 - **Review:** גָּדַל, יָלַד, נַעֲרָה, עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, מָוֶת, מֵת, נָשִׂיא, אָדוֹן, מָלֵא, שָׂם, אֲשֶׁר, עַל, סְלִיחָה, הָיָה, אֶת
