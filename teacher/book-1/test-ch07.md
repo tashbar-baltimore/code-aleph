@@ -7,7 +7,7 @@ Warm-up words: דֶּלֶת, בַּיִת, עִיר, רֶגֶל, חַלּוֹן,
 1. On Friday night, what did Kivi see down the block, under a streetlight?
    ______________________________________________
 
-2. Why does Zeidy's cane ring when it hits the ice?
+2. Zeidy was gone. It was still Shabbos. What did the Rav do, and why?
    ______________________________________________
 
 3. What does this word mean?  נֵר = ______________
@@ -19,7 +19,7 @@ Warm-up words: דֶּלֶת, בַּיִת, עִיר, רֶגֶל, חַלּוֹן,
 ---
 **Answer key**
 1. A long gray car with one broken headlight.
-2. Under the lion it is hollow, and something small is loose inside.
+2. He called the police and Abba right away. When a life may be in danger, even a little, we call, even on Shabbos. That is the halacha.
 3. candle (or lamp)
 4. שַׁבָּת  (careful: שֶׁלֶג is "snow")
 5. כִּסֵּא
