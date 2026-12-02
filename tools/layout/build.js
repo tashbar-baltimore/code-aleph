@@ -101,8 +101,10 @@ const picSettings = fs.existsSync(path.join(LAYOUT, 'pictures.json'))
 function pictureFile(id) {
   if (!id) return null;
   for (const ext of ['jpg', 'jpeg', 'png', 'webp']) {
-    const f = path.join(ROOT, 'art', 'pictures', `${id}.${ext}`);
-    if (fs.existsSync(f)) return f;
+    for (const dir of ['pics', 'pictures']) {
+      const f = path.join(ROOT, 'art', dir, `${id}.${ext}`);
+      if (fs.existsSync(f)) return f;
+    }
   }
   return null;
 }
@@ -110,11 +112,17 @@ function pictureFile(id) {
 function picture(p, cls) {
   const file = pictureFile(p.id);
   const set = picSettings[p.id] || {};
-  const overlay = set.letter
-    ? `<span class="set-letter" lang="he" style="left:${set.letter_x ?? 50}%;top:${set.letter_y ?? 50}%;font-size:${set.letter_size ?? 30}cqw">${esc(set.letter)}</span>` : '';
+  const patch = set.patch
+    ? `<span class="set-patch" style="left:${set.letter_x}%;top:${set.letter_y}%;width:${set.patch}cqw;height:${set.patch}cqw"></span>` : '';
+  const overlay = patch + (set.letter
+    ? `<span class="set-letter" lang="he" style="left:${set.letter_x ?? 50}%;top:${set.letter_y ?? 50}%;font-size:${set.letter_size ?? 30}cqw">${esc(set.letter)}</span>` : '');
   if (file) {
-    return `<div class="pic ${cls}" style="background-image:url('file://${file}')">${overlay}</div>`;
+    const bg = `background-image:url('file://${file}')`;
+    // A spread: one wide picture, each page shows its own half (no stretching).
+    if (cls.includes('half')) return `<div class="pic ${cls}"><div class="spread-img" style="${bg}"></div>${overlay}</div>`;
+    return `<div class="pic ${cls}" style="${bg}">${overlay}</div>`;
   }
+  missingPictures++;
   return `<div class="pic ${cls} placeholder"><div class="ph-label"><b>PICTURE</b><br>${esc(p.id || 'not ordered yet')}<br><small>${esc(p.desc)}</small></div>${overlay}</div>`;
 }
 
@@ -185,6 +193,19 @@ function tornEdge() {
   return `polygon(${pts.join(',')},100% 100%,0% 100%)`;
 }
 
+function coverPage(book) {
+  const file = pictureFile(`ca-b${book}-cover`);
+  const bg = file ? `style="background-image:url('file://${file}')"` : '';
+  return `<section class="cover-page"><div class="pic full ${file ? '' : 'placeholder'}" ${bg}></div>
+    <div class="cv-top">
+      <div class="cv-series"><span class="cv-aleph" lang="he">א</span> Code Aleph <span class="cv-dot">&middot;</span> Book ${book}</div>
+      <h1 class="cv-title">${esc(BOOK_TITLES[book] || '')}</h1>
+    </div></section>
+  <section class="inside-cover"></section>`;
+}
+
+let missingPictures = 0;
+
 function titlePage(book) {
   return `<section class="title-page">
     <div class="tp-series">Code Aleph</div>
@@ -192,7 +213,7 @@ function titlePage(book) {
     <div class="tp-book">Book ${book}</div>
     <h1 class="tp-title">${esc(BOOK_TITLES[book] || '')}</h1>
     <div class="tp-pub">Tashbar Baltimore</div>
-    <div class="tp-sample">Sample layout &middot; pictures shown as placeholders until they arrive</div>
+    ${missingPictures ? '<div class="tp-sample">Sample layout &middot; some pictures are placeholders until they arrive</div>' : ''}
   </section>`;
 }
 
@@ -204,10 +225,11 @@ function documentHTML(chapters, opts) {
   const q = s => s.replace(/["\\]/g, '\\$&');
   const heads = [`@page :left { @top-left { content: "Code Aleph \\00B7  ${q(BOOK_TITLES[book])}" } }`]
     .concat(chapters.map(c => `@page ch${c.chapter}:right { @top-right { content: "${c.chapter} \\00B7  ${q(c.title)}" } }`)).join('\n');
+  const body = chapters.map(chapterHTML).join('\n');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Code Aleph Book ${book}</title>
 <style>${css}\n${vars}\n${heads}</style></head><body>
-${opts.titlePage ? titlePage(book) : ''}
-${chapters.map(chapterHTML).join('\n')}
+${opts.titlePage ? coverPage(book) + titlePage(book) : ''}
+${body}
 </body></html>`;
 }
 

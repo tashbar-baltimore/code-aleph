@@ -59,13 +59,14 @@ body { background: var(--paper); color: var(--ink); font-family: Literata, Georg
   width: calc(7in + 2 * var(--bleed)); height: calc(10in + 2 * var(--bleed));
 }
 .spread-left { break-before: left; }
+.title-page { break-before: right; }
 .spread-right, .opener-page { break-before: page; }
 .opener-page { break-before: right; }
 .pic { position: relative; background-size: cover; background-position: center; container-type: inline-size; overflow: hidden; }
 .pic.half, .pic.full { position: absolute; inset: 0; }
-.pic.half { background-size: 200% 100%; }
-.pic.half.left { background-position: left center; }
-.pic.half.right { background-position: right center; }
+.spread-img { position: absolute; top: 0; bottom: 0; width: 200%; background-size: cover; background-position: center; }
+.pic.half.left .spread-img { left: 0; }
+.pic.half.right .spread-img { left: -100%; }
 
 .opener-title {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6in calc(0.7in + var(--bleed)) calc(0.75in + var(--bleed)) 0.6in;
@@ -74,6 +75,20 @@ body { background: var(--paper); color: var(--ink); font-family: Literata, Georg
 }
 .ch-num { font: 700 13pt Literata, serif; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold-hi); }
 .opener-title h1 { font: 46pt/1.02 'Alfa Slab One', serif; font-weight: 400; margin: 6pt 0 0; text-shadow: 0 3pt 12pt rgba(0,0,0,0.6); }
+
+/* front cover: picture to the edge, title set in type in the empty sky */
+.cover-page, .inside-cover { page: full; position: relative; overflow: hidden; break-after: page;
+  width: calc(7in + 2 * var(--bleed)); height: calc(10in + 2 * var(--bleed)); }
+.cover-page .pic.full { background-position: center top; }
+.cv-top { position: absolute; top: calc(0.55in + var(--bleed)); left: 0; right: 0; text-align: center; color: #fff; }
+.cv-series { font: 700 12pt Literata, serif; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold-hi); display: flex; align-items: center; justify-content: center; gap: 9pt; }
+.cv-aleph { font: 700 22pt 'Noto Serif Hebrew', serif; letter-spacing: 0; color: var(--gold-hi); }
+.cv-dot { opacity: 0.7; }
+.cv-title { text-wrap: balance; font: 54pt/0.98 'Alfa Slab One', serif; font-weight: 400; margin: 12pt 0.5in 0; text-shadow: 0 4pt 18pt rgba(0,0,0,0.75), 0 0 2pt rgba(0,0,0,0.6); }
+.inside-cover { background: var(--paper); }
+
+/* a blank shape in a picture covered so the designer can set a letter on it */
+.set-patch { position: absolute; transform: translate(-50%, -50%); background: #0a0a0c; border-radius: 1.5cqw; box-shadow: 0 0 1.4cqw 1cqw #0a0a0c; }
 
 /* placeholder until the picture arrives */
 .pic.placeholder {
