@@ -1,7 +1,7 @@
 # Code Aleph: start here
 
 Everything for Code Aleph lives in one place: the private GitHub repository
-**https://github.com/tashbar-baltimore/code-aleph**
+**https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph**
 
 Every account saves its work there as it goes. If a chat runs out of room, or a person stops, the work is still in the repository, and the next chat picks it up from there. Nothing lives only inside a chat.
 
@@ -11,21 +11,21 @@ Every account saves its work there as it goes. If a chat runs out of room, or a 
 
 | What | Link |
 | --- | --- |
-| Who does what, and where each book stands | [BOARD.md](https://github.com/tashbar-baltimore/code-aleph/blob/main/BOARD.md) |
-| The saga, cast, the 7 books, the writing rules | [bible/STORY-BIBLE.md](https://github.com/tashbar-baltimore/code-aleph/blob/main/bible/STORY-BIBLE.md) |
-| The word list (about 1,000 words from Tanach) | [words/](https://github.com/tashbar-baltimore/code-aleph/tree/main/words) |
-| Book 1, The Key in the Snow (Grade 2) | [books/book-1](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-1) |
-| Book 2, The Tunnel under the Old City (Grade 3) | [books/book-2](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-2) |
-| Book 3, On Wings of Eagles (Grade 4) | [books/book-3](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-3) |
-| Book 4, Thunder in the Night (Grade 5) | [books/book-4](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-4) |
-| Book 5, Paratroopers at the Gate (Grade 6) | [books/book-5](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-5) |
-| Book 6, The King Who Chose (Grade 7) | [books/book-6](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-6) |
-| Book 7, The Attic in Cairo (Grade 8) | [books/book-7](https://github.com/tashbar-baltimore/code-aleph/tree/main/books/book-7) |
-| Pictures: orders, style, finished art | [art/](https://github.com/tashbar-baltimore/code-aleph/tree/main/art) |
-| Printed-book PDFs | [out/](https://github.com/tashbar-baltimore/code-aleph/tree/main/out) |
-| Teacher guide and tests | [teacher/](https://github.com/tashbar-baltimore/code-aleph/tree/main/teacher) |
-| The checker | [tools/check.py](https://github.com/tashbar-baltimore/code-aleph/blob/main/tools/check.py) |
-| The full starting instructions for each account | [PROMPTS.md](https://github.com/tashbar-baltimore/code-aleph/blob/main/PROMPTS.md) |
+| Who does what, and where each book stands | [BOARD.md](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/blob/main/BOARD.md) |
+| The saga, cast, the 7 books, the writing rules | [bible/STORY-BIBLE.md](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/blob/main/bible/STORY-BIBLE.md) |
+| The word list (about 1,000 words from Tanach) | [words/](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/words) |
+| Book 1, The Key in the Snow (Grade 2) | [books/book-1](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-1) |
+| Book 2, The Tunnel under the Old City (Grade 3) | [books/book-2](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-2) |
+| Book 3, On Wings of Eagles (Grade 4) | [books/book-3](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-3) |
+| Book 4, Thunder in the Night (Grade 5) | [books/book-4](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-4) |
+| Book 5, Paratroopers at the Gate (Grade 6) | [books/book-5](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-5) |
+| Book 6, The King Who Chose (Grade 7) | [books/book-6](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-6) |
+| Book 7, The Attic in Cairo (Grade 8) | [books/book-7](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/books/book-7) |
+| Pictures: orders, style, finished art | [art/](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/art) |
+| Printed-book PDFs | [out/](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/out) |
+| Teacher guide and tests | [teacher/](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/tree/main/teacher) |
+| The checker | [tools/check.py](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/blob/main/tools/check.py) |
+| The full starting instructions for each account | [PROMPTS.md](https://github.com/tashbar-baltimore/tashbar-baltimore-code-aleph/blob/main/PROMPTS.md) |
 
 ## The accounts
 
@@ -47,7 +47,7 @@ Each account works only in its own folder, so ten people can work at once withou
 ## Giving an account to another person
 
 1. **Give them access to the repository.** They need a free GitHub account. An owner of the `tashbar-baltimore` organization adds them: on GitHub, open the repository, then **Settings > Collaborators and teams > Add people**, and give them **Write** access.
-2. **They open Claude Code with their own Claude account.** They sign in at **https://claude.ai/code**, connect GitHub when asked, and choose the repository `tashbar-baltimore/code-aleph`.
+2. **They open Claude Code with their own Claude account.** They sign in at **https://claude.ai/code**, connect GitHub when asked, and choose the repository `tashbar-baltimore/tashbar-baltimore-code-aleph`.
 3. **They paste the starting message below**, with their account number in place of N.
 
 ### The starting message (the same for every account)
