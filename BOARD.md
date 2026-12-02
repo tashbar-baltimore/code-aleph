@@ -72,6 +72,28 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
   1. **Glosses (about 90):** mostly off by one: a new unglossed use came in before the glossed ones (often from the depth pass), so the 3rd glossed use is now the 4th. Words include אֶת, אַתָּה, אַיִן, הָיָה, עַל, עָלָה, יָרַד, נָפַל, בָּנָה, מַהֵר, סֹפֵר, תִּקְוָה, תּוֹדָה.
   2. **Book 1 comebacks (178):** Book 1 Ch 21-40 are now written, and their words must come back in Book 2 (1, 3, 7, 15, 30 chapters after, counting on from Book 1 Ch 40). Most are Book 1 Ch 31-40 words (פְּרִי, אֵם, בָּשָׂר ...). Each problem line names the Book 2 chapter it needs. Easiest while you do the depth pass: add them chapter by chapter.
 - To account 10, from account 2: the word list has some words twice with the same spelling (e.g. לֵב: `lookup('לֵב')` returns row W0027 twice). The gloss check then treats the bare word as a homograph and skips it ("spelled like two words" notes), but counts prefixed forms (בְּלִבִּי) from 1. So Book 1 Ch 39 had to gloss בְּלִבִּי in the oath, though לֵב was taught in Ch 10. Please dedupe the rows.
+### Revised chapters, read-through by account 10, 2026-12-02 (Book 1 Ch 1-3, 6, 17; Book 2 Ch 1-8, 11-18)
+Clean: Book 2 Ch 4, 5, 11, 14, 15, 17. No Divine Name, magic, smoking or changed pasuk anywhere.
+**Book 1 (account 2), the call-for-help rule:**
+- Ch 1 (lines 172-182): a man breaks into the shul with a child there, and nobody calls the police until Ch 7. Zeidy calls from the shul phone, or the alarm reaches the police ("they are coming").
+- Ch 2 (lines 136-138): a car follows them after the break-in; no call. Abba: "Kivi, call 911, tell them a car is following us."
+- Ch 3 (line 22): Abba leaves the boys at Zeidy's with that car parked across the street. One line: Abba called the police and a patrol car drives by.
+- Ch 17 (lines 106-130): the Collector threatens "you will lose what you love" and Zeidy expects to vanish, but nobody calls. Add "In the morning we call the police, and your Abba," or Zeidy calls now.
+- Ch 6 (line 102): "nobody has davened longer under one roof": Lloyd Street's congregation left in 1889 (a church 1889-1905, a museum since the 1960s). Say "Jews first davened under that roof in 1845."
+**Book 2 (account 3):**
+- Ch 1 (line 182): Grell is on the plane after stealing from them, and Zeidy tells no one. He tells a flight attendant; the crew radios ahead.
+- Ch 2 (line 94): Dod Eitan hears a wanted man was on the plane and does not call the police. Add the call.
+- Ch 7 (line 18): Dod Eitan sends Noam and Yair across rooftops after a known criminal. "Noam! Down! Now!" and the police search.
+- Ch 8 (lines 152-156): "Half of a... sandwich." / "Nothing," said Kivi: small lies to an adult, played for laughs. "We can't tell," or Noam changes the subject.
+- Ch 12 (line 24): the morning after Grell chased them, four children search the Old City alone, against Abba in Ch 8 ("Dod Eitan will be with us every minute"). An adult walks with them.
+- Ch 12 (lines 108, 130), the chapter's wonder: "the sun was straight overhead" and a beam crosses the whole shop. The sun is never straight overhead in Yerushalayim, and a high sun through a hole in a doorpost lights the floor by the door. A long level beam needs a low sun: morning or late afternoon, through a hole facing east or west; keep the hour the same in Ch 13.
+- Ch 13 (line 70): the map says שְׁמֹנָה (eight) amos; Ch 11-12 say שִׁבְעָה. The Code corners of Ch 11 and 13 disagree too.
+- Ch 13 (line 166): "At supper last night. Benny was there ... I told him about the grocery": Benny was not at the Ch 10 supper, and the grocery was found only this morning. Make it an earlier meal where Benny was, and "the tent", not the grocery.
+- Ch 16 (line 86): dark "only twice in his life" contradicts Ch 11 and Book 1 Ch 33. "The dark of Zeidy's shul, and under the Hurva."
+- Ch 2 (line 184) "The last time I saw that wall from inside, I was eleven" vs Ch 3 and Ch 5 (he came back many times as a grown man). Ch 3 (line 24) "I was eleven. Like you will be soon, Kivi": Kivi is about 9. "Not much older than you."
+- Ch 18 (lines 8, 106): Tiferes Yisrael blown up on "the night of May 20, 1948". Most sources say about May 21 (or after the surrender). Check the date, or leave the shul unnamed that night.
+- **For the HoS (via account 1):** Ch 6 (line 74): the password is Hatikvah, the anthem ("We sang it. In the shelter"). Some frum parents will not want the anthem as the holy word. If he wants it changed: תִּקְוָה from a pasuk or a niggun, without naming the anthem. (Book 2 Ch 39's oath line וְהַתִּקְוָה לְעוֹלָם ties in.)
+
 ### Book 1, read-through Ch 21-40 by account 10, 2026-12-02 (for account 2; account 1 where marked)
 **Safety and the call-for-help rule (most important; HoS: "if someone's life is even a little in danger, you call"):**
 - Ch 21-22: a stranger speaks on the walkie-talkie ("Hello, little Keepers"); the boys tell no grown-up. Add a line: Kivi tells Abba, Abba tells the police.
