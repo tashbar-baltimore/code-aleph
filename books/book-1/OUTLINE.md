@@ -8,11 +8,12 @@ Account 2. Expands the chapter map in `bible/STORY-BIBLE.md`. Kivi is 8, Noam 9,
 - **The engine:** the Collector cannot read the old Keeper riddle. He leaves it for the boys on purpose ("Hello, Kivi"), so every clue they solve, the Gray Coat follows. Every win brings them closer to danger.
 - **The secret under everything:** Key 1 has been inside Zeidy's carved wooden cane since 1948. Zeidy's teacher gave him the cane and said "never lose it", and Zeidy never knew why. The clue trail does not lead to the Key. It leads to the **lock**: a hidden box behind the old wooden wall next to the aron in Zeidy's own shul (the hollow *thunk* in Chapter 1).
 - **Plants and payoffs:** the hollow thunk (1 -> 33, 37); the cane hooks Shimmy out of the water (15 -> 36); the stolen 1948 photo of young Zeidy beside an old man with a cane (8 -> 30 -> 36); the notch in the left boot heel (4 -> 10, 34); Kivi refuses to lie (28 -> 35); the guard's gold ring (9 -> 23); "Some words are keys" (1 -> 36); the gold card letter (1 -> 3 -> 40).
+- **The Collector (Mr. Julian Thorne, see the bible):** never revealed in Book 1. He is the charming donor who gives the class trip its tour in Chapter 9 and lends Shimmy a flashlight. Hints, each dismissed by Kivi: the smell of old leather and peppermint in Zeidy's closet (8) and in the tunnel (24); on the phone the voice says a Hebrew word, שֶׁלֶג, he should not know, and Kivi hears a heavy ring click on the phone (17); Thorne is "away on a trip" whenever the voice calls; he sends Zeidy flowers and a note the day after the Key is found (39). Mr. Pike the guard wears a cheap copy of his master's ring.
 - **Shimmy's big mouth** nearly ruins everything twice: Chapter 5 (the man at the bus stop) and Chapter 23 (almost tells the guard).
 - **Kivi's fear of heights:** Chapter 12 (the window) and Chapter 27 (the clock tower). He davens when afraid: Chapters 10, 25, 27, 34.
 - **Noam's Hebrew:** Noam speaks Hebrew words from the first minute. When a Hebrew word appears on a map or note, Noam reads it and teaches it, so the boy reading learns it with Kivi. Noam's English grows slowly through the book.
 - **Grown-ups:** the boys never sneak out against their parents. Zeidy comes on the hunt until he is taken (18). After that, Abba drives and waits, the police are slow and do not believe the treasure story, and only the boys can read the code.
-- **Picture rules:** Ima and Kivi's sisters are in the text, warmly; pictures show boys and men only.
+- **Picture rules:** Ima and Kivi's sisters (Chani, 11, and baby Rivky) are in the text, warmly; pictures show boys and men only.
 
 ## Word plan
 
@@ -80,21 +81,21 @@ The chase must stop. Friday night at Zeidy's: the נֵר flames, Zeidy's niggun,
 **Code:** none (the review words carry the chapter); the empty-chair puzzle.
 
 ### 8. Motzei Shabbos
-Havdalah. Zeidy walks in, cold and smiling: he was sitting with a sick old friend (true, and kind). Relief. But at Zeidy's house, his closet stands open in the חֹשֶׁךְ. Coats have been cut open, an umbrella snapped, a בֶּגֶד pulled apart seam by seam. A puddle of melted snow on the floor has the V-notch heel. The thief was in the חֶדֶר while they were in shul.
+Havdalah. Zeidy walks in, cold and smiling: he was sitting with a sick old friend (true, and kind). Relief. But at Zeidy's house, his closet stands open in the חֹשֶׁךְ. Coats have been cut open, an umbrella snapped, a בֶּגֶד pulled apart seam by seam. A puddle of melted snow on the floor has the V-notch heel. The closet smells strangely of peppermint and old leather (Kivi shrugs: Zeidy's cough drops?). The thief was in the חֶדֶר while they were in shul.
 **Cliffhanger:** He took only one thing: the old photo from Zeidy's wall. Zeidy as a boy in Yerushalayim, 1948, beside an old man leaning on a carved cane.
 **New words:** חֶדֶר (room), בֶּגֶד (clothing), חֹשֶׁךְ (darkness)
 **Review words:** שַׁבָּת, נֵר, כִּסֵּא, פֶּה, חָבֵר, מִי, שֶׁלֶג, אוֹר
 **Code:** what is missing from the wall? (the reader is shown the wall in 6).
 
 ### 9. The Oldest Shul
-Thursday, the class trip to the Lloyd Street shul. Tall white עַמּוּד pillars, an old matzah oven, a mikvah dug up under the floor. The friendly guard, Mr. Pike, hands out candy and wears a big gold ring. Kivi counts seven doors from the front to the basement. On the basement stairs, one step answers Kivi's sneaker with a hollow קוֹל, like a drum. The step is carved, very small, with a gold-painted א.
+Thursday, the class trip to the Lloyd Street shul. Tall white עַמּוּד pillars, an old matzah oven, a mikvah dug up under the floor. The tour is given by Mr. Julian Thorne, the museum's charming rich donor, who says he is "a friend of the Jewish people" and lends Shimmy a little silver flashlight "for the dark basement." The friendly guard, Mr. Pike, hands out candy and wears a black ring with a gold mark Kivi cannot quite see. Kivi counts seven doors from the front to the basement. On the basement stairs, one step answers Kivi's sneaker with a hollow קוֹל, like a drum. The step is carved, very small, with a gold-painted א.
 **Cliffhanger:** Rebbe calls everyone to the bus. The step sings again. Kivi looks at Noam and Shimmy. They do not get on the bus.
 **New words:** עַמּוּד (pillar), אֶבֶן (stone), קוֹל (voice, sound)
 **Review words:** חֶדֶר, בֶּגֶד, חֹשֶׁךְ, דֶּלֶת, בַּיִת, עִיר, אֲנִי, לֹא, מָה
 **Code:** the step that sings (riddle, part 1, solved).
 
 ### 10. Locked In
-The boys only meant to stay one minute: Shimmy's mother is picking them up, so Rebbe counts them as gone. They pry at the step. The lights go off; the museum is closing. A door clicks locked above them. In the dark they use every sense: Kivi's עַיִן finds a line of gray light, Noam's אֹזֶן hears a step, Shimmy's יָד finds the flashlight. Kivi's לֵב pounds; he whispers a perek of Tehillim.
+The boys only meant to stay one minute: Shimmy's mother is picking them up, so Rebbe counts them as gone. They pry at the step. The lights go off; the museum is closing. A door clicks locked above them. In the dark they use every sense: Kivi's עַיִן finds a line of gray light, Noam's אֹזֶן hears a step, Shimmy's יָד finds Mr. Thorne's flashlight, but its battery is dead. Kivi's לֵב pounds; he whispers a perek of Tehillim.
 **Cliffhanger:** Upstairs, a flashlight beam moves through the dark museum. Someone else is inside. It is coming down the stairs.
 **New words:** עַיִן (eye; spring), יָד (hand), אֹזֶן (ear), לֵב (heart)
 **Review words:** עַמּוּד, אֶבֶן, קוֹל, שַׁבָּת, נֵר, כִּסֵּא, סוֹד, מַפְתֵּחַ, אוֹצָר
@@ -145,7 +146,7 @@ The glove: a name sewn inside, GRELL, and a cleaner's tag with an address. Kivi 
 **Code:** the brass disk: some letters are worn shiny, as if fingers pressed them (the reader finds which).
 
 ### 17. The Phone Call
-A quiet voice, the Collector: "Good evening, Kivi." He knows every name: Kivi, Noam, Shimmy. "Give me the Key, or lose what you love." Noam teaches "הוּא אָמַר" and Kivi writes every word the voice said in the notebook. The voice knows about Zeidy's אָב, a Keeper long ago, and calls Kivi "the בֵּן of a Keeper's בֵּן." After the call, Zeidy hands Kivi his small Tehillim. "If I am not here tomorrow, open this."
+A quiet voice, the Collector: "Good evening, Kivi." He knows every name: Kivi, Noam, Shimmy. He even says "How is the שֶׁלֶג tonight?" Something clicks against the phone, like a heavy ring. (Kivi thinks: an enemy who knows Hebrew? Then forgets it.) "Give me the Key, or lose what you love." Noam teaches "הוּא אָמַר" and Kivi writes every word the voice said in the notebook. The voice knows about Zeidy's אָב, a Keeper long ago, and calls Kivi "the בֵּן of a Keeper's בֵּן." After the call, Zeidy hands Kivi his small Tehillim. "If I am not here tomorrow, open this."
 **Cliffhanger:** "Why wouldn't you be here, Zeidy?" Zeidy only smiles. Outside, a car starts.
 **New words:** הוּא (he, it), אָמַר (say), אָב (father), בֵּן (son)
 **Review words:** שֵׁם, אִישׁ, רַע, טוֹב, אֳנִיָּה, מַיִם, דָּג, עֶרֶב, עַיִן, יָד, אֹזֶן, לֵב, אֲנִי, לֹא, מָה
@@ -189,14 +190,14 @@ Uncle Rafi's kosher bakery: hot ovens, אֵשׁ, rows of לֶחֶם, a long שֻ
 **Code:** the letter-tile lock (the reader guesses the word before Kivi).
 
 ### 23. The Guard Lies
-Mr. Pike comes down smiling. "Your Zeidy sent me. He's safe. Give me the map, and I'll take you to him." Shimmy almost tells him everything; Noam steps on his foot. Kivi notices Pike's gold ring: a black stone with a gold א. A Keeper would never wear the Collector's sign. Pike is the Collector's עֶבֶד. He let the Gray Coat into the museum. The boys run through an iron שַׁעַר in the passage and slam it.
+Mr. Pike comes down smiling. "Your Zeidy sent me. He's safe. Give me the map, and I'll take you to him." Shimmy almost tells him everything; Noam steps on his foot. Kivi notices Pike's ring: a black stone with a gold א, a cheap copy of a finer ring. A Keeper would never wear the Collector's sign. Pike is the Collector's עֶבֶד. He let the Gray Coat into the museum. The boys run through an iron שַׁעַר in the passage and slam it.
 **Cliffhanger:** Pike's פָּנִים at the bars stops smiling. "Run, boys. That tunnel goes one way: under the train tracks. And the 4:15 freight is never late."
 **New words:** עֶבֶד (servant), שַׁעַר (gate), פָּנִים (face), טַבַּעַת (ring)
 **Review words:** לֶחֶם, שֶׁמֶן, אֵשׁ, שֻׁלְחָן, נַעַר, יֶלֶד, אָח, שַׂר, שֵׁם, אִישׁ, רַע, טוֹב, חֶדֶר, בֶּגֶד, חֹשֶׁךְ
 **Code:** the ring (seen in 9; the reader can spot the lie first).
 
 ### 24. The Tunnel under the Tracks
-An old railroad tunnel, stone walls, a צוּר wet with ice. The rails hum. The ground, the אֶרֶץ, starts to shake. A light grows. The boys find a deep niche like a small מְעָרָה and press into it as the freight train, the huge רֶכֶב, roars past an arm's length away. In the quiet after, Kivi's flashlight finds a Keeper mark on the wall: an arrow down.
+An old railroad tunnel, stone walls, a צוּר wet with ice. The rails hum. The ground, the אֶרֶץ, starts to shake. A light grows. The boys find a deep niche like a small מְעָרָה and press into it as the freight train, the huge רֶכֶב, roars past an arm's length away. In the quiet after, Kivi's flashlight finds a Keeper mark on the wall: an arrow down. The air smells, for one second, of peppermint.
 **Cliffhanger:** An iron hatch in the floor. They climb down. The hatch slams shut above them, and the bolt slides from the other side.
 **New words:** רֶכֶב (chariots), צוּר (rock), מְעָרָה (cave), אֶרֶץ (land, earth)
 **Review words:** עֶבֶד, שַׁעַר, פָּנִים, טַבַּעַת, מַחֲנֶה, יוֹם, בְּ־, לְ־, הוּא, אָמַר, אָב, בֵּן, עַמּוּד, אֶבֶן, קוֹל
@@ -304,6 +305,7 @@ Out the back door into the blizzard. The boys run through the park, the גַּן
 
 ### 39. What the Keepers Swear
 Warm at last, Zeidy tells them everything, almost. The Keepers began long ago; they guard Jewish treasures the way a shepherd guards צֹאן and בָּקָר. The Hidden Library. The seven Keys. The Keeper oath, in Hebrew words they now know: הַסּוֹד בַּלֵּב, "the secret is in the heart." He speaks of the נָבִיא and the מִזְבֵּחַ only to say what was lost, and what was kept.
+A bouquet arrives from Mr. Thorne of the museum, "so sorry to hear of your troubles." Zeidy sets it outside the door without a word.
 **Cliffhanger:** Zeidy stops at the last line of the oath. "That line, I tell you only in Yerushalayim."
 **New words:** נָבִיא (prophet), מִזְבֵּחַ (altar), צֹאן (sheep, flock), בָּקָר (cattle)
 **Review words:** שָׁמַיִם, נָהָר, דָּם, גַּן, נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר, חֹדֶשׁ, שָׁנָה, מִדְבָּר, שָׂדֶה, רֶכֶב, צוּר, מְעָרָה, אֶרֶץ, עַמּוּד, אֶבֶן, קוֹל
