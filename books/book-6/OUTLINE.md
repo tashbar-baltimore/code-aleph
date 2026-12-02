@@ -38,6 +38,16 @@ As the story bible decides, the Collector is **Mr. Julian Thorne** (in the Hebre
 - **No words above level 6.** So: no "airplane", "car", "telephone", "train", "bridge", "clock", "quiet", "fear" (all level 7). The book makes that fun: the airplane is "the iron bird" (צִפּוֹר שֶׁל בַּרְזֶל), the jeep is "the iron wagon", and the Collector sends his voice "in a little box". Names of people and places (קִיבִי, נֹעַם, תּוֹרְן, קוּבָּה) are the only words outside the list.
 - **Never the Divine Name.** In pesukim it is written ה׳.
 
+## Hebrew style sheet (keep every chapter the same)
+
+- The Collector: הָאוֹסֵף. The Keepers: הַשּׁוֹמְרִים. Kivi's Keeper Notebook: הַסֵּפֶר הַקָּטָן שֶׁל הַשּׁוֹמְרִים. The Gray Coat: גְּרֶל. Mr. Thorne: תּוֹרְן.
+- Keys: מַפְתֵּחַ מִסְפָּר אֶחָד / שְׁנַיִם / שְׁלֹשָׁה / אַרְבָּעָה / חֲמִשָּׁה / שִׁשָּׁה (ordinals for 6 are level 7; use מִסְפָּר).
+- Airplane: צִפּוֹר שֶׁל בַּרְזֶל. Jeep or truck: עֲגָלָה שֶׁל בַּרְזֶל (after ch 4). The Collector's phone: כְּלִי קָטָן, "a voice from a little box".
+- Grell's scar: בָּרָק לָבָן עַל הַיָּד. Zeidy: זֵיידִי. Dod Eitan: דּוֹד אֵיתָן. Grandfather of Noam: אֲבִי אָבִי.
+- Words that are NOT on the list and must be avoided: week, quiet, fear (פַּחַד), car, phone, plane, bridge, clock, bag, which (אֵיזֶה), middle (אֶמְצַע: use בְּתוֹךְ / חֲצִי), paper, picture, word (מִלָּה: use דָּבָר), verse (פָּסוּק: say "the words of the navi"), end (סוֹף: use קָצֶה / קֵץ).
+- Homographs the checker may mix up: שַׁעַר / שֹׁעֵר / שֵׂעָר; כַּלָּה / כֻּלָּה; שָׁנִי / שְׁנֵי; נָע / נֹעַם; יָרֵא.
+- Glosses: only this book's new (level 6) words, the first 3 times they appear in the book, all in the chapter that teaches them. Never use a level-6 word before its chapter.
+
 ## Real history in the flashbacks (checked; sources at the end)
 
 - The Khazars ruled a great kingdom north of the Caucasus, with a capital on the river Itil (the Volga), near the Caspian Sea.

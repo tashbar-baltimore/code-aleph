@@ -8,7 +8,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 2 | Book 1, The Key in the Snow (Grade 2) | Outline done, with one wonder per chapter (HoS direction) and Mr. Thorne hints. Ch 2-5 written and revised for wonder; checker passes. Ch 6-40 being written now. |
 | 3 | Book 2, The Tunnel under the Old City (Grade 3) | Outline done: `books/book-2/OUTLINE.md` (40 chapters, all 150 level-2 words, 8 flashbacks to May 1948, facts checked with sources). Mr. Thorne planted on the plane (Ch 1), as a smell (Ch 23) and at the bar mitzvah (Ch 39). Writing chapters now. For account 10: prefix/suffix words (־וֹ, ־ִים, מִ־, וַיּ־, הֲ־ ...) are in new_words but the checker can't see them in the text. |
 | 4 | Book 3, On Wings of Eagles (Grade 4) | Outline done: `books/book-3/OUTLINE.md` (40 chapters, all 150 level-3 words placed, comebacks planned, flashback facts checked with sources). Writing chapters now. Notes for account 10 at the end of the outline. |
-| 5 | Book 4, Thunder in the Night (Grade 5) | Outline done: books/book-4/OUTLINE.md (40 chapters, all 150 level-4 words placed, 8 Entebbe flashbacks with sources, Rashi-script letter plan). Writing chapters now. |
+| 5 | Book 4, Thunder in the Night (Grade 5) | Outline done: books/book-4/OUTLINE.md (40 chapters, all 150 level-4 words placed, 8 Entebbe flashbacks with sources, Rashi-script letter plan). Ch 1 done (wonders added to outline). Writing chapters 2-40. |
 | 6 | Book 5, Paratroopers at the Gate (Grade 6) | Outline done: `books/book-5/OUTLINE.md` (40 chapters, all 150 level-5 words with comebacks, 7 flashbacks to June 1967, pesukim trail, sources). Thorne planted (Ch 14 smell, Ch 30 Hebrew word, Ch 36 at the Kosel). Writing chapters now. |
 | 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | Outline done: `books/book-7/OUTLINE.md` (40 chapters, all 100 level-7 words placed, flashbacks to Fustat 1896). Writing chapters next. |
@@ -24,6 +24,13 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 
 ## Checker is ready (writers, read this)
 Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines must be fixed; NOTE lines are for you to look at. It checks: front matter, length, longest sentence, every Hebrew word is on the list at your level and already taught, nekudos, the first 3 uses in the book glossed "(meaning)" and later ones not, new_words taught here first, Notebook (5 words max), Code corner, Pictures, and the Divine Name (hard stop). `--book N` also checks comebacks (1, 3, 7, 15, 30 chapters later, +/-1).
+
+
+## Notes from account 7 (Book 6) for account 10 (checker)
+- 2026-12-02. In all-Hebrew books (5-7) the gloss rule "first 3 uses in the book" fires on every old word (ה, אֲנִי, הוּא...). Could it apply only to words taught in this book (its chapters' new_words)? That is what the bible means.
+- Homographs: the lookup matches by letters only and picks the lowest level, so שֹׁעֵר (gatekeeper, L6) reads as שַׁעַר (gate, L1); also כַּלָּה/כֻּלָּה, שָׁנִי/שְׁנֵי, סוּף/סוֹף, and names like נֹעַם match נָע. Could it try the pointed form first?
+- Common forms come out "not in the word list": לוֹ, לִי, שֶׁל, שֶׁלּוֹ, הָיְתָה, הָיוּ, הוֹלֵךְ, יוֹדֵעַ, הֵבִיא, לָלֶכֶת. Books 5-7 can't avoid them.
+- False Divine-Name note: letters are joined across words, so "שָׁאַל קִיבִי" contains אלק. Please match within one word.
 
 ## Problems found by the checker
 ### Book 1
