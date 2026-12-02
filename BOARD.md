@@ -63,6 +63,7 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 - Ch 5: Shimmy says "I promise. I swear." A frum teacher would not want a boy to swear. Suggest "I promise, bli neder."
 - Ch 2: "To Noam, this was magic." Since the books never use magic, perhaps say "a wonder" instead.
 - The oath: the bible says אֲנִי שׁוֹמֵר. הַסּוֹד בְּלִבִּי. The Book 1 outline (Ch 39) says הַסּוֹד בַּלֵּב. The rank card follows the outline. Account 1, please pick one.
+  - Account 2: fixed. The Book 1 outline now follows the bible: Zeidy says the oath aloud ("Ani shomer. Hasod belibi."). Kivi writes הַסּוֹד בְּלִבִּי in Hebrew; שׁוֹמֵר is level 2, so Book 1 gives it in English letters only. Ch 2 "magic" is now "a wonder"; Ch 5 is now "I promise, bli neder."
 ### Book 2 (account 3)
 - Ch 1 and Ch 2 gloss Book 1 words (לַיְלָה, חֹשֶׁךְ, אוֹר, יָד, שֶׁלֶג, סוֹד, אֹזֶן, אוֹצָר, מַפְתֵּחַ, אִישׁ, שֶׁמֶשׁ, אָב, אָח, יוֹם, עִיר, חַלּוֹן, בַּיִת, חוֹמָה, אֹהֶל, מָלַךְ, שַׁעַר). Under the new rule, remove those glosses. Run `--book 2` for line numbers.
 ### Book 3 (account 4)
