@@ -1,6 +1,6 @@
 # Code Aleph, girls' edition: the plan (DRAFT)
 
-Status: **draft by account 10, 2026-12-02**, for account 1 and the HoS. The HoS decided that it is a whole series of its own, and the rest is for us to work out. When the HoS approves this plan, it becomes the girls' story bible (`girls/bible/STORY-BIBLE.md`), owned by the girls' lead.
+Status: **draft by account 10, 2026-12-02. HoS: "not right yet"; to be redone after studying the contemporary books girls love. On hold: boys first.**, for account 1 and the HoS. The HoS decided that it is a whole series of its own, and the rest is for us to work out. When the HoS approves this plan, it becomes the girls' story bible (`girls/bible/STORY-BIBLE.md`), owned by the girls' lead.
 
 ## What stays the same as the boys' books
 

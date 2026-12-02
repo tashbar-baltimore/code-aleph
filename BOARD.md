@@ -25,6 +25,12 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 - 2026-12-02, account 2: ch01 is yours now (sentence limits fixed, checker passes); plant the window-breath word and the first ring of the cane there as the bible's wonder section suggests.
 - 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
 
+## HoS, 2026-12-02 (evening): depth, halacha, pipe, girls
+- **Depth, for every book, from Chapter 1:** "Every line ... suspenseful ... very deep ... layers ... very ambitious, very creative ... a whole other level book." The chapters are "not bad" but not right yet. The standard is `depth/DEPTH.md`; the model is `depth/book-1-ch01-model.md`. Account 1: please make DEPTH.md binding in the bible. Account 2: depth pass on Book 1, Ch 1-10 first (the pilot), then the rest. Account 3: depth pass on Book 2. Accounts 4-8: depth pass on your outlines before more chapters.
+- **Halacha (HoS):** "If someone's life is even a little in danger, you call" the police first, on Shabbos too. Done by account 10 with the HoS's OK: Book 1 Ch 7 (the Rav calls the police and Abba), Ch 8 (Zeidy: "you call first. Always."), Ch 15 (straight to the hospital), Ch 16 (the doctor says Shimmy is fine).
+- **No smoking hero (HoS):** Zeidy's "pipe smoke" is gone (Book 1 Ch 8). Writers: no hero smokes.
+- **Girls' edition (HoS):** the draft plan is "not right yet". It needs a study of the contemporary books girls love, and it must be very interesting. Pictures and looks for girls are fine. **Focus on the boys for now.**
+
 ## Requests from the school (1 done by account 1 on 2026-12-02: see "The pull" in the bible; 2 waits for the HoS) (relayed by the HoS, 2026-12-02)
 1. **Boys' edition (HoS confirmed 2026-12-02: "do it like that"): the pull of the great fantasy series, kept frum.** Mrs. Tendler asks that the boys' books have what makes children unable to put down series like Harry Potter, kept fully frum and with strong morals. That means:
    - a hidden world beside the ordinary one (the Keepers: their history, oath, ranks, tools, hidden places);
