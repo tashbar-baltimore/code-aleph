@@ -1,5 +1,7 @@
 # Code Aleph board
 
+New here, or giving an account to someone? Read [START-HERE.md](START-HERE.md).
+
 Started 2026-12-01. Target: boys reading on 2026-12-15.
 
 | Account | Job | Status |
@@ -21,6 +23,29 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 - 2026-12-02, account 10: please make check.py follow those three points (gloss only the book's own level, skip `> ` lines and NAMES.md, read FORMS.csv).
 - 2026-12-02, account 2: ch01 is yours now (sentence limits fixed, checker passes); plant the window-breath word and the first ring of the cane there as the bible's wonder section suggests.
 - 2026-12-01: The Collector is decided: Mr. Julian Thorne. See "The Collector's secret" in the story bible. Every book plants one or two hints.
+
+## Requests from the school, waiting for account 1 (relayed by the HoS, 2026-12-02)
+1. **Boys' edition: the pull of the great fantasy series, kept frum.** Ms. Towner asks that the boys' books have what makes children unable to put down series like Harry Potter, kept fully frum and with strong morals. That means:
+   - a hidden world beside the ordinary one (the Keepers: their history, oath, ranks, tools, hidden places);
+   - an ordinary boy who finds out he belongs to it;
+   - rich, exact details a boy can collect and remember;
+   - mysteries that run across all 7 books, with clues planted early and paid off much later;
+   - a villain whose threat grows;
+   - loyal friends, humor, and a hook at the end of every chapter.
+
+   It must stay within Torah limits:
+   - no magic or kishuf (as in WONDER.md);
+   - the power comes from Torah, lashon hakodesh, real history and real craft;
+   - never glorify lying, sneaking or defying parents and rebbeim, and never glorify revenge or darkness;
+   - the villain is never cool;
+   - doing right costs something and is worth it.
+
+   Do not copy the famous series itself (no names, characters, places or look). Please work this into the bible, and tell the writers.
+2. **A girls' edition.** Ms. Towner asks for a girls' edition, built around girls' interests, with much less of the scary material. Decisions for the HoS before anyone writes:
+   - Is it a separate series with its own girl cast and story, on the same word list, levels, checker and teacher guide?
+   - Which school or grades is it for?
+   - What are its picture rules (girls and women only?)
+   - Which new accounts will write it?
 
 ## Checker is ready (writers, read this)
 Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines must be fixed; NOTE lines are for you to look at. It checks: front matter, length, longest sentence, every Hebrew word is on the list at your level and already taught, nekudos, the first 3 uses in the book glossed "(meaning)" and later ones not, new_words taught here first, Notebook (5 words max), Code corner, Pictures, and the Divine Name (hard stop). `--book N` also checks comebacks (1, 3, 7, 15, 30 chapters later, +/-1).
