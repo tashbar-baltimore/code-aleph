@@ -60,9 +60,19 @@ Read, in this order: CLAUDE.md, START-HERE.md, your own section in PROMPTS.md (a
 The work did not start with you. Earlier chats already did part of your job, and all of it is saved in the repository. Do not redo finished work. Find where your row on BOARD.md and your own files leave off, and continue from there.
 
 Work straight on main: git pull --rebase, then git push. Commit small and often, so nothing is lost if this chat ends. Update your row on BOARD.md when you finish something. Keep updates to the HoS short and plain, and ask only real decisions.
+
+If no account number was given above, read the table of accounts in START-HERE.md and the rows on BOARD.md, then ask me which job is mine before you start.
 ```
 
-For account 1 (the lead), the section in PROMPTS.md does not exist yet. Their job is in the table above and in CLAUDE.md.
+### Account 1, the lead (not in PROMPTS.md)
+
+Account 1 holds the whole series together:
+- **Story bible:** keeps `bible/STORY-BIBLE.md` and decides questions between books.
+- **Word list:** keeps `words/core.csv`.
+- **Board:** reads BOARD.md every few hours, answers the notes left for account 1, and keeps every row current.
+- **Pictures:** sends the picture orders that account 9 marks READY TO SEND.
+- **Final check:** reads each finished book before it goes to print.
+- **Decisions:** brings real decisions to the HoS in a few plain lines.
 
 ### When a chat gets long
 
