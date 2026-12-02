@@ -6,7 +6,7 @@ Writer: account 6. Status: outline, ready for chapters.
 
 **Start (where Book 4 ends, per the bible):** Dod Eitan is free and Key 4 is safe. The Keepers hold Keys 1, 2 and 4; the Collector holds Key 3. Kivi is 12, Noam 13, Shimmy 12. (Details will be matched to `books/book-4/OUTLINE.md` when it appears.)
 
-**End (where Book 6 begins):** Key 5 has been found and then stolen on Shavuos morning at the Kosel, so the Collector holds Keys 3 and 5. The boys know that Key 6 lies "far north, in the mountains, with the king who chose", and the book ends with a gold ו under Kivi's pillow (Book 1 ends with a gold ב; the gold letter always names the next Key). Tzuriel will come with them.
+**End (where Book 6 begins):** Key 5 has been found and then stolen on Shavuos morning at the Kosel, so the Collector holds Keys 3 and 5. The boys know that Key 6 lies "far north, in the mountains, with the king who chose", Kivi read the tiny words on Key 5 before it was taken: בְּהַר הַצָּפוֹן, אֵצֶל הַמֶּלֶךְ אֲשֶׁר בָּחַר (in the mountain of the north, with the king who chose), which Book 6 opens with. The book ends with the Collector's black card with a gold ו under Kivi's pillow (as in Books 1-2, the Collector's gold letter names the Key he hunts next).
 
 **Time:** ten days, from the night before Yom Yerushalayim (26 Iyar) to the night after Shavuos (6 Sivan), in Yerushalayim. One Shabbos falls in the middle (Ch 23). The year is not named.
 
@@ -15,6 +15,7 @@ Writer: account 6. Status: outline, ready for chapters.
 **Other new people:**
 - **Binyamin Sela**, about 79, Zeidy's oldest friend and a Keeper. In 1967 he was a 20-year-old in the 55th Paratroopers Brigade (made-up hero). Now in hospital after a stroke; speaks again only near the end. Looks: white crew-cut, big hands, faded red paratrooper beret on the bedside table.
 - **Yonatan**, Binyamin's best friend, fell on Ammunition Hill (made-up; flashbacks only).
+- **Reb Shmuel Baruch** (1967 only), the old bookbinder and Keeper of Yerushalayim from Book 2, now about 80. In 1967 he gives Binyamin Key 5, which he carried out of the Jewish Quarter in 1948, and names the next Keeper of Yerushalayim.
 - **The "journalist"** (1967 only): a foreigner with a camera who works for the Collector of that day. Never named.
 - **Nissim**, about 80, the old falafel man by the little square. Seems like Shimmy's mistake; is really the Keeper of Yerushalayim.
 - **Mr. Julian Thorne** (the Collector, unrevealed): appears in Ch 30 with flowers for Binyamin and at the Kosel in Ch 36. Hints planted: the peppermint and leather smell in Ch 14; in Ch 30 he says מַפְתֵּחַ before anyone has told him there is a key, and Kivi dismisses it.
@@ -37,7 +38,7 @@ Binyamin's small army Tanach has pinholes pricked under single letters of certai
 
 ## How much Hebrew
 
-Mostly Hebrew (bible table): all speech and most action lines in Hebrew, short sentences (22 words at most); English carries history, feelings that need richer words, and anything the word list cannot say yet. Simple modern Hebrew in speech; Tanach and Rashi forms only inside the quoted clues, explained once in English. Proper names are written in Hebrew letters inside Hebrew lines (a list of them is in `books/book-5/NAMES.md` for the checker).
+Mostly Hebrew (bible table): all speech and most action lines in Hebrew, short sentences (22 words at most); English carries history, feelings that need richer words, and anything the word list cannot say yet. Simple modern Hebrew in speech; Tanach and Rashi forms only inside the quoted clues, explained once in English. Proper names are written in Hebrew letters inside Hebrew lines (listed in `books/book-5/NAMES.md` for the checker; Kivi is קִיבִי and Thorne is תּוֹרְן, as in Books 6-7).
 
 ## Words
 
@@ -50,7 +51,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 
 **1. Bed Seven**
 - What happens: Night, Hadassah hospital on Har HaTzofim. Kivi (12) and Zeidy have flown in because Zeidy's oldest friend, Binyamin Sela, a paratrooper in 1967, has had a stroke and cannot speak. Binyamin grips Kivi's hand, pushes a small worn army Tanach with a hole through its cover into it, and taps on Kivi's palm: five taps. Then every light on the floor goes out.
-- Cliffhanger: In the dark, the door handle turns. In the glow of the monitor: a hand with a jagged white scar.
+- Cliffhanger: In the dark, the door handle turns. In the glow of the monitor: a hand with a jagged white scar. On the blanket lies a black card with a gold ה.
 - New words: מִשְׁכָּב, צֵל, הִתְפַּלֵּל, חַלָּשׁ
 - Review words: מַפְתֵּחַ, סוֹד, שַׁעַר, חוֹמָה, שָׁמַר, אוֹצָר
 - Code: Binyamin's taps. Five taps = the 5th letter (ה). The reader works it out before Zeidy says it.
@@ -77,7 +78,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **5. Flashback: The Bus to Yerushalayim**
-- What happens: June 5, 1967. Binyamin Sela, 20, of the 55th Paratroopers Brigade, waits to go into battle in the south. Before dawn an old Keeper gave him a cloth bundle: Key 5, carried out of the Jewish Quarter when it fell in 1948. "Bring it home." Then the orders change: the brigade is sent to Yerushalayim by bus, while Jordanian shells fall on the city.
+- What happens: June 5, 1967. Binyamin Sela, 20, of the 55th Paratroopers Brigade, waits to go into battle in the south. Before dawn Reb Shmuel Baruch, the old Keeper of Yerushalayim, gave him a cloth bundle: Key 5, which the old man carried out of the Jewish Quarter when it fell in 1948. "Bring it home." Then the orders change: the brigade is sent to Yerushalayim by bus, while Jordanian shells fall on the city.
 - Cliffhanger: On the bus, a foreign "journalist" with a camera, who should not be there, asks Binyamin what is in the bundle.
 - New words: מְדִינָה, בָּחוּר, גְּבוּרָה, מִשְׁמֶרֶת
 - Review words: יָתוֹם, אַמִּיץ, שָׂנֵא, בָּטַח, מָהִיר, צָרָה, כִּיס, רְחוֹב, מִלְחָמָה, צָבָא, כֹּחַ, חַיִל, הוֹשִׁיעַ
@@ -143,7 +144,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - Code: tag numbers = page and line.
 
 **14. Zeidy's Secret**
-- What happens: Racing to the hospital, Zeidy finally tells: in 1948 he and Binyamin were boys in the Old City together; Binyamin's father carried Key 5 out of the Jewish Quarter when it fell. Every Keeper who hides a Key writes its lock in Lashon HaKodesh, "so that only one who can read it will find it".
+- What happens: Racing to the hospital, Zeidy finally tells: in 1948 he and Binyamin were boys in the Old City together; their teacher Reb Shmuel Baruch carried Key 5 out of the Jewish Quarter when it fell, and gave it to Binyamin in 1967. Every Keeper who hides a Key writes its lock in Lashon HaKodesh, "so that only one who can read it will find it".
 - Cliffhanger: At the hospital, bed seven is empty. On the pillow: a peppermint, and the smell of old leather.
 - New words: שְׁאֵרִית, נִשְׁאַר, יֶתֶר, נוֹתַר
 - Review words: מִזְמוֹר, תְּהִלָּה, כִּנּוֹר, תִּפְאָרָה, רָצוֹן, חָפֵץ, שִׁלֵּם, מַשָּׂא, גִּבּוֹר, עֹז, שָׁכַן, קֵץ
@@ -223,8 +224,8 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **25. Flashback: Shavuos**
-- What happens: 6 Sivan 5727 (June 14, 1967). The Old City opens to the public, and about 200,000 people walk to the Kosel. Binyamin, bandaged, walks with them and meets the old Keeper who gave him the Key. "A Key does not need to be hidden far. It needs to be hidden where people sit every day."
-- Cliffhanger: The old Keeper points into the crowd: the "journalist" is there, and he is not alone.
+- What happens: 6 Sivan 5727 (June 14, 1967). The Old City opens to the public, and about 200,000 people walk to the Kosel. Binyamin, bandaged, walks with them and meets Reb Shmuel Baruch, who gave him the Key. "A Key does not need to be hidden far. It needs to be hidden where people sit every day."
+- Cliffhanger: Reb Shmuel Baruch points into the crowd: the "journalist" is there, and he is not alone.
 - New words: קָצִיר, חָלָב, בְּרָכָה, נִחַם
 - Review words: אֲחֻזָּה, חֵלֶק, עָמָל, רָשָׁע, כַּד, בְּרִיחַ, פֶּשַׁע, חָמָס, לוּחַ, קֶרֶשׁ, פֵּאָה, מִדָּה, קָבַר, נֶגַע, שְׁלֹשִׁים, אַחֲרִית
 - No code this chapter.
@@ -258,7 +259,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **30. Key Five**
-- What happens: Safe at the Levi apartment, the bundle opens: Key 5, dark metal, a ה on its head. Zeidy holds it and cries. Fifty-nine years and ten days. A new friend comes to call: Mr. Julian Thorne, the kind museum donor, "in Yerushalayim for Shavuos," with flowers for Binyamin.
+- What happens: Safe at the Levi apartment, the bundle opens: Key 5, a small silver key with a ה on its head. Tiny words run along its shaft: בְּהַר הַצָּפוֹן, אֵצֶל הַמֶּלֶךְ אֲשֶׁר בָּחַר. On the bit, one word too small to read without Shimmy's magnifier: מְאֹד. Zeidy holds it and cries. Fifty-nine years and ten days. A new friend comes to call: Mr. Julian Thorne, the kind museum donor, "in Yerushalayim for Shavuos," with flowers for Binyamin.
 - Cliffhanger: Kivi notices: Mr. Thorne said "מַפְתֵּחַ" before anyone told him there was a key. Kivi dismisses it.
 - New words: חֲמִשִּׁים, טָהֵר, כִּבֵּד, חָנַן
 - Review words: שַׂק, קִבֵּץ, מָשַׁל, הוֹרָה, עָשָׂר, נִגַּשׁ, דָּרַשׁ, חָכָם, מָאַס, אֶדֶן, רֵאשִׁית, הֵיטִיב, מַעֲלָה, נָגִיד, גָּאַל, יְשׁוּעָה
@@ -269,7 +270,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 
 **31. What the Letter Says**
 - What happens: The letter in Rashi script, read together. The Keepers' law: a Key found must be shown to the Keeper of Yerushalayim, who waits at the Kosel at sunrise on Shavuos, by the seventh row of stones, as he has every year since 1967. He alone knows where Key 6 lies, "with the king in the north".
-- Cliffhanger: Zeidy: "There is one problem. The Keeper of Yerushalayim died twenty years ago." Then who has been coming?
+- Cliffhanger: Zeidy: "There is one problem. Reb Shmuel Baruch, the Keeper of Yerushalayim, died long ago." Then who has been coming to the seventh row every year?
 - New words: מַלְכוּת, מֶרְכָּבָה, אֱנוֹשׁ, דֶּבֶר
 - Review words: חֲמִשִּׁים, טָהֵר, כִּבֵּד, חָנַן, שָׁת, עָרַךְ, לִשְׁכָּה, שֵׁרֵת, אֲחֻזָּה, חֵלֶק, עָמָל, רָשָׁע, דַּעַת, רַךְ, שָׁכַח, אֹרֶךְ, מִשְׁכָּב, צֵל, הִתְפַּלֵּל, חַלָּשׁ
 - Code: the Rashi-script letter.
@@ -282,8 +283,8 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **33. Flashback: Shavuos Night, 1967**
-- What happens: Binyamin and the old Keeper learn all night by the Kosel. They make the oath: every Shavuos at sunrise, the seventh row. The old Keeper names a second Keeper of Yerushalayim, in case.
-- Cliffhanger: The old Keeper whispers the name. It is a name the reader has met in this book.
+- What happens: Binyamin and Reb Shmuel Baruch learn all night by the Kosel. They make the oath: every Shavuos at sunrise, the seventh row. The old man names the next Keeper of Yerushalayim, for after him.
+- Cliffhanger: He whispers the name. It is a name the reader has met in this book.
 - New words: תָּקַע, עַד, מִשְׁתֶּה, מָשַׁח
 - Review words: עֵנָב, רִמּוֹן, סַל, תִּירוֹשׁ, חֲמִשִּׁים, טָהֵר, כִּבֵּד, חָנַן, גָּאוֹן, חָרָה, הֶבֶל, מוּסָר, לוּחַ, קֶרֶשׁ, פֵּאָה, מִדָּה, אוֹת, חָשַׁב, סָפַר, נִפְלָא
 - No code this chapter.
@@ -317,8 +318,8 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **38. Flashback: The North**
-- What happens: Shavuos afternoon, 1967. The old Keeper tells Binyamin about the sixth Key: far north, in the mountains, with "the king who chose". "The Collector knows it too."
-- Cliffhanger: The old Keeper: "One day a boy with the word in his mouth will go there. Not you, Binyamin. A boy."
+- What happens: Shavuos afternoon, 1967. Reb Shmuel Baruch tells Binyamin about the sixth Key: far north, in the mountains, with "the king who chose". "The Collector knows it too."
+- Cliffhanger: Reb Shmuel Baruch: "One day a boy with the word in his mouth will go there. Not you, Binyamin. A boy."
 - New words: מַצָּה, בֵּיצָה
 - Review words: חֲנִית, גָּר, עִנָּה, קָשֶׁה, עֵבֶר, לָן, מַלְכוּת, מֶרְכָּבָה, אֱנוֹשׁ, דֶּבֶר, מָאַס, אֶדֶן, רֵאשִׁית, הֵיטִיב, הֶאֱמִין, חֵן, הוֹדָה, שָׁוְא
 - No code this chapter.
@@ -331,15 +332,15 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - Code: the taps again: 6 = ו.
 
 **40. The King in the North**
-- What happens: Zeidy spreads a map of mountains. The Collector calls: "Three and five are mine." Kivi answers with Tehillim 121:4, "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל". Packing; Tzuriel will come too.
-- Cliffhanger: Under Kivi's pillow: a gold ו.
+- What happens: Zeidy spreads a map of mountains in the north. Kivi copies the words from the Key's shaft into his Notebook. The Collector calls: "Three and five are mine." Kivi answers with Tehillim 121:4, "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל".
+- Cliffhanger: Under Kivi's pillow: a black card with a gold ו.
 - New words: שָׁבַת
 - Review words: תַּפּוּחַ, אֱגוֹז, חֲנִית, גָּר, עִנָּה, תָּקַע, עַד, מִשְׁתֶּה, מָשַׁח, קָצִיר, חָלָב, בְּרָכָה, נִחַם, קָבַר, נֶגַע, שְׁלֹשִׁים, אַחֲרִית
 - No code this chapter.
 
-## Flashback chapters (8 of 40)
+## Flashback chapters
 
-5, 10, 15, 20, 25, 33, 38 are set in June 1967; Binyamin, Yonatan, the old Keeper, the journalist and young Nissim are made up. Real events used, with dates checked:
+5, 10, 15, 20, 25, 33, 38 are set in June 1967 (7 of 40). Binyamin, Yonatan, the journalist and young Nissim are made up; Reb Shmuel Baruch is the made-up Keeper from Book 2. Real events used, with dates checked:
 
 - June 5, 1967: Jordan opens fire on Israeli Yerushalayim in the late morning (about 6,000 shells). The 55th Paratroopers Brigade under Mordechai (Motta) Gur, meant for the Sinai front, is sent to Yerushalayim by bus.
 - Night of June 5-6: the Police School and Ammunition Hill (Givat HaTachmoshet). The fighting starts about 2:30 a.m. and lasts about four hours; 36 Israeli soldiers and 71 Jordanians are killed. (Some sources say 37.) The Rockefeller Museum is taken on June 6.
