@@ -4,11 +4,11 @@ Writer: account 4. Status: outline done, chapters in progress (see BOARD.md).
 
 ## The book in one breath
 
-Pesach in Israel. Kivi is 10. In Rosh HaAyin, the town that began in 1949 as a tent camp for the Jews of Yemen, 91-year-old Saba Saadia guards a five-hundred-year-old sefer that he carried onto a plane from Aden when he was 14. Everyone believes Key 3 is hidden in its leather cover. On the night of bedikas chametz the sefer is stolen. The boys chase it to the port of Yafo and win it back hours before the Seder, but the hiding place is empty: Saba moved the Key long ago and left a trail, and the enemy has read the first clue too. A race across Israel follows, to Ein Gedi and then to the cliffs of Gamla, where the eagles nest. Kivi reaches the Key, then must choose between holding it and holding a friend. He chooses the friend. The Collector wins Key 3.
+Pesach in Israel, right after Book 2. In Rosh HaAyin, the town that began in 1949 as a tent camp for the Jews of Yemen, 91-year-old Saba Saadia guards a five-hundred-year-old sefer that he carried onto a plane from Aden when he was 14. Everyone believes Key 3 is hidden in its leather cover. On the night of bedikas chametz the sefer is stolen. The boys chase it to the port of Yafo and win it back hours before the Seder, but the hiding place is empty: Saba moved the Key long ago and left a trail, and the enemy has read the first clue too. A race across Israel follows, to Ein Gedi and then to the cliffs of Gamla, where the eagles nest. Kivi reaches the Key, then must choose between holding it and holding a friend. He chooses the friend. The Collector wins Key 3.
 
 ## Start and end (fixed by the bible)
 
-- **Start:** one year after Book 2's bar mitzvah in Yerushalayim. Kivi, Noam, Shimmy, Zeidy and Dod Eitan know about the Keepers and the Collector. The Keepers hold Keys 1 and 2. Chapter 1 refers to Book 2 only lightly; details will be matched to `books/book-2/OUTLINE.md` when it is written.
+- **Start (matched to `books/book-2/OUTLINE.md`):** the morning after Book 2 ends. Key 1 (gold, א) and Key 2 (copper, ב) are safe with the Keepers. The tiny paper in Key 2's box said the third Key \"flew away on wings of eagles\". In the night a Yemenite shul in Rosh HaAyin was broken into and a gold ג card left on its floor, so the family changed their tickets: they stay in Israel through Pesach (about ten days away). Kivi's parents and sisters stay with Noam's family in Yerushalayim; Kivi, Shimmy and Zeidy stay in Rosh HaAyin with Yechiel's family, and Noam and Dod Eitan come too. Mr. Thorne was at Ari's bar mitzvah, so the boys know him as a friendly donor.
 - **End:** the Collector has Key 3 (the bible: "The Collector wins this Key"). The boys keep the sefer, gain Yechiel as a friend and Keeper in training, and learn the Keepers' rule: a Key can be won back, a boy cannot. Last page: a black card with a gold ד and the word רַעַם (thunder), leading into Book 4, *Thunder in the Night*. Book 3 does not show Dod Eitan being taken; Book 4 does that.
 
 ## New in this book
@@ -28,7 +28,7 @@ Ben Gurion Airport; Rosh HaAyin (its Yemenite shul and the old camp area are fic
 
 ## The trail of the Key (so every chapter agrees)
 
-1. **1949, Yemen:** Mori Shalom hides Key 3 (small, dark silver, a ג on the handle) under the leather of the back cover of the sefer (Ch 9).
+1. **1949, Yemen:** Mori Shalom hides Key 3 (small, dark silver, a ג on its head, and the word אֵלֶיךָ cut along it: Book 7 needs that word, Devarim 30:14) under the leather of the back cover of the sefer (Ch 9).
 2. **1949, the plane:** Saadia carries the sefer from Aden to Lod (Ch 23, 27, 31).
 3. **1953:** after a man in a white suit kept circling the Rosh HaAyin camp, Saadia, now 18 and a soldier in the Nachal outpost at Ein Gedi, moves the Key to a tin in a small cave above the waterfall, and leaves a note under the leather.
 4. **1979:** Ein Gedi is now a busy nature reserve, so Saadia moves the Key to the vulture cliffs of Gamla (Ch 37), and leaves a second note in the Ein Gedi tin.
@@ -62,15 +62,15 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 
 ## Part 1: The Eagle Is Old (Chapters 1-10)
 
-### 1. Iron Wings
-- **What happens:** Night landing at Ben Gurion. Kivi (10), who hates heights, grips the armrest the whole way down. Zeidy shows him a letter from Rosh HaAyin with one line in it, and a word from the Torah: the Jews of Yemen came home עַל כַּנְפֵי נְשָׁרִים. In the arrivals hall a driver holds a sign that says STERN. He is not their driver.
-- **Cliffhanger:** Dod Eitan arrives, the fake driver melts into the crowd, and Kivi sees his hand: a jagged white scar. The Gray Coat is in Israel, and he got here first.
+### 1. The Card on the Floor
+- **What happens:** The morning after Book 2 ends. Dod Eitan races the boys and Zeidy from Yerushalayim to Rosh HaAyin. Police tape on a small Yemenite shul; the front door smashed; the gold ג card still on the floor. The thief did not get in: the iron door of the heichal held. On the steps sits Saba Saadia, 91, and he will not speak to anyone until Zeidy says the Keeper words. On the drive Zeidy tells the boys what the tiny paper meant: in 1949 the Jews of Yemen flew home עַל כַּנְפֵי נְשָׁרִים.
+- **Cliffhanger:** Across the street, at a bus stop, a very tall man folds his newspaper. On the back of his hand: a jagged white scar. The bus pulls away, and he is gone.
 - **New words (4):** כָּנָף, גָּבֹהַּ, זָקֵן, שָׁלוֹם
 - **Review words:** נֶשֶׁר, מַפְתֵּחַ, סוֹד, אוֹצָר, מַהֵר
-- **Code:** The letter: הַנֶּשֶׁר זָקֵן. מַהֵר! (The eagle is old. Hurry!) Who is the eagle?
+- **Code:** The Keeper greeting: Saba says הַנֶּשֶׁר זָקֵן (the eagle is old) and waits. What does Zeidy answer?
 
 ### 2. The Boy on the Roof
-- **What happens:** Morning in Rosh HaAyin. Yechiel Tzadok, 10, lives on his roof with binoculars and a notebook of birds. He has logged a gray car circling the block for three days. Noam and Shimmy arrive; Yechiel does not trust any of them.
+- **What happens:** Morning in Rosh HaAyin. Yechiel Tzadok, 10, lives on his roof with binoculars and a notebook of birds. He has logged a gray car circling the block for three days. Kivi, Noam and Shimmy are staying with his family until after Pesach, and Yechiel does not trust any of them.
 - **Cliffhanger:** Through the binoculars: the gray car parked behind the old Yemenite shul, empty, and the shul's back door open.
 - **New words (4):** חַיָּה, פֹּה, אֵיפֹה, רָץ
 - **Review words:** צִפּוֹר, עַיִן, גַּג, מָצָא, אוֹיֵב, כָּנָף, גָּבֹהַּ, זָקֵן, שָׁלוֹם
@@ -91,7 +91,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Code:** Words cut into the sefer's wooden box: an old Keeper line, half of it worn away. Which words are missing?
 
 ### 5. The Man with the Peppermints
-- **What happens:** Mr. Julian Thorne, a charming expert from London, comes to photograph the sefer for a museum show. Silver ring with a dark stone, a tin of peppermints for the boys. Saba Saadia says no. Shimmy shows off a tiny tracker he built; Saba quietly tells him to hide it in the sefer's box.
+- **What happens:** Mr. Julian Thorne, the friendly donor from Ari's bar mitzvah, turns up as an expert on old Yemenite sefarim; he wants to photograph the sefer for a museum show. "What a small world!" Silver ring with a dark stone, a tin of peppermints for the boys. Saba Saadia says no. Shimmy shows off a tiny tracker he built; Saba quietly tells him to hide it in the sefer's box.
 - **Cliffhanger:** Mr. Thorne's car drives away. One minute later, the gray car pulls into the very same spot.
 - **New words (4):** מְאֹד, יָפֶה, כָּבֵד, אוּלַי
 - **Review words:** כֶּסֶף, זָהָב, שֵׁם, תִּקְוָה, חָבֵר, חַיָּה, פֹּה, אֵיפֹה, רָץ, מוֹרֶה, תַּלְמִיד, כָּתַב, לָשׁוֹן, חַטָּאת
@@ -119,7 +119,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Code:** Saba's broken words, three of them, in the wrong order. Put them right.
 
 ### 9. FLASHBACK: Under the Leather
-- **What happens:** Yemen, 1949. Mori Shalom shows Saadia the Key: small, dark silver, a ג on its handle. He slits the sefer's leather cover, hides the Key, and covers it again. He commands Saadia to guard it, and Saadia makes a promise, a bris, with his hand on the sefer.
+- **What happens:** Yemen, 1949. Mori Shalom shows Saadia the Key: small, dark silver, a ג on its head and a word cut along it: אֵלֶיךָ (to you). He slits the sefer's leather cover, hides the Key, and covers it again. He commands Saadia to guard it, and Saadia makes a promise, a bris, with his hand on the sefer.
 - **Cliffhanger:** A shadow slides away from the window. Someone saw.
 - **New words (4):** צִוָּה, עוֹר, כִּסָּה, בְּרִית
 - **Review words:** חַיָּה, פֹּה, אֵיפֹה, רָץ, חַם, לְאַט, סָבִיב, תַּחַת, חַי, עוֹד, אָנֹכִי, הִגִּיד
@@ -303,7 +303,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Code:** none
 
 ### 34. The Nest
-- **What happens:** Yechiel calls down how to keep still and not frighten the bird, and not to touch the nest: it is not ours. Behind an old empty nest, in a crack: a small tin box, fine work, wrapped in leather. Inside, the Key with the ג.
+- **What happens:** Yechiel calls down how to keep still and not frighten the bird, and not to touch the nest: it is not ours. Behind an old empty nest, in a crack: a small tin box, fine work, wrapped in leather. Inside, the Key with the ג, and the word אֵלֶיךָ cut along it. Kivi reads it twice so he will never forget it.
 - **Cliffhanger:** The rope jerks. Someone above is pulling Kivi up, fast.
 - **New words (3):** כֶּבֶשׂ, מְלָאכָה, לְמַעַן
 - **Review words:** מוֹרֶה, תַּלְמִיד, כָּתַב, לָשׁוֹן, חַטָּאת, חָזָק, זְרוֹעַ, הִצִּיל, אָז, בָּרָק, בָּרָד, תְּמוֹל, הִשְׁתַּחֲוָה, גֵּר, עִבְרִית, כַּאֲשֶׁר, נָא, אֲבָל, בַּד, חָיָה
