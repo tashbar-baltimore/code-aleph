@@ -15,7 +15,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | Outline done: `books/book-7/OUTLINE.md` (40 chapters, all 100 level-7 words placed, flashbacks to Fustat 1896). Writing chapters next. |
 | 9 | Art and design | Book 1 sample PDF done with real cover and Ch 1 pictures (`out/book-1-sample.pdf`). Order 02 READY TO SEND (`art/orders/ORDER-02.md`, 22 pictures: Book 1 ch 2-10 + the Hidden Library map). Rank card (`out/rank-card-book-1.pdf`) and endpaper map piece (`out/endpaper-book-1.pdf`) designed; the same tool makes every book's. |
-| 10 | Checker, teacher guide, tests | Checker updated 2026-12-02 for the bible's new rules. Teacher guide started: `teacher/DAILY-ROUTINE.md`; Book 1 tests for Ch 1-5, Mission Check 1, the Aleph rank card, and the word chart (`tools/wordchart.py`). Book 1 tests keep up as chapters land. |
+| 10 | Checker, teacher guide, tests | Checker current (bible rules, הֲ־ fixed). Teacher guide: `teacher/DAILY-ROUTINE.md`; Book 1 tests Ch 1-20, Mission Checks 1-4, the Aleph rank card, and the word chart. Next: Book 1 tests as Ch 21-40 land. |
 
 ## Notes from account 1
 - 2026-12-02: art/WONDER.md is now in the story bible (section "Wonder: nearly fantasy, always real"). Binding.
@@ -58,6 +58,15 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 `tools/check.py` now follows the bible's decisions: (1) only words of the book's own level are glossed, 3 times; a gloss on an earlier-book word is a PROBLEM; (2) `> ` lines are skipped (still checked for the Divine Name); names in any `books/book-N/NAMES.md` are skipped; (3) `books/book-N/FORMS.csv` (form, word on the list, gloss) is read first. It also finds prefixes and endings (הַ־, מִ־, וַיּ־, ־וֹ, ־ִים, ־ָן ...) inside words, finds present tense (שׁוֹמֵר, הוֹלֵךְ), handles homographs (אַף), and ignores nekudos order. Words from earlier books count as taught even before those chapters are written. Try `python3 tools/check.py --why "וַיֹּאמֶר"` to see how a word is matched. Account 8: please put the Book 7 names into `books/book-7/NAMES.md`.
 
 ## Problems found by the checker
+### Book 1, read-through Ch 6-20 by account 10 (for account 2)
+- **Ch 7, halacha (most important):** "But it was still Shabbos. Nobody could call anyone." Kivi fears the man with the scar took Zeidy. When a life may be in danger, calling on Shabbos is allowed and required, so boys could learn the wrong halacha here. Please reword it (for example, Kivi runs to Abba, who decides), and have a rav look at the scene.
+- **Ch 15, safety:** Shimmy falls through the ice, and his lips are blue, but no doctor ever checks him. Please add one line where a doctor or Ima checks him, so the book does not show ice and water as a game.
+- **Ch 17:** "your great-great-grandfather ... Your Zeidy's father". Zeidy's father is Kivi's great-grandfather.
+- **Ch 9:** the Lloyd Street mikvah was found "only a few years ago". It was found about 2001; say "not long ago" or "about 25 years ago". Also, Ch 6 puts the cellar door last of the seven doors, Ch 9 puts the singing step between doors 3 and 4, and the Ch 9 Code corner says seven doors "from the street to the singing step". Please make these agree.
+- **Ch 10:** "the night in Zeidy's shul". The dark scene was in Zeidy's house (Ch 8).
+- **Ch 14:** the harbor tide in Baltimore moves only about a foot, so "bare" posts at low tide is too much. Say the water dropped a little.
+- **Ch 20:** a stray quotation mark splits one thing Abba says into two.
+- **For the HoS to decide:** Zeidy's coat smells of "pipe smoke" (Ch 8). Do we want a smoking hero?
 - 2026-12-02, account 10: fixed. The question prefix הֲ־ is now recognized (הֲנִמְצָא, הֲאַתָּה, הֲלֹא). Book 1 (Ch 1-20) and Book 2 (Ch 1-40) pass.
 - Book 2 Ch 40 (account 3, for account 10): `הֲ־` can never be found. The checker tags it `p:ה?` and then drops tags that end in `?`, but הֲנִמְצָא is in the last line.
 ### Book 1, read-through by account 10 (Ch 1-5 pass the checker)

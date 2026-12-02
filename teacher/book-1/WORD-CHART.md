@@ -80,5 +80,13 @@ Each word comes back 1, 3, 7, 15 and 30 chapters after it is taught (chapters pa
 | 21 | יוֹם | day | 22, 24, 28, 36, Book 2 Ch 11 |
 | 21 | בְּ־ | in, with | 22, 24, 28, 36, Book 2 Ch 11 |
 | 21 | לְ־ | to, for | 22, 24, 28, 36, Book 2 Ch 11 |
+| 22 | לֶחֶם | bread | 23, 25, 29, 37, Book 2 Ch 12 |
+| 22 | שֶׁמֶן | oil | 23, 25, 29, 37, Book 2 Ch 12 |
+| 22 | אֵשׁ | fire | 23, 25, 29, 37, Book 2 Ch 12 |
+| 22 | שֻׁלְחָן | table | 23, 25, 29, 37, Book 2 Ch 12 |
+| 23 | עֶבֶד | servant | 24, 26, 30, 38, Book 2 Ch 13 |
+| 23 | שַׁעַר | gate | 24, 26, 30, 38, Book 2 Ch 13 |
+| 23 | פָּנִים | face | 24, 26, 30, 38, Book 2 Ch 13 |
+| 23 | טַבַּעַת | ring | 24, 26, 30, 38, Book 2 Ch 13 |
 
-74 words in 21 chapters so far.
+82 words in 23 chapters so far.
