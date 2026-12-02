@@ -34,6 +34,8 @@
 
 **Wonder (HoS, 2026-12-02; art/WONDER.md):** one real wonder per chapter, each explained within 5 chapters. No magic. Book 2's big ones: the giant quarry under the Old City, a cistern with a boat, a whispering passage, bats at dusk, a flash flood, a hand-cut water tunnel; and Keeper-work: Keys that ring a note, letters in glow paint, writing that shows on breath or over heat, a stone door on a pivot, a counterweight step, a shadow message.
 
+**The pull (bible, binding):** the Keeper knock (two quick taps, a pause, one tap) opens Yosef Chai's door (Ch 5); his window lamp burns day and night, the sign of a Keeper house (Ch 6); a tiny ש scratched low on a stone marks the Keepers' safe niche under the Hurva (Ch 10) and the safe ledge by the spring (Ch 29). The oath is אֲנִי שׁוֹמֵר. הַסּוֹד בְּלִבִּי. Key 2's bit has the tiny word קָרוֹב cut into it (Kivi sees it in Ch 39 and thinks it is decoration; never called plain). At the end Kivi earns the rank ב (Ch 39). Zeidy's 1948 (cross-book mystery 4): Book 2 tells how he got the cane and why he left the Quarter without the Key; the rest waits for Book 5. The boys never lie to or sneak behind their parents: every night trip is with Dod Eitan or Zeidy and with Abba's permission (Ch 10, 13, 26), and in Ch 28 the flood cuts Dod Eitan off from the boys; he does not leave them.
+
 **Holy places:** the boys go through the Western Wall tunnels and old cisterns. They never go under or onto Har HaBayis. Zeidy draws that line in Chapter 27.
 
 ---
@@ -261,7 +263,7 @@ Deep along the ancient stones, the boys stop and daven. Zeidy tells them of the 
 - **Wonder:** A roar from far down the dry tunnel: a flash flood. Rain on the roofs of the Old City drains into the old channels all at once.
 
 ### 28. Water Rising
-Knee-deep, then waist-deep, in a narrow old water channel (like the one dug under King Chizkiyahu). Dod Eitan takes Zeidy back; the boys must go on or lose the Key forever.
+Knee-deep, then waist-deep, in a narrow old water channel (like the one dug under King Chizkiyahu). The guard takes Zeidy back up. A rush of water cuts Dod Eitan off behind a fallen grate; he shouts to them to keep to the high ledge and go on to the spring, where he will reach them by the other way.
 - **Cliffhanger:** Yair is swept around a bend into the dark.
 - **New:** מָוֶת, מֵת, נָשִׂיא, אָדוֹן
 - **Review:** אַף, ־ָהּ, וַיּ־, רֵיחַ, קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, אִשָּׁה, בַּת, אָחוֹת, קָרָא, נִסָּה, הִנְחָה, שְׁמֹנָה, תָּוֶךְ
