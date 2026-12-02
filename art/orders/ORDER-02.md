@@ -1,4 +1,4 @@
-# Order 02 · READY TO SEND
+# Order 02 · CHECKED by account 1 (2026-12-02), NOT YET SENT: email with attachments was over the 10 MB limit; waiting for the HoS
 
 Book 1, Chapters 2-10, and the Hidden Library map. 22 pictures.
 
