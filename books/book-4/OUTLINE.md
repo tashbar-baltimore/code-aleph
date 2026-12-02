@@ -25,7 +25,7 @@ Women in the story (Elisha's mother, Noam's mother on the phone, women among the
 
 ## How the codes work (the spine of the book)
 
-1. **Rashi script.** Shaul wrote in Rashi script. Kivi learns the letters a few at a time (see the letter plan below), and so does the boy reading. In the chapter files, a line set in Rashi script is written as a quote that starts with `[rashi]`, like this: `> [rashi] בְּנִי`. The designer sets those lines in a Rashi font. Until chapter 30 the Rashi lines carry nekudos; from chapter 31 they do not ("a Keeper reads without dots"), and the square-letter reading follows with nekudos.
+1. **Rashi script.** Shaul wrote in Rashi script. Kivi learns the letters a few at a time (see the letter plan below), and so does the boy reading. In the chapter files, a line set in Rashi script is written as a quote that starts with `[rashi]`, like this: `> [rashi] בְּנִי`. The designer sets those lines in a Rashi font. In the file every Rashi line carries nekudos (the checker needs them). From chapter 31 the designer may print Rashi lines without nekudos ("a Keeper reads without dots"); the square-letter reading after each one always keeps them.
 2. **Dots.** Shaul put a tiny dot over some letters on the blank pages at the back of the Chumash. Only dotted letters count. (Chapter 4.)
 3. **Pinholes.** The number of the stone is not written at all: it is pricked with a pin under letters in Parshas Chukas, and shows only when a page is held up to the light. The Gray Coat had the Chumash for days and never saw it. (Chapters 19-20.)
 4. **The word.** The iron box has four letter wheels. Shaul gave Benny the word in 1976, during the raid; Benny believes he lost it. He never did: he named his boat with it. (Chapter 29: תִּקְוָה.) The reader can solve it from the flashback riddle in chapter 18 before Kivi does.
@@ -59,7 +59,7 @@ The message, once fully read (pages + dots + pinholes):
 - Each new word is glossed "(meaning)" its first 3 times in the book. Words from Books 1-3 are not glossed; they come back often in the Hebrew speech.
 - Comebacks: each word returns 1, 3, 7, 15 and 30 chapters after it is taught (listed below as review words). Words taught after chapter 25 finish their later comebacks in Book 5.
 - Chapters 1-5 also bring back the key words of Books 1-3: מַפְתֵּחַ, סוֹד, אוֹצָר, סֵפֶר, מִכְתָּב, כָּתַב, אוֹיֵב, הִצִּיל, שָׁמַר, יָם, אֳנִיָּה, לַיְלָה, חֹשֶׁךְ, אוֹר, רַעַם, בָּרָק, נֶשֶׁר.
-- How much Hebrew: about half. Narration is mostly English; speech among the boys (Noam and Elisha speak Hebrew; Kivi now answers in Hebrew; Shimmy mixes) and every Keeper message are Hebrew. Verbs appear in natural forms (past, present, command, future) of list words only.
+- How much Hebrew: rising through the book to about half. Book 3 ends with short phrases, so Book 4 climbs: Part 1 about 10-15% of the words, Part 2 about 20-25%, Part 3 about 30-35%, Part 4 about 40-50%. Narration is mostly English; speech among the boys (Noam and Elisha speak Hebrew; Kivi now answers in Hebrew; Shimmy mixes) and every Keeper message are Hebrew. Verbs appear in natural forms (past, present, command, future) of list words only.
 - Rashi-script lines and pesukim are Hebrew too. Pesukim are quoted exactly from Tanach, never changed, and none contains the Divine Name. Words in a pasuk that are not in the list get a gloss the first time.
 
 ## Pesukim used (quoted exactly)
@@ -73,6 +73,60 @@ The message, once fully read (pages + dots + pinholes):
 - Tehillim 107:29: יָקֵם סְעָרָה לִדְמָמָה וַיֶּחֱשׁוּ גַּלֵּיהֶם (ch 38)
 - Yirmiyahu 31:16-17 (parts): וְשָׁבוּ מֵאֶרֶץ אוֹיֵב ... וְשָׁבוּ בָנִים לִגְבוּלָם (ch 33, 37)
 - Yeshayahu 43:2 (start): כִּי תַעֲבֹר בַּמַּיִם אִתְּךָ אָנִי (ch 11)
+
+
+## Wonders (HoS direction, art/WONDER.md)
+
+One wonder per chapter, all real, each explained truthfully within 5 chapters. No magic.
+
+| Ch | Wonder | Explained |
+| --- | --- | --- |
+| 1 | The breaking waves glow blue in the storm. | Ch 4: Elisha: tiny living creatures in the summer sea give off light when the water is shaken (bioluminescent plankton). |
+| 2 | Dod Eitan's pages are dry inside the soaked net: water runs off them like off a feather. | Ch 5: Shaul rubbed the back pages with candle wax (real waterproofing). |
+| 3 | Shaul's fountain pen has a needle hidden in its cap. | Ch 13 and 19: the pen pricks the pinholes. |
+| 4 | Rashi script: a whole secret alphabet hiding in plain sight on every page of every Chumash. | Same chapter: the letters printers used for Rashi's commentary, 500 years ago. |
+| 5 | A white cliff where "the sea breathes". | Ch 10: waves push air through the grottoes with a boom and a hiss. |
+| 6 | Dod Eitan hides a map inside a "proof of life" video. | Same chapter. |
+| 7 | Noam's kayak leaves a glowing blue trail: the guards can see him. | Ch 4 (plankton). |
+| 8 | Entebbe lies on Lake Victoria, the lake the Nile flows out of. | Same chapter (real geography). |
+| 9 | The old Achziv light (made up) flashes a strange pattern. | Ch 12: it is a Keeper code; Shaul kept that light for years. |
+| 10 | The Rosh HaNikra grottoes: green-blue water inside white rock; a railway that runs into a cliff. | Same chapter and ch 24 (real places). |
+| 11 | Swimming through a rock channel in the dark, the sea lights up around their arms. | Ch 4. |
+| 12 | The lighthouse pattern is Rashi letters in light. | Same chapter. |
+| 13 | Benny watches his father prick tiny holes with the pen needle. | Ch 19-20. |
+| 14 | Key 3 in the glass case: its ג glows faint green in the dark. | Ch 30: Keeper Keys carry glow paint on the letter (real). |
+| 15 | Elisha's silver whistle: the dog hears it, the boys do not. | Ch 17: a dog whistle is too high for people's ears (real). |
+| 16 | Key 3 rings a thin note when the case is bumped. | Ch 30: each Key rings its own note, like a tuning fork. |
+| 17 | The whistle turns the dog. | Ch 15. |
+| 18 | Before Shabbos, Shaul writes on the inside cover with orange juice: "words that sleep". | Ch 27: juice writing turns brown over a candle (real). |
+| 19 | Points of light in a page held to the lamp. | Ch 20. |
+| 20 | The pinholes spell a message. | Same chapter. |
+| 21 | The lighthouse flashes the Collector's deadline: the Gray Coat has learned the code. | Ch 12. |
+| 22 | Amos builds the ship in the sand, rope for rope, as the soldiers of 1976 rehearsed on a model. | Same chapter (real history). |
+| 23 | In 1976, Shabbos in a hall full of hostages; Shaul makes Kiddush on bread. | Same chapter. |
+| 24 | The sealed railway tunnel: rails, an echo that answers four times, bats. | Same chapter. |
+| 25 | The iron box will not break: speak to the rock. | Ch 29. |
+| 26 | The box lies on the deck of an old sunken ship; fish live in its windows. | Same chapter. |
+| 27 | Over a candle, brown Rashi letters appear on the inside cover. | Same chapter (ch 18). |
+| 28 | In 1976, the planes land in the dark with their lights off. | Same chapter (real). |
+| 29 | Benny wrote the word on everything he owned, without knowing. | Same chapter. |
+| 30 | Key 4: its ד glows green in the dark and it rings a note. | Ch 39: struck together, Keys 1 and 4 ring in harmony. |
+| 31 | Amos teaches them to see in the dark: look beside a thing, not at it (real night vision). | Ch 36. |
+| 32 | Lightning so close they hear it crackle before the thunder. | Same chapter. |
+| 33 | In 1976, flying home in the dark over the Red Sea. | Same chapter. |
+| 34 | Kivi's flashlight signal through a porthole. | Ch 1. |
+| 35 | Shimmy's drone shorts the deck lights. | Ch 31. |
+| 36 | A lightning flash blinds the Gray Coat; Kivi had shut his eyes. | Ch 31. |
+| 37 | In 1976, the singing crowd at the airport. | Same chapter. |
+| 38 | The storm drops to a whisper, as the pasuk says. | Same chapter. |
+| 39 | Keys 1 and 4 ring together; the hidden page under the lining. | Same chapter. |
+| 40 | The sea glows again, calm now, as they say the bracha on seeing the sea. | Ch 4. |
+
+## The Collector's hints in Book 4 (bible: Mr. Thorne)
+
+- Ch 2: on the call, a small hard *tap, tap* on a table, like a heavy ring.
+- Ch 16: in the villa, the smell of old leather and peppermint. Kivi thinks it is the Gray Coat's.
+- Ch 40: at the seudas hodaah, a silver-haired English visitor, "a friend of the Jewish people", gives Saba Benny a gift for the Nahariya museum. He arrives the morning after Key 4 is found. Kivi notices only that he never takes off his gloves, and forgets it.
 
 ## Timeline
 

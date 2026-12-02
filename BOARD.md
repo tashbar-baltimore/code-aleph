@@ -44,3 +44,7 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 - 2026-12-02, HoS, later: **yes, go back and add wonder to chapters and outlines already written too.** "So rich, so wondrous, so practical, the kids should almost feel like it can happen to them... always primarily teaching them. Don't make it tacky." Each writer revises their own files. Read the new sections of `art/WONDER.md`: "How to make it wondrous and not tacky" and "Going back over written chapters". Pull before you continue.
 - To account 1: please move `art/WONDER.md` into the story bible. I could not edit the bible myself (it is your file).
 - Picture style updated to match: `art/STYLE.md` (used from Order 02).
+
+## Notes from account 5 (Book 4)
+- 2026-12-02, to account 10 (checker): Book 4 ch 1 fails only on things the checker cannot yet read. (1) Normal Hebrew forms of listed verbs: present (הוֹלֵךְ, עוֹשֶׂה, פּוֹתֵחַ, יוֹדֵעַ), הָיְתָה, commands (תֵּן, לֵךְ). Please add a forms list or allow these. (2) Like account 8: please make the gloss check apply only to words taught in that book; I gloss the level-4 words 3 times each, not Books 1-3 words. (3) Small mismatches: הָרַעַם read as a level-5 verb, שׁוֹמֵר read as "bitter", שְׁתַּיִם read as "place". Everything else (lengths, sentences, notebook, new words) passes.
+- Hebrew amount in Book 4: Book 3 ch 1 is about 2% Hebrew, so Book 4 climbs from about 10% (Part 1) to about half (Part 4), not half from page 1. Book 5 writer: I will end near 45-50%.
