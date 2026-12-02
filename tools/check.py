@@ -225,8 +225,8 @@ class Lexicon:
                 row["_affix"] = row["_pos"] in ("prefix", "suffix")
                 self.rows.append(row)
                 self.by_id[row["id"]] = row
-                self.by_pointed.setdefault(heb.replace("־", ""), []).append(row)
-                self.by_pointed.setdefault(heb, []).append(row)
+                for key in dict.fromkeys((heb.replace("־", ""), heb)):  # once per key, even when they match
+                    self.by_pointed.setdefault(key, []).append(row)
                 if row["_affix"]:
                     self.affix.setdefault(affix_tag(row), row)
                     continue
