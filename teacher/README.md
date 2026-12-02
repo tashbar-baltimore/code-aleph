@@ -6,4 +6,4 @@
 - `book-N/RANK-CARD.md`: the Keeper rank card, earned at the final Mission Check of each book.
 - `book-N/WORD-CHART.md`: every word in the book, its chapter and its meaning, and when it comes back. Made by `python3 tools/wordchart.py N`.
 
-Book 1 is the pilot (Mrs. Tendler's class, from 2026-12-15). Its tests are added as its chapters are written.
+Book 1 is the pilot (Mrs. Tendler's class, from 2026-12-15). All 40 chapter tests, Mission Checks 1-8 and the final Mission Check (`mission-check-final.md`, earns the Aleph rank card) are written.

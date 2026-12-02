@@ -88,5 +88,73 @@ Each word comes back 1, 3, 7, 15 and 30 chapters after it is taught (chapters pa
 | 23 | שַׁעַר | gate | 24, 26, 30, 38, Book 2 Ch 13 |
 | 23 | פָּנִים | face | 24, 26, 30, 38, Book 2 Ch 13 |
 | 23 | טַבַּעַת | ring | 24, 26, 30, 38, Book 2 Ch 13 |
+| 24 | רֶכֶב | chariots | 25, 27, 31, 39, Book 2 Ch 14 |
+| 24 | צוּר | rock | 25, 27, 31, 39, Book 2 Ch 14 |
+| 24 | מְעָרָה | cave | 25, 27, 31, 39, Book 2 Ch 14 |
+| 24 | אֶרֶץ | land, earth | 25, 27, 31, 39, Book 2 Ch 14 |
+| 25 | יִשְׂרָאֵל | Israel | 26, 28, 32, 40, Book 2 Ch 15 |
+| 25 | בְּאֵר | well | 26, 28, 32, 40, Book 2 Ch 15 |
+| 25 | מָטָר | rain | 26, 28, 32, 40, Book 2 Ch 15 |
+| 25 | עָנָן | cloud | 26, 28, 32, 40, Book 2 Ch 15 |
+| 26 | הַ־ | the | 27, 29, 33, Book 2 Ch 1, Book 2 Ch 16 |
+| 26 | זֶה | this (m) | 27, 29, 33, Book 2 Ch 1, Book 2 Ch 16 |
+| 26 | ־ִי | my, me | 27, 29, 33, Book 2 Ch 1, Book 2 Ch 16 |
+| 26 | רָאָה | see | 27, 29, 33, Book 2 Ch 1, Book 2 Ch 16 |
+| 27 | יָרֵחַ | moon | 28, 30, 34, Book 2 Ch 2, Book 2 Ch 17 |
+| 27 | כּוֹכָב | star | 28, 30, 34, Book 2 Ch 2, Book 2 Ch 17 |
+| 27 | יוֹנָה | dove | 28, 30, 34, Book 2 Ch 2, Book 2 Ch 17 |
+| 27 | צִפּוֹר | bird | 28, 30, 34, Book 2 Ch 2, Book 2 Ch 17 |
+| 28 | נָתַן | give | 29, 31, 35, Book 2 Ch 3, Book 2 Ch 18 |
+| 28 | לָקַח | take | 29, 31, 35, Book 2 Ch 3, Book 2 Ch 18 |
+| 28 | כֶּסֶף | silver, money | 29, 31, 35, Book 2 Ch 3, Book 2 Ch 18 |
+| 28 | זָהָב | gold | 29, 31, 35, Book 2 Ch 3, Book 2 Ch 18 |
+| 29 | חֶרֶב | sword | 30, 32, 36, Book 2 Ch 4, Book 2 Ch 19 |
+| 29 | מָגֵן | shield | 30, 32, 36, Book 2 Ch 4, Book 2 Ch 19 |
+| 29 | עֲטָרָה | crown | 30, 32, 36, Book 2 Ch 4, Book 2 Ch 19 |
+| 29 | מֶלֶךְ | king | 30, 32, 36, Book 2 Ch 4, Book 2 Ch 19 |
+| 30 | יָשַׁב | sit; live | 31, 33, 37, Book 2 Ch 5, Book 2 Ch 20 |
+| 30 | אָכַל | eat | 31, 33, 37, Book 2 Ch 5, Book 2 Ch 20 |
+| 30 | כּוֹס | cup | 31, 33, 37, Book 2 Ch 5, Book 2 Ch 20 |
+| 30 | בָּא | come | 31, 33, 37, Book 2 Ch 5, Book 2 Ch 20 |
+| 31 | כֶּלֶב | dog | 32, 34, 38, Book 2 Ch 6, Book 2 Ch 21 |
+| 31 | זְאֵב | wolf | 32, 34, 38, Book 2 Ch 6, Book 2 Ch 21 |
+| 31 | דֹּב | bear | 32, 34, 38, Book 2 Ch 6, Book 2 Ch 21 |
+| 31 | נָחָשׁ | snake | 32, 34, 38, Book 2 Ch 6, Book 2 Ch 21 |
+| 32 | חֹדֶשׁ | month; new moon | 33, 35, 39, Book 2 Ch 7, Book 2 Ch 22 |
+| 32 | שָׁנָה | year | 33, 35, 39, Book 2 Ch 7, Book 2 Ch 22 |
+| 32 | מִדְבָּר | desert | 33, 35, 39, Book 2 Ch 7, Book 2 Ch 22 |
+| 32 | שָׂדֶה | field | 33, 35, 39, Book 2 Ch 7, Book 2 Ch 22 |
+| 33 | כֹּהֵן | kohen (priest) | 34, 36, 40, Book 2 Ch 8, Book 2 Ch 23 |
+| 33 | תּוֹרָה | Torah, teaching | 34, 36, 40, Book 2 Ch 8, Book 2 Ch 23 |
+| 33 | אָרוֹן | ark, chest | 34, 36, 40, Book 2 Ch 8, Book 2 Ch 23 |
+| 33 | עֵץ | tree, wood | 34, 36, 40, Book 2 Ch 8, Book 2 Ch 23 |
+| 34 | מִלְחָמָה | war, battle | 35, 37, Book 2 Ch 1, Book 2 Ch 9, Book 2 Ch 24 |
+| 34 | קִיר | wall | 35, 37, Book 2 Ch 1, Book 2 Ch 9, Book 2 Ch 24 |
+| 34 | קֶשֶׁת | bow; rainbow | 35, 37, Book 2 Ch 1, Book 2 Ch 9, Book 2 Ch 24 |
+| 34 | חֵץ | arrow | 35, 37, Book 2 Ch 1, Book 2 Ch 9, Book 2 Ch 24 |
+| 35 | מַטֶּה | staff; tribe | 36, 38, Book 2 Ch 2, Book 2 Ch 10, Book 2 Ch 25 |
+| 35 | אַרְיֵה | lion | 36, 38, Book 2 Ch 2, Book 2 Ch 10, Book 2 Ch 25 |
+| 35 | עַם | people, nation | 36, 38, Book 2 Ch 2, Book 2 Ch 10, Book 2 Ch 25 |
+| 35 | הַר | mountain | 36, 38, Book 2 Ch 2, Book 2 Ch 10, Book 2 Ch 25 |
+| 36 | נֶשֶׁר | eagle | 37, 39, Book 2 Ch 3, Book 2 Ch 11, Book 2 Ch 26 |
+| 36 | סוּס | horse | 37, 39, Book 2 Ch 3, Book 2 Ch 11, Book 2 Ch 26 |
+| 36 | גָּמָל | camel | 37, 39, Book 2 Ch 3, Book 2 Ch 11, Book 2 Ch 26 |
+| 36 | חֲמוֹר | donkey | 37, 39, Book 2 Ch 3, Book 2 Ch 11, Book 2 Ch 26 |
+| 37 | חוֹמָה | wall (of city) | 38, 40, Book 2 Ch 4, Book 2 Ch 12, Book 2 Ch 27 |
+| 37 | כְּלִי | vessel, tool | 38, 40, Book 2 Ch 4, Book 2 Ch 12, Book 2 Ch 27 |
+| 37 | אֹהֶל | tent | 38, 40, Book 2 Ch 4, Book 2 Ch 12, Book 2 Ch 27 |
+| 37 | מָלַךְ | be king, rule | 38, 40, Book 2 Ch 4, Book 2 Ch 12, Book 2 Ch 27 |
+| 38 | שָׁמַיִם | sky, heaven | 39, Book 2 Ch 1, Book 2 Ch 5, Book 2 Ch 13, Book 2 Ch 28 |
+| 38 | נָהָר | river | 39, Book 2 Ch 1, Book 2 Ch 5, Book 2 Ch 13, Book 2 Ch 28 |
+| 38 | דָּם | blood | 39, Book 2 Ch 1, Book 2 Ch 5, Book 2 Ch 13, Book 2 Ch 28 |
+| 38 | גַּן | garden | 39, Book 2 Ch 1, Book 2 Ch 5, Book 2 Ch 13, Book 2 Ch 28 |
+| 39 | נָבִיא | prophet | 40, Book 2 Ch 2, Book 2 Ch 6, Book 2 Ch 14, Book 2 Ch 29 |
+| 39 | מִזְבֵּחַ | altar | 40, Book 2 Ch 2, Book 2 Ch 6, Book 2 Ch 14, Book 2 Ch 29 |
+| 39 | צֹאן | sheep, flock | 40, Book 2 Ch 2, Book 2 Ch 6, Book 2 Ch 14, Book 2 Ch 29 |
+| 39 | בָּקָר | cattle | 40, Book 2 Ch 2, Book 2 Ch 6, Book 2 Ch 14, Book 2 Ch 29 |
+| 40 | יַיִן | wine | Book 2 Ch 1, Book 2 Ch 3, Book 2 Ch 7, Book 2 Ch 15, Book 2 Ch 30 |
+| 40 | בָּשָׂר | meat, flesh | Book 2 Ch 1, Book 2 Ch 3, Book 2 Ch 7, Book 2 Ch 15, Book 2 Ch 30 |
+| 40 | פְּרִי | fruit | Book 2 Ch 1, Book 2 Ch 3, Book 2 Ch 7, Book 2 Ch 15, Book 2 Ch 30 |
+| 40 | אֵם | mother | Book 2 Ch 1, Book 2 Ch 3, Book 2 Ch 7, Book 2 Ch 15, Book 2 Ch 30 |
 
-82 words in 23 chapters so far.
+150 words in 40 chapters so far.

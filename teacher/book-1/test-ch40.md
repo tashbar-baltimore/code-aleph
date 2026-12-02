@@ -1,0 +1,25 @@
+# Book 1, Chapter 40: Next Stop, Yerushalayim. Test
+
+Name: ______________________
+
+Warm-up words: נָבִיא, מִזְבֵּחַ, צֹאן, בָּקָר, חוֹמָה, כְּלִי, אֹהֶל, מָלַךְ, כֹּהֵן, תּוֹרָה, אָרוֹן, עֵץ, יִשְׂרָאֵל, בְּאֵר, מָטָר, עָנָן, עַיִן, יָד, אֹזֶן, לֵב
+
+1. What did Zeidy sew inside Kivi's red scarf? Why did he hide them there?
+   ______________________________________________
+
+2. What did Kivi find under his pillow? What did Zeidy say when he saw it?
+   ______________________________________________
+
+3. What does this word mean?  אֵם = ______________
+
+4. Circle the Hebrew word for **fruit**:    פֶּה    ·    פְּרִי    ·    פָּנִים
+
+5. Picture: *a big platter of roast meat.* Circle the word for it:    בָּקָר    ·    בַּיִת    ·    בָּשָׂר
+
+---
+**Answer key**
+1. The half map and the gold key. "Nobody looks twice at a boy's scarf." (Reb Shmuel taught him that.)
+2. A black card with a gold ב that glowed green in the dark. Zeidy said, "That card is not from the Keepers."
+3. mother
+4. פְּרִי  (careful: פֶּה is "mouth," פָּנִים is "face")
+5. בָּשָׂר  (careful: בָּקָר is "cattle," the live animals)

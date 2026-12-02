@@ -16,9 +16,9 @@ Given after the final Mission Check of Book 1 (after Chapter 40). Account 9 lays
 
 > This Keeper has learned the 150 words of the First Key and passed the Mission Check of Book 1.
 >
-> הַסּוֹד בַּלֵּב
+> הַסּוֹד בְּלִבִּי
 >
-> *The secret is in the heart.*
+> *Ani shomer. The secret is in my heart.*
 >
 > The Keeper knock: tap-tap, pause, tap.
 >
@@ -26,4 +26,4 @@ Given after the final Mission Check of Book 1 (after Chapter 40). Account 9 lays
 >
 > Next rank: ב
 
-Note: the oath line follows the Book 1 outline (Chapter 39). If the chapter as written uses a different line, the card copies the chapter.
+Note: the oath line copies Book 1, Chapter 39 as written (Kivi writes הַסּוֹד בְּלִבִּי; "Ani shomer" is in English letters because שׁוֹמֵר is a Book 2 word).
