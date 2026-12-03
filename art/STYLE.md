@@ -18,6 +18,16 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 - **Mr. Julian Thorne** (the museum's donor; new, no reference yet): tall, about 60, neat short silver beard, silver hair, warm smile, camel-colored wool coat, gray silk scarf, brown leather gloves. Looks kind and rich. Never show a ring on him.
 - **Mr. Pike** (museum guard; new): heavy-set man, short dark beard, gray guard's uniform with no badge text, a black ring on his hand.
 - **Rebbe** (Kivi's teacher; new): man in his 50s, black beard with gray in it, black hat, glasses, dark suit.
+- **Dod Eitan** (Noam's father, from Book 2; new): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
+- **Yair** (Book 2's new friend, 10; new): small and quick, olive skin, big black kippah, sandals, a coil of rope on his shoulder, white tzitzis strings.
+- **Yosef Chai** (very old, Jewish Quarter; new): small and bent, bright black eyes, white beard, Sephardi turban-style hat, a plain wooden walking stick.
+- **Young Mordechai** (Zeidy at 11, 1948; new): thin boy, brown hair, flat cap over a kippah, short pants, scraped knees, white tzitzis strings.
+- **Young Yosef Chai** (12, 1948; new): black curls under a kippah, big grin, bare feet, white tzitzis strings.
+- **Reb Shmuel** (bookbinder, 1948; new): long gray beard, glasses on a string, black kippah, leather apron, and the same carved honey-brown cane as Zeidy's.
+- **Yechiel** (Book 3's new friend, 10; new): slim, dark skin, black curly peyos down to his jaw, large white knitted kippah, binoculars around his neck, sand-colored shirt, white tzitzis strings.
+- **Saba Saadia** (91, Yemenite; new): very thin, long white beard and peyos, white Yemenite turban-style head covering, dark striped robe, a carved walking stick.
+- **Elisha** (Book 4's new friend, 11; new): thin, sunburned, short black hair, black knitted kippah clipped tight, silver whistle on a cord, blue swim shirt, white tzitzis strings.
+- **Saba Benny** (62, fisherman of Nahariya; new): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
 - **The Collector** (before Book 6): only a shadow, never a face.
 
 The boys age one year per book: Book N, Kivi is 7 + N.

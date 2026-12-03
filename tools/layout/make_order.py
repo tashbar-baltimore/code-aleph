@@ -43,11 +43,12 @@ for i, p in enumerate(spec['pictures'], 1):
     out.append(f"### {i}. {p['file']} ({p['shape']}, {p['where']})\n")
     if not refs:
         refs = ['ca-b1-ch1-dark-shul']  # style reference when no cast member is in the picture
+    refs += [r for r in p.get('extra_refs', []) if r not in refs]  # e.g. the Book 1 cover as the layout for every cover
     out.append(f"Attach: {', '.join(r + '.png' for r in refs)}\n")
     out.append("```")
     out.append(STYLE + "\n\n" + RULES)
     if cast:
-        out.append("\nWho is in it (keep their looks exactly):\n" + cast)
+        out.append("\nWho is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):\n" + cast)
     out.append(f"\nThe picture: {p['desc']}\n\nShape: {p['shape']}.")
     out.append("```\n")
 dest = spec_file.with_suffix('.md')
