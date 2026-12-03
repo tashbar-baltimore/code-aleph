@@ -1,0 +1,320 @@
+{
+ "number": "11",
+ "title": "Book 2, Chapters 31-40",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-2/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b2-ch31-1",
+   "line": "b2-ch31-1",
+   "where": "Ch 31 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Mordechai"
+   ],
+   "desc": "Evening at Zion Gate, 1948: a long line of old men and boys with bundles walking out under the old stone arch, gray smoke rising over the golden walls behind them; young Mordechai (thin, brown hair, cap, short pants) turning back to look."
+  },
+  {
+   "file": "ca-b2-ch31-2",
+   "line": "b2-ch31-2",
+   "where": "Ch 31, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Yosef Chai",
+    "Young Mordechai"
+   ],
+   "desc": "Yosef Chai (black curls) flat on the stones, holding his foot and yelling, while Mordechai clutches his cloth bag to his chest."
+  },
+  {
+   "file": "ca-b2-ch31-3",
+   "line": "b2-ch31-3",
+   "where": "Ch 31, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Reb Shmuel",
+    "Young Mordechai"
+   ],
+   "desc": "Last page: an old bookbinder with a bandaged leg and glasses on a string, lying on a stretcher, gripping young Mordechai's hand."
+  },
+  {
+   "file": "ca-b2-ch32-1",
+   "line": "b2-ch32-1",
+   "where": "Ch 32 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Noam"
+   ],
+   "desc": "Book 2: Noam is 10. A giant underground stone quarry, white walls covered in old chisel marks and square cuts, roof lost in darkness; four small wet boys at the edge, lit by one match in Noam's hand."
+  },
+  {
+   "file": "ca-b2-ch32-2",
+   "line": "b2-ch32-2",
+   "where": "Ch 32, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 2: Shimmy is 9. Shimmy holding a dripping phone in the hot wind of an outdoor air-conditioner box on a stone wall at night, the others watching."
+  },
+  {
+   "file": "ca-b2-ch32-3",
+   "line": "b2-ch32-3",
+   "where": "Ch 32, half page, last page",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy",
+    "The Gray Coat"
+   ],
+   "desc": "The Kosel plaza at midnight under yellow lamps, the great wall glowing gold; old Zeidy in a chair with a Tehillim, and a tall man in a long gray coat behind him, one scarred hand on his shoulder."
+  },
+  {
+   "file": "ca-b2-ch33-1",
+   "line": "b2-ch33-1",
+   "where": "Ch 33 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "The Gray Coat",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. The Kosel plaza at midnight under yellow lamps, the huge golden stones of the wall; old Zeidy standing with his carved cane, a tall man in a long gray coat beside him, four wet boys facing them, and far off a police officer on a brown horse."
+  },
+  {
+   "file": "ca-b2-ch33-2",
+   "line": "b2-ch33-2",
+   "where": "Ch 33, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of Zeidy's carved cane tip striking the stone floor, a tiny ripple drawn in the air beside it, as if a sound just rang."
+  },
+  {
+   "file": "ca-b2-ch33-3",
+   "line": "b2-ch33-3",
+   "where": "Ch 33, half page, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9. A young man in a baseball cap over his kippah running up the steps into a dark alley, a long wet red scarf streaming from his hand; Kivi reaching after it."
+  },
+  {
+   "file": "ca-b2-ch34-1",
+   "line": "b2-ch34-1",
+   "where": "Ch 34 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Yair",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9. The Cardo at night, an old Roman street sunk below the modern street, a long row of tall stone columns, some broken; Benny in his cap running between them with the red scarf, Kivi and Yair racing down the stone stairs, a police officer on a horse at the far end."
+  },
+  {
+   "file": "ca-b2-ch34-2",
+   "line": "b2-ch34-2",
+   "where": "Ch 34, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Dod Eitan",
+    "Yair",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10. The Hurva plaza at night, the great white shul and its dark dome against the stars; Benny backed against a bench, tearing at the red scarf; Dod Eitan (short beard, army-green jacket) blocking the alley with Noam behind him, Kivi and Yair at the top of the stairs."
+  },
+  {
+   "file": "ca-b2-ch34-3",
+   "line": "b2-ch34-3",
+   "where": "Ch 34, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9. Last page: the torn red scarf hanging open and empty in Benny's hands."
+  },
+  {
+   "file": "ca-b2-ch35-1",
+   "line": "b2-ch35-1",
+   "where": "Ch 35 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Abba",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. The Hurva plaza at night in flashing blue police lights; old Zeidy on a bench, twisting the lion-head handle off his carved cane, a tiny gold key sliding into his palm; Kivi, Noam, Yair, Shimmy and Abba crowding close; police leading a young man in a cap away in the background."
+  },
+  {
+   "file": "ca-b2-ch35-2",
+   "line": "b2-ch35-2",
+   "where": "Ch 35, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of an old hand cupped around a tiny gold key; the letter on its head is a faint green blank shape for the designer, glowing in the shadow."
+  },
+  {
+   "file": "ca-b2-ch35-3",
+   "line": "b2-ch35-3",
+   "where": "Ch 35, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: a phone glowing on a stone bench at night, its screen a blank light shape for the designer."
+  },
+  {
+   "file": "ca-b2-ch36-1",
+   "line": "b2-ch36-1",
+   "where": "Ch 36 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Reb Shmuel",
+    "Young Mordechai"
+   ],
+   "desc": "A school classroom at night in 1948, moonlight through tall windows, people from the Old City asleep on blankets on the floor; in the corner, a wounded old bookbinder with a bandaged leg on a mattress, handing his carved wooden cane with a lion-head handle to young Mordechai."
+  },
+  {
+   "file": "ca-b2-ch36-2",
+   "line": "b2-ch36-2",
+   "where": "Ch 36, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A cut-away drawing of a small copper box's underside, four little lettered rings side by side (letters left as blank shapes for the designer), and inside, tiny notches lining up so a brass bar can slide."
+  },
+  {
+   "file": "ca-b2-ch37-1",
+   "line": "b2-ch37-1",
+   "where": "Ch 37 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "The Gray Coat"
+   ],
+   "desc": "Book 2: Kivi is 9. The Hurva courtyard at dawn, the great dome glowing pink above; a small boy in a torn red scarf kneeling by a little green-brown copper box on the stones, thumb on its bottom; a tall man in a long gray coat lunging toward him; a faint letter-shaped shadow (blank for the designer) touching the box."
+  },
+  {
+   "file": "ca-b2-ch37-2",
+   "line": "b2-ch37-2",
+   "where": "Ch 37, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of the underside of the copper box, four tiny lettered rings side by side (letters left as blank shapes for the designer), a boy's thumb turning the last one."
+  },
+  {
+   "file": "ca-b2-ch37-3",
+   "line": "b2-ch37-3",
+   "where": "Ch 37, small",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy"
+   ],
+   "desc": "A kitchen table at night, a family of men and boys around it planning, cups of tea untouched, old Zeidy in the middle with his cane."
+  },
+  {
+   "file": "ca-b2-ch38-1",
+   "line": "b2-ch38-1",
+   "where": "Ch 38 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. Sunrise from the narrow walkway around the white dome of the Hurva, the whole Old City spread out below in gold light, roofs, little domes, alleys and the great wall with its towers; Kivi in a torn red scarf clutching the railing with one hand and a small key in his other fist."
+  },
+  {
+   "file": "ca-b2-ch38-2",
+   "line": "b2-ch38-2",
+   "where": "Ch 38, small",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "A tall man in a long gray coat, torn at the hem, running bent low across the flat roofs of the Old City, his hat rolling away behind him."
+  },
+  {
+   "file": "ca-b2-ch38-3",
+   "line": "b2-ch38-3",
+   "where": "Ch 38, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Inside the shul's stairwell, two police officers running up the narrow stairs, three boys close behind them looking up."
+  },
+  {
+   "file": "ca-b2-ch39-1",
+   "line": "b2-ch39-1",
+   "where": "Ch 39 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Ari",
+    "Yosef Chai",
+    "Zeidy"
+   ],
+   "desc": "A bar mitzvah seudah hall full of men and boys dancing in a big circle; in the middle, two very old men, one with a carved cane and one with a wooden stick, holding hands and dancing slowly, beards shining; Ari in his new black hat beside them."
+  },
+  {
+   "file": "ca-b2-ch39-2",
+   "line": "b2-ch39-2",
+   "where": "Ch 39, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. In a quiet back room, old Zeidy holding a tiny gold key and a copper key and tapping them together; four boys leaning in, holding their breath; an old green-brown copper box open on the table."
+  },
+  {
+   "file": "ca-b2-ch39-3",
+   "line": "b2-ch39-3",
+   "where": "Ch 39, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: under a magnifying glass, a tiny drawing of an eagle with spread wings, made of thousands of tiny dots and strokes (the designer may set real micro-letters later)."
+  },
+  {
+   "file": "ca-b2-ch40-1",
+   "line": "b2-ch40-1",
+   "where": "Ch 40 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan",
+    "Yair",
+    "Ari"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A sunny Yerushalayim living room with suitcases by the door; old Zeidy in an armchair holding a small green-brown copper box on his knees; Kivi beside him; Dod Eitan in the doorway holding out a phone; Noam, Shimmy, Ari and Yair crowding to look."
+  },
+  {
+   "file": "ca-b2-ch40-2",
+   "line": "b2-ch40-2",
+   "where": "Ch 40, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of a black card on a wooden floor beside an old wooden cabinet, a gold letter shape in the middle (blank shape for the designer, to be printed in real gold ink)."
+  },
+  {
+   "file": "ca-b2-ch40-3",
+   "line": "b2-ch40-3",
+   "where": "Ch 40, half page, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. Early morning at the Kosel, a small boy in a torn red scarf with his hand on the great stones, davening."
+  }
+ ]
+}

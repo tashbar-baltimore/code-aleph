@@ -23,6 +23,16 @@ WHO = [
     (r'\bYechiel\b', 'Yechiel'), (r'Saba Saadia', 'Saba Saadia'),
     (r'\bElisha\b|silver whistle', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman', 'Saba Benny'),
 ]
+# Per book: people who are only in that book, or words that mean someone only there.
+WHO_BOOK = {
+    2: [(r'\bAri\b|bar mitzvah boy', 'Ari'), (r'\bBenny\b|white sneakers|guide|camera bag|friendly young man', 'Benny the guide'),
+        (r'glasses on a string|leather apron|Reb Shmuel', 'Reb Shmuel'),
+        (r'Mordechai|thin boy in a cap', 'Young Mordechai'), (r'Sephardi|turban|wooden stick|Yosef Chai', 'Yosef Chai'), (r'rope over his shoulder|coil of rope|small Yair', 'Yair'),
+        (r'old man in a black hat|one with a carved cane', 'Zeidy'), (r'baseball cap', 'Benny the guide'),
+        (r'army-green jacket', 'Dod Eitan'), (r'four (small |wet |soaked )?boys', 'Yair')],
+    3: [(r'binoculars', 'Yechiel'), (r'Yemenite head covering|shash|striped robe', 'Saba Saadia')],
+    4: [(r'whistle', 'Elisha'), (r'fisherman', 'Saba Benny')],
+}
 FLASHBACK = re.compile(r'\b(19[0-9]{2})\b')
 
 
@@ -66,13 +76,26 @@ def picture(book, ch, k, text):
     for pat, name in WHO:
         if re.search(pat, text) and name not in cast:
             cast.append(name)
-    if re.search(r'\b(three|the) boys\b|three soaked boys', text):
+    for pat, name in WHO_BOOK.get(book, []):
+        if re.search(pat, text) and name not in cast:
+            cast.append(name)
+    if re.search(r'\b(three|the|four) (small |wet |soaked )?boys\b', text):
         for n in ('Kivi', 'Noam', 'Shimmy'):
             if n not in cast:
                 cast.insert(0, n)
     old = FLASHBACK.search(text)
-    if old and int(old.group(1)) < 2000:  # a flashback: today's cast is not in it
-        cast = [c for c in cast if c not in ('Kivi', 'Noam', 'Shimmy', 'Zeidy', 'Abba', 'Dod Eitan', 'Elisha')]
+    past = (old and int(old.group(1)) < 2000) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
+    if past and book == 2:
+        if re.search(r'old man with a (long )?(gray|white) beard|old bookbinder', text):
+            cast = [c for c in cast if c != 'Zeidy'] + (['Reb Shmuel'] if 'Reb Shmuel' not in cast else [])
+        if re.search(r'boy of eleven|thin boy in a cap', text) and 'Young Mordechai' not in cast:
+            cast.append('Young Mordechai')
+    if past:  # a flashback: today's cast is not in it
+        cast = [c for c in cast if c not in ('Kivi', 'Noam', 'Shimmy', 'Zeidy', 'Abba', 'Dod Eitan', 'Elisha', 'Yair', 'Benny the guide')]
+        if book == 2:
+            cast = ['Young Yosef Chai' if c == 'Yosef Chai' else c for c in cast]
+            if re.search(r'two (barefoot |dusty )?boys|boys watching|boys of 1948', text, re.I):
+                cast += [c for c in ('Young Mordechai', 'Young Yosef Chai') if c not in cast]
     ages = []
     if 'Kivi' in cast: ages.append(f'Kivi is {7 + book}')
     if 'Noam' in cast: ages.append(f'Noam is {8 + book}')

@@ -14,20 +14,22 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 - **Shimmy** (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
 - **Zeidy** (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 - **The Gray Coat, Mr. Grell** (ref ca-cast-graycoat): very tall and thin, gaunt clean-shaven face, long charcoal-gray wool overcoat, gray wool scarf, gray hat pulled low, a jagged white scar across the back of his right hand. Cold and still, never running.
-- **Abba** (Kivi's father; new, no reference yet): about 40, short brown beard, glasses, black kippah, navy parka.
-- **Mr. Julian Thorne** (the museum's donor; new, no reference yet): tall, about 60, neat short silver beard, silver hair, warm smile, camel-colored wool coat, gray silk scarf, brown leather gloves. Looks kind and rich. Never show a ring on him.
+- **Abba** (Kivi's father; ref ca-cast-abba, from order 3): about 40, short brown beard, glasses, black kippah, navy parka.
+- **Mr. Julian Thorne** (the museum's donor; ref ca-cast-thorne, from order 3): tall, about 60, neat short silver beard, silver hair, warm smile, camel-colored wool coat, gray silk scarf, brown leather gloves. Looks kind and rich. No ring in Book 1; from Book 2 on, a heavy silver ring with a dark stone only when the picture asks for it.
 - **Mr. Pike** (museum guard; new): heavy-set man, short dark beard, gray guard's uniform with no badge text, a black ring on his hand.
 - **Rebbe** (Kivi's teacher; new): man in his 50s, black beard with gray in it, black hat, glasses, dark suit.
-- **Dod Eitan** (Noam's father, from Book 2; new): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
-- **Yair** (Book 2's new friend, 10; new): small and quick, olive skin, big black kippah, sandals, a coil of rope on his shoulder, white tzitzis strings.
-- **Yosef Chai** (very old, Jewish Quarter; new): small and bent, bright black eyes, white beard, Sephardi turban-style hat, a plain wooden walking stick.
-- **Young Mordechai** (Zeidy at 11, 1948; new): thin boy, brown hair, flat cap over a kippah, short pants, scraped knees, white tzitzis strings.
-- **Young Yosef Chai** (12, 1948; new): black curls under a kippah, big grin, bare feet, white tzitzis strings.
-- **Reb Shmuel** (bookbinder, 1948; new): long gray beard, glasses on a string, black kippah, leather apron, and the same carved honey-brown cane as Zeidy's.
-- **Yechiel** (Book 3's new friend, 10; new): slim, dark skin, black curly peyos down to his jaw, large white knitted kippah, binoculars around his neck, sand-colored shirt, white tzitzis strings.
-- **Saba Saadia** (91, Yemenite; new): very thin, long white beard and peyos, white Yemenite turban-style head covering, dark striped robe, a carved walking stick.
-- **Elisha** (Book 4's new friend, 11; new): thin, sunburned, short black hair, black knitted kippah clipped tight, silver whistle on a cord, blue swim shirt, white tzitzis strings.
-- **Saba Benny** (62, fisherman of Nahariya; new): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
+- **Dod Eitan** (Noam's father, from Book 2; ref ca-cast-dod-eitan, from order 3): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
+- **Yair** (Book 2's new friend, 10; ref ca-cast-book2-friends, left, from order 3): small and quick, olive skin, big black kippah, sandals, a coil of rope on his shoulder, white tzitzis strings.
+- **Yosef Chai** (very old, Jewish Quarter; ref ca-cast-book2-friends, right, from order 3): small and bent, bright black eyes, white beard, Sephardi turban-style hat, a plain wooden walking stick.
+- **Young Mordechai** (Zeidy at 11, 1948; ref ca-cast-1948, left, from order 3): thin boy, brown hair, flat cap over a kippah, short pants, scraped knees, white tzitzis strings.
+- **Young Yosef Chai** (12, 1948; ref ca-cast-1948, right, from order 3): black curls under a kippah, big grin, bare feet, white tzitzis strings.
+- **Reb Shmuel** (bookbinder, 1948; ref ca-cast-1948, middle, from order 3): long gray beard, glasses on a string, black kippah, leather apron, and the same carved honey-brown cane as Zeidy's.
+- **Yechiel** (Book 3's new friend, 10; ref ca-cast-book3-friends, left, from order 3): slim, dark skin, black curly peyos down to his jaw, large white knitted kippah, binoculars around his neck, sand-colored shirt, white tzitzis strings.
+- **Saba Saadia** (91, Yemenite; ref ca-cast-book3-friends, right, from order 3): very thin, long white beard and peyos, white Yemenite turban-style head covering, dark striped robe, a carved walking stick.
+- **Elisha** (Book 4's new friend, 11; ref ca-cast-book4-friends, left, from order 3): thin, sunburned, short black hair, black knitted kippah clipped tight, silver whistle on a cord, blue swim shirt, white tzitzis strings.
+- **Saba Benny** (62, fisherman of Nahariya; ref ca-cast-book4-friends, right, from order 3): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
+- **Ari** (Noam's older brother, Book 2, 13; new): tall and thin, dark curly hair like Noam, new black hat, white shirt, dark pants, white tzitzis strings.
+- **Benny the guide** (Book 2 only; new): young man, short beard, baseball cap over a kippah, camera bag, very white sneakers.
 - **The Collector** (before Book 6): only a shadow, never a face.
 
 The boys age one year per book: Book N, Kivi is 7 + N.

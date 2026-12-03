@@ -1,0 +1,285 @@
+{
+ "number": "09",
+ "title": "Book 2, Chapters 11-20",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-2/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b2-ch11-1",
+   "line": "b2-ch11-1",
+   "where": "Ch 11 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A dark, low, curved stone crawl-passage seen from behind, four boys crawling in a line, a faint ghostly feeling of a voice close by (no figure); Kivi first, red scarf, holding a bundle to his chest."
+  },
+  {
+   "file": "ca-b2-ch11-2",
+   "line": "b2-ch11-2",
+   "where": "Ch 11, half page",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Yosef Chai"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A low cellar lit by one phone: two very old men with white beards, Zeidy in a black hat and Yosef Chai in a Sephardi hat, leaning over a table where two torn halves of an old brown map fit together like puzzle pieces; the boys crowded around. Blank shapes on the map where the designer will set the words."
+  },
+  {
+   "file": "ca-b2-ch11-3",
+   "line": "b2-ch11-3",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old man's finger on a tiny pencil-drawn eye at the bottom of a map, with a blank line beside it for the designer."
+  },
+  {
+   "file": "ca-b2-ch12-1",
+   "line": "b2-ch12-1",
+   "where": "Ch 12 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A dim little grocery in the Old City, crates of oranges and olives, a single thin gold beam of low early-morning sunlight stretching from a small carved stone eye in the doorframe across the shop to a bricked-up cellar door at the back; Kivi, Noam, Yair and Shimmy frozen, staring."
+  },
+  {
+   "file": "ca-b2-ch12-2",
+   "line": "b2-ch12-2",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old stone doorpost with a carved almond-shaped eye and a tiny hole for a pupil, under a faded, patched brown canvas awning like a tent."
+  },
+  {
+   "file": "ca-b2-ch12-3",
+   "line": "b2-ch12-3",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A round, smiling grocer with a big gray beard and a kippah carrying a crate of cucumbers."
+  },
+  {
+   "file": "ca-b2-ch13-1",
+   "line": "b2-ch13-1",
+   "where": "Ch 13 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Dod Eitan",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A low stone cellar with a curved ceiling; a whole block of the back wall sliding sideways into the wall, leaving a dark square opening; four boys staring, one with a light; a man with a short dark beard and army-green jacket crouching by the opening, showing a rope and a hanging stone inside."
+  },
+  {
+   "file": "ca-b2-ch13-2",
+   "line": "b2-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. Kivi kneeling on the cellar floor, measuring with his forearm from elbow to fingertip, counting his way to the wall."
+  },
+  {
+   "file": "ca-b2-ch13-3",
+   "line": "b2-ch13-3",
+   "where": "Ch 13, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: a heavy old wooden door at the top of worn stone steps, shut, with a thick iron bolt sliding across it."
+  },
+  {
+   "file": "ca-b2-ch14-1",
+   "line": "b2-ch14-1",
+   "where": "Ch 14 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Mordechai",
+    "Young Yosef Chai"
+   ],
+   "desc": "Jerusalem 1948 at dawn: tired young fighters with rifles and sacks coming into a small stone square, people in nightclothes crowding to greet them; two barefoot boys in caps and short pants, one holding a whole round loaf of bread like a treasure."
+  },
+  {
+   "file": "ca-b2-ch14-2",
+   "line": "b2-ch14-2",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Mordechai",
+    "Reb Shmuel"
+   ],
+   "desc": "A dark cellar, a boy's open palm with a small key whose head glows faint green in a blank letter shape for the designer; an old man with a gray beard lying on a pile of book covers, watching."
+  },
+  {
+   "file": "ca-b2-ch15-1",
+   "line": "b2-ch15-1",
+   "where": "Ch 15 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. A vast underground cistern hall cut in rock, thick stone pillars rising out of black still water, and three boys in an old gray wooden boat in a small pool of yellow light; far behind, at the tunnel mouth, the white beam of another flashlight searching the water."
+  },
+  {
+   "file": "ca-b2-ch15-2",
+   "line": "b2-ch15-2",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. A round dry cistern room with a bottle-neck hole high above; three dark tunnel mouths in the wall, each with blank scratched shapes above it for the designer; Kivi holding up a light."
+  },
+  {
+   "file": "ca-b2-ch16-1",
+   "line": "b2-ch16-1",
+   "where": "Ch 16 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Yair"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Pitch-black tunnel, four boys crouched close together, their faces barely seen; on the rock wall, low down, a small scratched letter shape glowing soft green (a blank shape for the designer), and under it a scratched arrow pointing down."
+  },
+  {
+   "file": "ca-b2-ch16-2",
+   "line": "b2-ch16-2",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "Yair"
+   ],
+   "desc": "A small boy with a big black kippah and a coil of rope on his shoulder, holding a candle in a glass jar, running out of a narrow crack in the rock."
+  },
+  {
+   "file": "ca-b2-ch16-3",
+   "line": "b2-ch16-3",
+   "where": "Ch 16, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. Last page: Kivi kneeling at the edge of a round black pit, holding the end of a thick old rope; the end is cut clean, the fibers bright and white."
+  },
+  {
+   "file": "ca-b2-ch17-1",
+   "line": "b2-ch17-1",
+   "where": "Ch 17 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. Looking straight down a deep round stone pit, a small boy in a red scarf hanging on a rope against the wet wall, far below; at the top, a tiny ring of candlelight and three small faces looking down."
+  },
+  {
+   "file": "ca-b2-ch17-2",
+   "line": "b2-ch17-2",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9. At the bottom of the pit, by candlelight, a tall flat stone carved with an almond-shaped eye, with four blank shapes around it for the designer; Kivi holding up a small greenish copper key."
+  },
+  {
+   "file": "ca-b2-ch17-3",
+   "line": "b2-ch17-3",
+   "where": "Ch 17, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "Last page: a white flashlight beam shining down into the pit from above, and behind it the dark shape of a tall man in a hat and a long gray coat."
+  },
+  {
+   "file": "ca-b2-ch18-1",
+   "line": "b2-ch18-1",
+   "where": "Ch 18 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Mordechai"
+   ],
+   "desc": "1948: a boy of eleven in a cap and short pants kneeling at the bottom of a deep stone pit, gray and white dust falling down on him like snow in the last light of a candle stub lying on the floor; beside him a tall flat stone carved with an almond eye."
+  },
+  {
+   "file": "ca-b2-ch18-2",
+   "line": "b2-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [
+    "Reb Shmuel"
+   ],
+   "desc": "By candlelight in a bookbinder's shop, a boy filing a piece of copper into the shape of a small key; an old man with a gray beard watching from a cot, his leg wrapped."
+  },
+  {
+   "file": "ca-b2-ch19-1",
+   "line": "b2-ch19-1",
+   "where": "Ch 19 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "The Gray Coat",
+    "Dod Eitan"
+   ],
+   "desc": "A dark tunnel above a pit, a tall man in a long gray coat and hat swinging his flashlight beam wildly across the curved stone walls, confused; far off in the dark, half hidden, a man with a short beard in an army-green jacket speaking softly into the curve of the wall."
+  },
+  {
+   "file": "ca-b2-ch19-2",
+   "line": "b2-ch19-2",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9. A candle-lit cellar, old Zeidy with white beard and glasses laughing so hard he wipes his eyes, a notebook on the table showing a gray pencil rubbing of a small key; Kivi staring, astonished."
+  },
+  {
+   "file": "ca-b2-ch20-1",
+   "line": "b2-ch20-1",
+   "where": "Ch 20 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9. A kitchen at dawn, one lamp; old Zeidy in a robe tapping a small key on the table edge, a faint ring of light around the moment as if the air is still; Kivi leaning in, holding his breath."
+  },
+  {
+   "file": "ca-b2-ch20-2",
+   "line": "b2-ch20-2",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Kivi sitting on his bed in the gray morning light, holding an old worn notebook open, his finger on one line, eyes huge; Noam and Shimmy waking up behind him."
+  },
+  {
+   "file": "ca-b2-ch20-3",
+   "line": "b2-ch20-3",
+   "where": "Ch 20, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy"
+   ],
+   "desc": "Last page: Zeidy holding an empty blue velvet tallis bag upside down; a tallis, tefillin and a siddur on the table."
+  }
+ ]
+}

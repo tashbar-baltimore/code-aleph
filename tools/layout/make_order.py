@@ -38,7 +38,7 @@ for i, p in enumerate(spec['pictures'], 1):
     out.append(f"| {i} | {p['file']} | {p['where']} | {p['shape']} | ordered |")
 out.append("\n## Full prompts\n")
 for i, p in enumerate(spec['pictures'], 1):
-    refs = sorted({re.search(r'ref (ca-[a-z-]+)', CAST[c]).group(1) for c in p['cast'] if 'ref ca-' in CAST[c]})
+    refs = sorted({re.search(r'ref (ca-[a-z0-9-]+)', CAST[c]).group(1) for c in p['cast'] if 'ref ca-' in CAST[c]})
     cast = '\n'.join(f'- {CAST[c]}' for c in p['cast'])
     out.append(f"### {i}. {p['file']} ({p['shape']}, {p['where']})\n")
     if not refs:
