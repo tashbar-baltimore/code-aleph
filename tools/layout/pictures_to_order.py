@@ -16,12 +16,12 @@ ROOT = Path(__file__).resolve().parents[2]
 # Who is in a line: words that name him -> cast name in art/STYLE.md.
 WHO = [
     (r'\bKivi\b|red scarf|yellow cap', 'Kivi'), (r'\bNoam\b', 'Noam'), (r'\bShimmy\b', 'Shimmy'),
-    (r"\bZeidy\b(?!'s)|Zeidy's (warm |old )*hands|white beard", 'Zeidy'), (r"\bAbba\b(?!'s)|Abba's (hand|face)", 'Abba'),
-    (r'Gray Coat|gray coat|\bGrell\b|jagged white scar|scarred hand', 'The Gray Coat'), (r'\bThorne\b|silver-haired', 'Mr. Thorne'),
+    (r"\bZeidy\b(?!'s)|Zeidy's (warm |old )*hands", 'Zeidy'), (r"\bAbba\b(?!'s)|Abba's (hand|face)", 'Abba'),
+    (r'Gray Coat|gray coat|\bGrell\b|jagged white scar|scarred hand', 'The Gray Coat'), (r'\bThorne\b|silver-haired|silver hair|short silver beard', 'Mr. Thorne'),
     (r'\bPike\b', 'Mr. Pike'), (r'\bRebbe\b', 'Rebbe'), (r'Dod Eitan|bandaged (right )?hand', 'Dod Eitan'),
     (r'\bYair\b', 'Yair'), (r'Yosef Chai', 'Yosef Chai'), (r'Reb Shmuel|bookbinder', 'Reb Shmuel'),
     (r'\bYechiel\b', 'Yechiel'), (r'Saba Saadia', 'Saba Saadia'),
-    (r'\bElisha\b|silver whistle', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman', 'Saba Benny'),
+    (r'\bElisha\b|silver whistle', 'Elisha'), (r'Saba Benny', 'Saba Benny'),
 ]
 # Per book: people who are only in that book, or words that mean someone only there.
 WHO_BOOK = {
@@ -30,8 +30,10 @@ WHO_BOOK = {
         (r'Mordechai|thin boy in a cap', 'Young Mordechai'), (r'Sephardi|turban|wooden stick|Yosef Chai', 'Yosef Chai'), (r'rope over his shoulder|coil of rope|small Yair', 'Yair'),
         (r'old man in a black hat|one with a carved cane', 'Zeidy'), (r'baseball cap', 'Benny the guide'),
         (r'army-green jacket', 'Dod Eitan'), (r'four (small |wet |soaked )?boys', 'Yair')],
-    3: [(r'binoculars', 'Yechiel'), (r'Yemenite head covering|shash|striped robe', 'Saba Saadia')],
-    4: [(r'whistle|sunburned boy', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman|fisherman with', 'Saba Benny'),
+    3: [(r'binoculars', 'Yechiel'), (r'Yemenite head covering|shash|striped robe|very old Yemenite man', 'Saba Saadia'),
+        (r'\bMori\b|old teacher', 'Mori Zecharia'), (r'(?<!Saba )Saadia|boy of 14|thin boy of 14', 'Young Saadia'),
+        (r'huge, one thin|bald man', 'The bald man')],
+    4: [(r'old man with a white beard|white-bearded', 'Zeidy'), (r'whistle|sunburned boy', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman|fisherman with', 'Saba Benny'),
         (r'\bAmos\b|big bald (man|policeman)', 'Amos'), (r'\bGadi\b|red beard|red-bearded', 'Gadi'),
         (r'\bMoti\b|short policeman|policeman at the wheel', 'Moti'),
         (r'boy (in|with) (a|an|his) (life (vest|jacket)|yellow (cap|helmet))|boy with wavy brown hair', 'Kivi'),
@@ -41,7 +43,7 @@ WHO_BOOK = {
 }
 _ov = ROOT / 'art' / 'orders' / 'cast-overrides.json'
 OVERRIDES = json.loads(_ov.read_text()) if _ov.exists() else {}
-SEASON = {4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
+SEASON = {3: 'It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.', 4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
 FLASHBACK = re.compile(r'\b(19[0-9]{2})\b')
 
 
@@ -55,7 +57,14 @@ def already_ordered():
 
 
 def chapters(book):
-    text = (ROOT / 'books' / f'book-{book}' / 'PICTURES.md').read_text()
+    pics = ROOT / 'books' / f'book-{book}' / 'PICTURES.md'
+    if not pics.exists():  # no PICTURES.md: read each chapter's own "## Pictures" section
+        for f in sorted((ROOT / 'books' / f'book-{book}').glob('ch[0-9]*.md'), key=lambda f: int(re.sub(r'\D', '', f.stem))):
+            m = re.search(r'^## Pictures\n(.*?)(?=^## |\Z)', f.read_text(), re.S | re.M)
+            if m:
+                yield int(re.sub(r'\D', '', f.stem)), re.findall(r'^\d+\.\s+(.*)$', m.group(1), re.M)
+        return
+    text = pics.read_text()
     for m in re.finditer(r'^## Chapter (\d+)[^\n]*\n(.*?)(?=^## |\Z)', text, re.S | re.M):
         lines = re.findall(r'^\d+\.\s+(.*)$', m.group(2), re.M)
         yield int(m.group(1)), lines
@@ -78,7 +87,7 @@ def picture(book, ch, k, text):
         shape, where = '3:2', f'Ch {ch}, half page'
     if last:
         where += ', last page'
-    desc = re.sub(r'^(two-page spread|small picture|small|close|last page|small, last page)\s*[:,]\s*', '', text, flags=re.I)
+    desc = re.sub(r'^(two-page spread|big picture|small picture|small|close|last page|small, last page)\s*[:,]\s*', '', text, flags=re.I)
     desc = re.sub(r'\s*\(Ordered:.*?\)\.?', '', desc).strip()
     desc = desc[0].upper() + desc[1:]
     cast = []
@@ -95,7 +104,7 @@ def picture(book, ch, k, text):
             if n not in cast:
                 cast.insert(0, n)
     old = FLASHBACK.search(text)
-    past = (old and int(old.group(1)) < 2000) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
+    past = (old and int(old.group(1)) < 2000) or (book == 3 and ch in (3, 9, 13, 17, 23, 27, 31, 37)) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
     if past and book == 2:
         if re.search(r'old man with a (long )?(gray|white) beard|old bookbinder', text):
             cast = [c for c in cast if c != 'Zeidy'] + (['Reb Shmuel'] if 'Reb Shmuel' not in cast else [])
@@ -106,6 +115,8 @@ def picture(book, ch, k, text):
                                              'Saba Benny', 'Amos', 'Gadi', 'Moti')]
         if book == 4 and re.search(r'thin boy|\bboy\b', text) and 'Young Benny' not in cast:
             cast.append('Young Benny')
+        if book == 3:
+            cast = [c for c in cast if c not in ('Saba Saadia', 'Yechiel', 'Mr. Thorne')]
         if book == 2:
             cast = ['Young Yosef Chai' if c == 'Yosef Chai' else c for c in cast]
             if re.search(r'two (barefoot |dusty )?boys|boys watching|boys of 1948', text, re.I):

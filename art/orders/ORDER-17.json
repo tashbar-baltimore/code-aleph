@@ -1,0 +1,326 @@
+{
+ "number": "17",
+ "title": "Book 3, Chapters 11-20",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-3/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b3-ch11-1",
+   "line": "b3-ch11-1",
+   "where": "Ch 11 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Dod Eitan",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. Before dawn at an old harbor; a high fence with a big rusty green iron double gate chained shut; Noam holding the bars and looking out to sea, where a far white searchlight sweeps the water; Dod Eitan's hand on his shoulder; Kivi, Shimmy and Yechiel behind them, cold. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch11-2",
+   "line": "b3-ch11-2",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10. Kivi holding a pair of binoculars backward against a phone screen; on the screen, a silver filigree case of flowers and vines, drawn as flowers only. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch12-1",
+   "line": "b3-ch12-1",
+   "where": "Ch 12 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. Early morning at a fishing dock, gray sky turning pink; a policeman in gloves lifts a small black tracker out of a crate of silver fish packed in ice; a gray-bearded fisherman in a wool hat sits on a crate with his mouth open; Kivi, Noam, Shimmy and Yechiel stand by a stack of empty crates, watching. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch12-2",
+   "line": "b3-ch12-2",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [
+    "Dod Eitan",
+    "The bald man"
+   ],
+   "desc": "Dod Eitan holding an empty black leather jacket by the collar, while a short bald man in shirtsleeves runs away between fish crates. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch12-3",
+   "line": "b3-ch12-3",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A policeman's gloved hand holding a plain black card with a shining gold square on it (the designer adds the letter)."
+  },
+  {
+   "file": "ca-b3-ch13-1",
+   "line": "b3-ch13-1",
+   "where": "Ch 13 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Mori Zecharia",
+    "Young Saadia"
+   ],
+   "desc": "A long line of Yemenite Jewish families walking through a hot desert; old men riding donkeys, fathers carrying bundles, boys with white head cloths; in front, very old Mori Zecharia with his stick; fourteen-year-old Saadia near the back, holding his little brother Avraham's hand."
+  },
+  {
+   "file": "ca-b3-ch13-2",
+   "line": "b3-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Saadia"
+   ],
+   "desc": "The desert at night, a sky thick with stars; Saadia and his father lying on the sand, the father pointing up at one bright star."
+  },
+  {
+   "file": "ca-b3-ch13-3",
+   "line": "b3-ch13-3",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Saadia"
+   ],
+   "desc": "In a narrow rocky pass, Saadia on his knees at the edge of a drop, pulling six-year-old Avraham up by the wrist with both hands, his father's arms around them both; in the background, a rider in a face cloth rides away with a dirty bundle tied behind his saddle."
+  },
+  {
+   "file": "ca-b3-ch14-1",
+   "line": "b3-ch14-1",
+   "where": "Ch 14 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan",
+    "Yechiel",
+    "Saba Saadia"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A sunny hospital room; very old Saba Saadia, awake, propped up in bed with a bandage on his head, lifting one thin finger; Zeidy, Dod Eitan, Kivi, Noam, Shimmy and Yechiel gathered around the bed; a bunch of white flowers on the table. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch14-2",
+   "line": "b3-ch14-2",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old yellow page whose margin is a fine wavy thread that curves into the shape of an eagle."
+  },
+  {
+   "file": "ca-b3-ch14-3",
+   "line": "b3-ch14-3",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Mr. Thorne"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A tall man with silver hair and a short silver beard, in a gray suit, holding out a peppermint in a twisted wrapper to the boys; his hands hold the flowers and the sweet, and no ring is shown. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch15-1",
+   "line": "b3-ch15-1",
+   "where": "Ch 15 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A very narrow old alley in Kerem HaTeimanim, low houses with blue doors and iron balconies, washing on a line overhead; Zeidy with his cane, Dod Eitan, Kivi, Noam, Shimmy and Yechiel walking toward a tiny bakery with a small clay lamp burning in its window. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch15-2",
+   "line": "b3-ch15-2",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 3: Shimmy is 10. Inside the warm bakery, a very old Yemenite baker in a white apron (white beard, quick black eyes) holding up a round black kubaneh pot with a tight lid; Shimmy staring at it hungrily. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch15-3",
+   "line": "b3-ch15-3",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "The baker turning a big iron key in a blue door, a bolt slid across, while through the small window a gray car with dark windows waits at the end of the alley."
+  },
+  {
+   "file": "ca-b3-ch16-1",
+   "line": "b3-ch16-1",
+   "where": "Ch 16 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 3: Kivi is 10. The yard behind a small white Yemenite shul on Erev Pesach morning; men and boys around a big metal barrel with a fire and a column of gray smoke; Kivi throwing a paper bag into the flames; the sky above turning a dusty yellow. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch16-2",
+   "line": "b3-ch16-2",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 3: Kivi is 10. Ovadia the shamash (short, gray beard) on a bench with his left arm in a white sling, talking; Kivi standing in front of him, red-faced. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch16-3",
+   "line": "b3-ch16-3",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 3: Shimmy is 10. Shimmy on the shul steps with a tiny screwdriver, a phone with a cracked screen joined by a cable to a laptop (blank laptop screen), his tongue in the corner of his mouth. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch17-1",
+   "line": "b3-ch17-1",
+   "where": "Ch 17 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Young Saadia"
+   ],
+   "desc": "A huge camp of white and brown tents in the sand near the sea, as far as the eye can see; families everywhere; at the edge, a great silver airplane lifting off with sand blowing; a crowd of Yemenite men with long white beards watching with lifted hands; Saadia and little Avraham in front, pointing."
+  },
+  {
+   "file": "ca-b3-ch17-2",
+   "line": "b3-ch17-2",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Saadia"
+   ],
+   "desc": "A man in a clean white suit and white hat standing at a tent flap, smiling, beside an open box of silver coins; Saadia, fourteen, standing in front of his father, shaking his head."
+  },
+  {
+   "file": "ca-b3-ch17-3",
+   "line": "b3-ch17-3",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Inside a dark tent at night, a knife blade cutting down through the cloth wall in the moonlight, close beside a sleeping boy's head."
+  },
+  {
+   "file": "ca-b3-ch18-1",
+   "line": "b3-ch18-1",
+   "where": "Ch 18 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Dod Eitan"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A busy port at midday, stacks of red, blue and green shipping containers and tall yellow cranes; Dod Eitan and the four boys crouching behind a white refrigerated container, peeking through a gap at a long gray warehouse with a big black 7 painted on its side. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch18-2",
+   "line": "b3-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Dod Eitan",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10. Inside a dim warehouse, Dod Eitan lifting the lid of a small wooden crate; on the straw inside, a shining silver filigree case with a silver eagle on its lid; Kivi and Yechiel leaning in. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch18-3",
+   "line": "b3-ch18-3",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "The dark warehouse with its big door shut; high up near the roof, two small glowing green lights like a cat's eyes."
+  },
+  {
+   "file": "ca-b3-ch19-1",
+   "line": "b3-ch19-1",
+   "where": "Ch 19 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Yechiel",
+    "Dod Eitan",
+    "The bald man",
+    "The driver"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. Inside a dim warehouse, Dod Eitan standing between two men (one huge, one thin) and a stack of crates where four boys crouch; Noam throwing an empty paint can from behind the crates, Yechiel a bag of straw bursting; straw flying. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch19-2",
+   "line": "b3-ch19-2",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 3: Shimmy is 10. Shimmy on his knees at the wall, pushing a bent spoon into the edge of a gray metal box with wires; behind him the big door is rolling up and white daylight pours in. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch19-3",
+   "line": "b3-ch19-3",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 3: Kivi is 10. Kivi in the back seat of a car, an old brown book on his knees, touching the cut and re-glued edge of the leather inside the back cover with one finger. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch20-1",
+   "line": "b3-ch20-1",
+   "where": "Ch 20 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan",
+    "Yechiel",
+    "Saba Saadia"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A warm Yemenite Seder: a big family sitting on cushions on the floor around a long low table with a white cloth, matzos, wine cups and candles; very old Saba Saadia (bandage on his head) at the head, his hands on Kivi's head in a blessing; Yechiel, Noam, Shimmy, Zeidy and Dod Eitan (arm in a sling) around them. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  },
+  {
+   "file": "ca-b3-ch20-2",
+   "line": "b3-ch20-2",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old book's back cover folded open, showing a key-shaped hollow pressed into old wood, perfectly empty."
+  },
+  {
+   "file": "ca-b3-ch20-3",
+   "line": "b3-ch20-3",
+   "where": "Ch 20, small",
+   "shape": "1:1",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 3: Kivi is 10. Close-up of the corner of the hollow by candlelight, with a tiny scrap of shiny twisted wrapper; Kivi's face very close, not touching it. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains."
+  }
+ ]
+}
