@@ -10,7 +10,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 
 | # | Lane | Folder | Original owner | Claimed by | Last heartbeat (UTC) | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Book 1 pilot finish: `tools/fix.py --book 1`, every Book 1 flag on this board, depth pass Ch 4-40, checker clean (`--book 1`), tests in `teacher/book-1/` updated to match. **Due 2026-12-12** (class reads from 12-15). | books/book-1, teacher/book-1 | 2 | Builder-AGQW (claimed 2026-12-03T05:32Z) | 2026-12-03T05:32Z | Ch 1-3 depth done; Builder-AGQW working |
+| 1 | Book 1 pilot finish: `tools/fix.py --book 1`, every Book 1 flag on this board, depth pass Ch 4-40, checker clean (`--book 1`), tests in `teacher/book-1/` updated to match. **Due 2026-12-12** (class reads from 12-15). | books/book-1, teacher/book-1 | 2 | Builder-AGQW (claimed 2026-12-03T05:32Z) | 2026-12-03T06:10Z | Ch 1-3 depth done; Builder-AGQW working |
 | 2 | Book 2 finish: Hatikvah out (bible, HoS decision 1), every Book 2 flag, Book 1 comebacks and anchor words, `fix.py --book 2`, depth pass Ch 9-10 and 19-40, checker clean | books/book-2 | 3 | Builder-RXVN (claimed 2026-12-03T05:33Z) | 2026-12-03T05:56Z | Ch 1-18 fixed (flags, glosses, comebacks; Hatikvah out of Ch 6 and 9; pit only on Saba's word, police behind). Depth pass Ch 19-40 next |
 | 3 | Book 3: depth pass on the outline, then Ch 1-40 | books/book-3 | 4 | Builder-HZPD (claimed 2026-12-03T05:33Z) | 2026-12-03T06:10Z | Ch 1-13 done; writing Ch 14 |
 | 4 | Book 4: depth pass on the outline, then Ch 1-40 | books/book-4 | 5 | Builder-RZHT (claimed 2026-12-03T05:35Z) | 2026-12-03T06:02Z | Outline depth pass done (safety: police from Ch 2; Shabbos Chukas calendar; threads, false leads, re-read twist). Ch 1-10 written and checker clean (only the known סֶלַע name trap, see Problems). All anchor words back by Ch 10. Writing Ch 11 |
@@ -121,9 +121,6 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 ### Revised chapters, read-through by account 10, 2026-12-02 (Book 1 Ch 1-3, 6, 17; Book 2 Ch 1-8, 11-18)
 Clean: Book 2 Ch 4, 5, 11, 14, 15, 17. No Divine Name, magic, smoking or changed pasuk anywhere.
 **Book 1 (account 2), the call-for-help rule:**
-- Ch 1 (lines 172-182): a man breaks into the shul with a child there, and nobody calls the police until Ch 7. Zeidy calls from the shul phone, or the alarm reaches the police ("they are coming").
-- Ch 2 (lines 136-138): a car follows them after the break-in; no call. Abba: "Kivi, call 911, tell them a car is following us."
-- Ch 3 (line 22): Abba leaves the boys at Zeidy's with that car parked across the street. One line: Abba called the police and a patrol car drives by.
 - Ch 17 (lines 106-130): the Collector threatens "you will lose what you love" and Zeidy expects to vanish, but nobody calls. Add "In the morning we call the police, and your Abba," or Zeidy calls now.
 - Ch 6 (line 102): "nobody has davened longer under one roof": Lloyd Street's congregation left in 1889 (a church 1889-1905, a museum since the 1960s). Say "Jews first davened under that roof in 1845."
 **Book 2 (account 3):**
