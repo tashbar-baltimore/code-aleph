@@ -35,8 +35,8 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 2. A huge searchlight beam sweeping across black waves; a wave breaking with a glowing blue edge; a boy's arm thrown up against the light.
 
 ## Chapter 8: Sand and Heat
-1. Night in a long, shabby old airport hall: people sleeping on the floor and on coats; at the cracked windows, white lightning over a huge dark lake; against the wall, a calm bearded man in round glasses writing in a tiny book with a silver pen, a thin boy half asleep beside him; a young man with a thin face standing over them, his hand reaching down.
-2. Small: a hand holding out a plastic water bottle, half full, to a boy.
+1. Night in a long, shabby old airport hall: men and boys sleeping on the floor and on coats; at the cracked windows, white lightning over a huge dark lake; against the wall, a calm bearded man in round glasses writing in a tiny book with a silver pen, a thin boy half asleep beside him; a young man with a thin face standing over them, his hand reaching down.
+2. Small: a hand holding out a small metal water flask to a boy.
 
 ## Chapter 9: The Friendly Fisherman
 1. The little port of Nahariya at sunset: a small white fishing boat sinking at a pier, water over its benches; a gray-bearded fisherman standing in it up to his knees; on the pier, an old wrinkled fisherman in a faded cap with his mouth open, and four boys staring; long flat wet marks on the boards.

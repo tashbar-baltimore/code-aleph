@@ -87,7 +87,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, koshe
 ## Chapter 20: Flashback: The Ruins
 1. Two-page spread: June 1967, the ruined Jewish Quarter in golden afternoon light; piles of white stones with grass and thorns, stairs that end in the air, doorways open on nothing; a young dusty soldier, Binyamin, walks alone through it, his rifle on his shoulder.
 2. Small: a small stone courtyard with a round stone well, steps with one broken step, and a twisted old tree like a man bowing; the young soldier sits on the edge of the well with a small gray cloth bundle in his lap; on the roof above, half hidden, a man in a yellow sun hat points a camera down.
-3. Small, last page: a young soldier's right hand opening in the evening light; in the palm, a small old dark silver key.
+3. Small, last page: a young soldier's right hand opening in the evening light; in the palm, a small old silver key, its head turned away.
 
 ## Chapter 21: The Square of Old Men
 1. Two-page spread: a small sunny stone square in the Old City; old men with canes and black hats on benches in the shade, two playing a game with black and white stones; little boys in kippahs and tzitzis running and riding a scooter around young trees; in one corner an old twisted tree that leans like a man bowing, and beside it a round stone well top under a metal grate; an old man in a white apron fills paper plates from a big round copper pot.
@@ -203,7 +203,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, koshe
 4. Last page: the old man looks far away past the broken street, smiling; the young soldier looks up at him; swifts circle the roofless walls in the white sky. Blank, for the designer: no writing anywhere.
 
 ## Chapter 39: Binyamin Speaks
-1. Night in a kitchen: a very old man with a cane holds up a small silver cup of grape juice for Havdalah; boys and a man with a short beard stand around the table; on the table, a torn ticket stub.
+1. Night in a kitchen: a very old man with a cane holds up a small silver cup of grape juice for Havdalah; boys and a man with a short beard stand around the table; on the table, a torn ticket stub (blank, for the designer).
 2. Two-page spread: a hospital room at night; an old man in the bed, awake, with a little color in his face; a reed basket of grapes, a pomegranate and wheat stalks on the table; an old man with a white mustache holds the hand of the man in the bed; boys, a man with a red beard and a boy with an arm cast stand around.
 3. Close-up: the old man in the bed touches a boy's forehead with two shaking fingers.
 4. An old man's shaking finger taps a thin brass plate full of tiny holes.

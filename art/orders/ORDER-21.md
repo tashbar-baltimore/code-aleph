@@ -558,7 +558,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 
-The picture: Last page: a young soldier's right hand opening in the evening light; in the palm, a small old dark silver key.
+The picture: Last page: a young soldier's right hand opening in the evening light; in the palm, a small old silver key, its head turned away.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

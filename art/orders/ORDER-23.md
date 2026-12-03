@@ -771,7 +771,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Zeidy (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 - Dod Eitan (Noam's father, from Book 2; ref ca-cast-dod-eitan, from order 3): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
 
-The picture: Night in a kitchen: a very old man with a cane holds up a small silver cup of grape juice for Havdalah; boys and a man with a short beard stand around the table; on the table, a torn ticket stub. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.
+The picture: Night in a kitchen: a very old man with a cane holds up a small silver cup of grape juice for Havdalah; boys and a man with a short beard stand around the table; on the table, a torn ticket stub (blank, for the designer). It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

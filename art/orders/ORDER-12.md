@@ -360,7 +360,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Shaul (Book 4 flashbacks, 1976, about 45; new): short black beard, round glasses, black kippah, white shirt (later torn and gray), a pen in his pocket.
 - Young Benny (Book 4 flashbacks, 1976, 12; new): thin, big ears, short brown hair, small black kippah, striped shirt, white tzitzis strings.
 
-The picture: Night in a long, shabby old airport hall: people sleeping on the floor and on coats; at the cracked windows, white lightning over a huge dark lake; against the wall, a calm bearded man in round glasses writing in a tiny book with a silver pen, a thin boy half asleep beside him; a young man with a thin face standing over them, his hand reaching down.
+The picture: Night in a long, shabby old airport hall: men and boys sleeping on the floor and on coats; at the cracked windows, white lightning over a huge dark lake; against the wall, a calm bearded man in round glasses writing in a tiny book with a silver pen, a thin boy half asleep beside him; a young man with a thin face standing over them, his hand reaching down.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -379,7 +379,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Young Benny (Book 4 flashbacks, 1976, 12; new): thin, big ears, short brown hair, small black kippah, striped shirt, white tzitzis strings.
 
-The picture: A hand holding out a plastic water bottle, half full, to a boy.
+The picture: A hand holding out a small metal water flask to a boy.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
