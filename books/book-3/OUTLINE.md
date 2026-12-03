@@ -244,7 +244,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** Micrography: on a photo of the sefer's last page, tiny letters along the margin form a drawing of an eagle (a real Jewish scribal art). (P; X Ch 21)
 
 ### 15. The Yemenites' Vineyard
-- **What happens:** The narrow alleys of Kerem HaTeimanim in Tel Aviv, the day before Erev Pesach, with Zeidy and Dod Eitan. The bakery from the paper bag. The old baker remembers the bald man and the warehouse he works from near the port, and that he said the ship sails on Erev Pesach.
+- **What happens:** The narrow alleys of Kerem HaTeimanim in Tel Aviv, early on Erev Pesach morning, with Zeidy and Dod Eitan (timeline fix, see Decisions). The bakery from the paper bag. The old baker remembers the bald man and the warehouse he works from near the port, and that he said the ship sails on Erev Pesach.
 - **Cliffhanger:** At the end of the alley the gray car waits, engine running, and the baker locks the bakery door behind them. (Turn, Ch 16: he locked it to hide them. A small lamp burns all night in his window: a Keeper safe house.)
 - **New words (4):** כֶּרֶם, שָׁתָה, אֵצֶל, כְּמוֹ
 - **Review words:** חַי, עוֹד, אָנֹכִי, הִגִּיד, הִשְׁלִיךְ, אַךְ, כְּבָר, צַר, רַק, אַתֶּם, מָתַי, מַדּוּעַ
