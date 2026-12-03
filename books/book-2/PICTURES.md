@@ -33,7 +33,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, no wo
 
 ## Chapter 7: Rooftops
 1. Two-page spread: the rooftops of the Old City at dusk, little white domes and water tanks, and thousands of bats pouring up out of a dark crack between two roofs in a long black ribbon; Kivi, Noam, Shimmy, Yair and Dod Eitan ducking.
-2. Small: a very tall man in a long gray coat walking calmly away across sunny flat roofs, two boys running far behind him.
+2. Small: a very tall man in a long gray coat walking calmly away across sunny flat roofs, far behind, Dod Eitan and four boys watching from a low roof.
 3. Small, last page: Kivi's sneaker heel on a cracking stone roof edge, a deep gap below.
 
 ## Chapter 8: The Shadow on the Step

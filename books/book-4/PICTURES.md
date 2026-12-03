@@ -68,7 +68,7 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 3. Small: a boy holding up a phone in a fat rubber case; a map with a blinking dot on the screen (seen from the side, nothing readable).
 
 ## Chapter 15: Shimmy's Plan
-1. Night, a police car under dark pine trees: four boys and an old man crowded around a small glowing screen in the back seat; outside the window, a small drone rising into the dark.
+1. Night, a police car under dark pine trees: a big bald policeman and a boy in front, three boys and an old man behind, all bent over a small glowing screen; outside the window, a small drone rising into the dark.
 2. From high above (the drone's view): a white villa with a red roof on a wooded hill; behind it a zig-zag path down through the trees to a tiny pale beach, a wooden pier and a low dark boat; two small figures carrying boxes.
 3. Small: a cheerful short policeman in a black kippah grinning over the seat of a car, holding out a bottle of water.
 
@@ -115,7 +115,7 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 ## Chapter 24: The Iron Road at Night
 1. Night under a white cliff: a small fishing boat with no lights; a boy in a life vest and a yellow helmet climbing a rope up the wet rock, a red-bearded man above him at the mouth of a dark square hole, a big bald man below.
 2. Inside a dark railway tunnel: rusty rails and rotten wooden ties; a boy in a yellow helmet kneeling by the bottom row of big square stones along the left wall, his lamp on one stone; a big bald man kneeling beside him with a knife.
-3. Small: an old black iron box with four little blank wheels on the front (the designer adds the letters), on a piece of stiff black cloth.
+3. Small: an old black iron box with four little wheels on the front, seen from above so no letters show, on a piece of stiff black cloth.
 
 ## Chapter 25: The Letter Lock
 1. Dawn at the foot of a white cliff: a small fishing boat; a dark curly-haired boy in a life vest throwing a heavy black box over the side; a thin boy kneeling at the side, looking hard at three rocks; a fast gray boat with a searchlight coming around the point.
@@ -158,8 +158,8 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 3. Close, in a flash of lightning: the dark iron side of a big ship rising out of the sea, and high on its deck, under one lamp, the tall shape of a man in a long gray coat looking down.
 
 ## Chapter 33: To the Planes
-1. Night on a dark airfield: a long line of people running toward a big gray plane with its back ramp open and a dim red light inside; soldiers with painted faces running beside them; a thin boy holding a small book, and a bearded soldier helping a limping man in round glasses.
-2. Inside a dim plane lit red: people sitting close together on the floor; an old man standing at the front, holding a strap, his mouth open in prayer.
+1. Night on a dark airfield: a long line of men and boys running toward a big gray plane with its back ramp open and a dim red light inside; soldiers with painted faces running beside them; a thin boy holding a small book, and a bearded soldier helping a limping man in round glasses.
+2. Inside a dim plane lit red: men and boys sitting close together on the floor; an old man standing at the front, holding a strap, his mouth open in prayer.
 3. Small: a boy's hand on brown paper with a little honey on it, and a half-eaten piece of honey cake (no letters).
 
 ## Chapter 34: Kivi Climbs
@@ -188,9 +188,9 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 3. Small: a radio on a boat's dashboard, with a little light on it glowing in the dark.
 
 ## Chapter 39: The Page under the Lining
-1. Dawn on a porch by a calm sea: an old man with a white beard, a tired man with a bandaged hand, an old fisherman and four boys davening, facing the hills and the rising sun.
+1. Dawn on a porch by a calm sea: an old man with a white beard, a tired man with a bandaged hand, an old fisherman and four boys davening, all facing the same way, the rising sun on their left.
 2. Close: a boy's fingers lifting the corner of dark red cloth inside an old iron box, showing a thin tin plate and a folded white paper underneath.
-3. A kitchen table in morning light: an old man with a white beard touching a tiny gold key and a tiny silver key together, head to head; boys leaning in, listening (no letters on the keys; the designer adds them).
+3. A kitchen table in morning light: an old man with a white beard touching a tiny gold key and a tiny silver key together, head to head; boys leaning in, listening (the keys' heads turned away, so no letter shows).
 
 ## Chapter 40: Six Tammuz
 1. A long table from a kitchen out onto a porch at sunset, full of food and people: an old gray-bearded fisherman standing and speaking; an old man with a white beard; men and boys listening.

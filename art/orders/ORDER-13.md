@@ -285,7 +285,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Noam (9; ref ca-cast-boys, middle): tanned boy, dark curly hair with peyos tucked behind his ears, black kippah, olive-green quilted jacket, dark cargo pants, black boots, white tzitzis strings, confident grin.
 - Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 
-The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Night, a police car under dark pine trees: four boys and an old man crowded around a small glowing screen in the back seat; outside the window, a small drone rising into the dark. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Night, a police car under dark pine trees: a big bald policeman and a boy in front, three boys and an old man behind, all bent over a small glowing screen; outside the window, a small drone rising into the dark. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

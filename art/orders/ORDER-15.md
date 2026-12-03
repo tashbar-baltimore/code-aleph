@@ -176,7 +176,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Shaul (Book 4 flashbacks, 1976, about 45; new): short black beard, round glasses, black kippah, white shirt (later torn and gray), a pen in his pocket.
 - Young Benny (Book 4 flashbacks, 1976, 12; new): thin, big ears, short brown hair, small black kippah, striped shirt, white tzitzis strings.
 
-The picture: Night on a dark airfield: a long line of people running toward a big gray plane with its back ramp open and a dim red light inside; soldiers with painted faces running beside them; a thin boy holding a small book, and a bearded soldier helping a limping man in round glasses.
+The picture: Night on a dark airfield: a long line of men and boys running toward a big gray plane with its back ramp open and a dim red light inside; soldiers with painted faces running beside them; a thin boy holding a small book, and a bearded soldier helping a limping man in round glasses.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -192,7 +192,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described; police officers, pilots, soldiers and other men in uniform may be clean-shaven, with a uniform cap and no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-The picture: Inside a dim plane lit red: people sitting close together on the floor; an old man standing at the front, holding a strap, his mouth open in prayer.
+The picture: Inside a dim plane lit red: men and boys sitting close together on the floor; an old man standing at the front, holding a strap, his mouth open in prayer.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -519,7 +519,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Dod Eitan (Noam's father, from Book 2; ref ca-cast-dod-eitan, from order 3): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
 - Saba Benny (62, fisherman of Nahariya; ref ca-cast-book4-friends, right, from order 3): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
 
-The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Dawn on a porch by a calm sea: an old man with a white beard, a tired man with a bandaged hand, an old fisherman and four boys davening, facing the hills and the rising sun. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Dawn on a porch by a calm sea: an old man with a white beard, a tired man with a bandaged hand, an old fisherman and four boys davening, all facing the same way, the rising sun on their left. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -561,7 +561,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Elisha (Book 4's new friend, 11; ref ca-cast-book4-friends, left, from order 3): thin, sunburned, short black hair, black knitted kippah clipped tight, silver whistle on a cord, blue swim shirt, white tzitzis strings.
 - Zeidy (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 
-The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A kitchen table in morning light: an old man with a white beard touching a tiny gold key and a tiny silver key together, head to head; boys leaning in, listening (no letters on the keys; the designer adds them). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A kitchen table in morning light: an old man with a white beard touching a tiny gold key and a tiny silver key together, head to head; boys leaning in, listening (the keys' heads turned away, so no letter shows). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

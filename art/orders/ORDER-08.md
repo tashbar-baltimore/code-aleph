@@ -404,7 +404,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - The Gray Coat, Mr. Grell (ref ca-cast-graycoat): very tall and thin, gaunt clean-shaven face, long charcoal-gray wool overcoat, gray wool scarf, gray hat pulled low, a jagged white scar across the back of his right hand. Cold and still, never running.
 
-The picture: A very tall man in a long gray coat walking calmly away across sunny flat roofs, two boys running far behind him.
+The picture: A very tall man in a long gray coat walking calmly away across sunny flat roofs, far behind, Dod Eitan and four boys watching from a low roof.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

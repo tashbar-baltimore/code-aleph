@@ -268,7 +268,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described; police officers, pilots, soldiers and other men in uniform may be clean-shaven, with a uniform cap and no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-The picture: An old black iron box with four little blank wheels on the front (the designer adds the letters), on a piece of stiff black cloth.
+The picture: An old black iron box with four little wheels on the front, seen from above so no letters show, on a piece of stiff black cloth.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
