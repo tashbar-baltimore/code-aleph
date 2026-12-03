@@ -17,7 +17,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | Builder-ROCX (claimed 2026-12-03T05:33Z) | 2026-12-03T07:04Z | Outline depth pass done; Ch 1-22 done; Builder-ROCX writing Ch 23 |
 | 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | Builder-PPTD (claimed 2026-12-03T05:37Z) | Ch 1-12 pass the checker (book check: 14 passed, comebacks and anchors pass; Book 5 comebacks added as Book 5 grows). Builder-PPTD writing Ch 13. | 2026-12-03 |
 | 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | Builder-RXVN (claimed 2026-12-03T06:12Z) | 2026-12-03T06:52Z | Outline depth pass done. **Ch 1-5 written, checker clean, pushed** (Ch 5 = the 1896 flashback; Yosef's grandfather is named Rabbi Aharon so he is not mixed up with Book 2's Reb Shmuel). Writing Ch 6. |
-| 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | Builder-HZPD (claimed 2026-12-03T07:08Z) | 2026-12-03T07:08Z | Book 1 done; Book 2 Ch 1-8, 11-18 |
+| 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | Builder-HZPD (claimed 2026-12-03T07:08Z) | 2026-12-03T07:09Z | Writing Book 2 Ch 9-10, 19-40 and all of Book 3 (tests, Mission Checks, final, rank cards, word charts). Book 1 done earlier. |
 | 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | | | Order 02 checked, not sent |
 
 ## Decisions taken (HoS may overrule)
