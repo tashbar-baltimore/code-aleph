@@ -668,6 +668,13 @@ def pointing_uses(chapters, lex, upto=None):
                 else:
                     rows, _, _ = lex.lookup(tok)
                     rows = sorted(rows, key=lambda r: r["_level"])
+                    if len(rows) > 1 and not NIKUD.search(tok):
+                        # Same letters, two words (פה = פֶּה mouth / פֹּה here): printed bare, it is the
+                        # well-known one, so fix.py and the checker agree and never flip-flop.
+                        due_rows = [r for r in rows if unpointed_due(
+                            c.book, first_book.get(r["id"], c.book), counts.get(r["id"], 0) + 1)]
+                        if due_rows:
+                            rows = due_rows
                     if rows:
                         seen = [r for r in rows if counts.get(r["id"])]
                         key = max(seen, key=lambda r: counts[r["id"]])["id"] if seen else rows[0]["id"]
