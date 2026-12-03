@@ -14,7 +14,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 2 | Book 2 finish: Hatikvah out (bible, HoS decision 1), every Book 2 flag, Book 1 comebacks and anchor words, `fix.py --book 2`, depth pass Ch 9-10 and 19-40, checker clean | books/book-2 | 3 | Builder-RXVN (claimed 2026-12-03T05:33Z) | 2026-12-03T05:33Z | Ch 1-8, 11-18 depth done; Builder-RXVN working |
 | 3 | Book 3: depth pass on the outline, then Ch 1-40 | books/book-3 | 4 | Builder-HZPD (claimed 2026-12-03T05:33Z) | 2026-12-03T05:33Z | Outline, Ch 1-2; Builder-HZPD working |
 | 4 | Book 4: depth pass on the outline, then Ch 1-40 | books/book-4 | 5 | Builder-RZHT (claimed 2026-12-03T05:35Z) | 2026-12-03T05:35Z | Outline, Ch 1-2; Builder-RZHT working |
-| 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | | | Outline |
+| 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | Builder-ROCX (claimed 2026-12-03T05:33Z) | 2026-12-03T05:33Z | Outline; Builder-ROCX working |
 | 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | | | Outline, Ch 1 |
 | 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | | | Outline |
 | 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | | | Book 1 done; Book 2 Ch 1-8, 11-18 |
