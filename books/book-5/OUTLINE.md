@@ -10,7 +10,7 @@ Writer: account 6. Depth pass and chapters: Builder-ROCX (lane 5, from 2026-12-0
 
 **Time:** ten days, from the night of 26 Iyar to the night after Shavuos (6 Sivan), in Yerushalayim. (Yeshivish families, HoS 2026-12-03: the book names the dates by the Hebrew calendar only, never "Yom Yerushalayim" as a holiday; 28 Iyar is "the day in 1967 when Jews came back to the Old City" and Binyamin's day to say Tehillim for Yonatan.) One Shabbos falls in the middle (Ch 23). The year is not named.
 
-**New friend:** **Tzuriel Sela**, 12, Binyamin's grandson, an orphan who lives with him in the Jewish Quarter. Knows half of Tanach by heart, knows every roof and alley of the Old City, trusts nobody at first. Looks: thin, red hair, freckles, white shirt, black kippah, a canvas bag with his own Tanach.
+**New friend:** **Tzuriel Sela**, 12, Binyamin's grandson, an orphan (his mother died; his father works far away all week) who lives with him in the Jewish Quarter. Knows half of Tanach by heart, knows every roof and alley of the Old City, trusts nobody at first. Looks: thin, red hair, freckles, white shirt, black kippah, a canvas bag with his own Tanach.
 
 **Other new people:**
 - **Binyamin Sela**, about 79, Zeidy's oldest friend and a Keeper. In 1967 he was a 20-year-old in the 55th Paratroopers Brigade (made-up hero). Now in hospital after a stroke; speaks again only near the end. Looks: white crew-cut, big hands, faded red paratrooper beret on the bedside table.
@@ -152,7 +152,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - Code: the pinholes. The Code corner gives the letters in order; the boy reads the word before Kivi does.
 
 **4. The Boy with the Stick**
-- What happens: Morning. The boys go to Binyamin's tiny apartment in the Jewish Quarter. The door is smashed and the rooms are torn apart. A red-haired boy jumps out of a closet swinging a stick: Tzuriel Sela, 12, Binyamin's grandson, an orphan who lives with him. He knows half of Tanach by heart and trusts nobody.
+- What happens: Morning. The boys go to Binyamin's tiny apartment in the Jewish Quarter. The door is smashed and the rooms are torn apart. A red-haired boy jumps out of a closet swinging a stick: Tzuriel Sela, 12, Binyamin's grandson, whose mother died and who lives with him. He knows half of Tanach by heart and trusts nobody.
 - Cliffhanger: Tzuriel has the missing page: "סָבָא tore it out a year ago and said: if I fall, give it to the boy with the red scarf." From the window, they see the Gray Coat in the courtyard below, and a neighbor pointing up at them.
 - Wonder: Tzuriel vanishes into a wall: the back of the closet swings on a hidden pivot when you press a tile with a ש (a Keeper door; Tzuriel shows how the pin works).
 - New words: יָתוֹם, אַמִּיץ, שָׂנֵא, בָּטַח
