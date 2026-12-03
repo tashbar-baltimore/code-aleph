@@ -30,6 +30,11 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 - **Saba Benny** (62, fisherman of Nahariya; ref ca-cast-book4-friends, right, from order 3): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
 - **Ari** (Noam's older brother, Book 2, 13; new): tall and thin, dark curly hair like Noam, new black hat, white shirt, dark pants, white tzitzis strings.
 - **Benny the guide** (Book 2 only; new): young man, short beard, baseball cap over a kippah, camera bag, very white sneakers.
+- **Amos** (Book 4, police inspector of the sea unit; new): big, bald under a knitted kippah, gray beard, strong hands; in the storm chapters an old yellow fisherman's coat.
+- **Gadi** (Book 4, diver and guide; new): thin, red beard, knitted kippah, wetsuit or a guide's shirt.
+- **Moti** (Book 4, police officer; new): short and strong, short black beard, black kippah, laughs a lot.
+- **Shaul** (Book 4 flashbacks, 1976, about 45; new): short black beard, round glasses, black kippah, white shirt (later torn and gray), a pen in his pocket.
+- **Young Benny** (Book 4 flashbacks, 1976, 12; new): thin, big ears, short brown hair, small black kippah, striped shirt, white tzitzis strings.
 - **The Collector** (before Book 6): only a shadow, never a face.
 
 The boys age one year per book: Book N, Kivi is 7 + N.

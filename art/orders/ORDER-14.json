@@ -1,0 +1,326 @@
+{
+ "number": "14",
+ "title": "Book 4, Chapters 21-30",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-4/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b4-ch21-1",
+   "line": "b4-ch21-1",
+   "where": "Ch 21 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Elisha"
+   ],
+   "desc": "Dusk on an empty beach: a thin boy at the edge of the water, holding a flashlight high over his head; far out on the dark water, a small rowing boat with one old man in it, the oars still. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch21-2",
+   "line": "b4-ch21-2",
+   "where": "Ch 21, half page",
+   "shape": "3:2",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Night, on wet sand: an old fisherman in a sweater sitting with his head bowed; an old man with a white beard beside him; four boys sitting around them in a ring. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch21-3",
+   "line": "b4-ch21-3",
+   "where": "Ch 21, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Far out at sea, a ship's searchlight blinking, seen through a car window."
+  },
+  {
+   "file": "ca-b4-ch22-1",
+   "line": "b4-ch22-1",
+   "where": "Ch 22 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Amos"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A beach before dawn, gray light: a big bald man kneeling and laying a rope in the wet sand in the shape of a long ship; around him three big quiet fishermen in sweaters, an old man with a white beard, and four boys watching. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch22-2",
+   "line": "b4-ch22-2",
+   "where": "Ch 22, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 4: Kivi is 11. A kitchen at night: an old man with a white beard holding a phone out to a boy in pajamas on the stairs. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch22-3",
+   "line": "b4-ch22-3",
+   "where": "Ch 22, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. An old brass compass in a boy's open hand, its needle pointing north. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch23-1",
+   "line": "b4-ch23-1",
+   "where": "Ch 23 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shaul",
+    "Young Benny"
+   ],
+   "desc": "Inside a hot, crowded room: a thin boy holding a small open book; a young man with a thin face bending over him, frowning at a blank inside cover; a bearded man in round glasses sitting calmly beside the boy."
+  },
+  {
+   "file": "ca-b4-ch23-2",
+   "line": "b4-ch23-2",
+   "where": "Ch 23, half page",
+   "shape": "3:2",
+   "cast": [
+    "Young Benny"
+   ],
+   "desc": "Afternoon in the same room: the bearded man and the boy bent over the little book together, the man's finger under a line; tired men sitting on the floor around them."
+  },
+  {
+   "file": "ca-b4-ch23-3",
+   "line": "b4-ch23-3",
+   "where": "Ch 23, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A dark window at night, three small stars over a flat, dark airfield."
+  },
+  {
+   "file": "ca-b4-ch24-1",
+   "line": "b4-ch24-1",
+   "where": "Ch 24 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Amos",
+    "Gadi",
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. Night under a white cliff: a small fishing boat with no lights; a boy in a life vest and a yellow helmet climbing a rope up the wet rock, a red-bearded man above him at the mouth of a dark square hole, a big bald man below. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch24-2",
+   "line": "b4-ch24-2",
+   "where": "Ch 24, half page",
+   "shape": "3:2",
+   "cast": [
+    "Amos",
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. Inside a dark railway tunnel: rusty rails and rotten wooden ties; a boy in a yellow helmet kneeling by the bottom row of big square stones along the left wall, his lamp on one stone; a big bald man kneeling beside him with a knife. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch24-3",
+   "line": "b4-ch24-3",
+   "where": "Ch 24, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old black iron box with four little blank wheels on the front (the designer adds the letters), on a piece of stiff black cloth."
+  },
+  {
+   "file": "ca-b4-ch25-1",
+   "line": "b4-ch25-1",
+   "where": "Ch 25 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12. Dawn at the foot of a white cliff: a small fishing boat; a dark curly-haired boy in a life vest throwing a heavy black box over the side; a thin boy kneeling at the side, looking hard at three rocks; a fast gray boat with a searchlight coming around the point. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch25-2",
+   "line": "b4-ch25-2",
+   "where": "Ch 25, half page",
+   "shape": "3:2",
+   "cast": [
+    "Amos"
+   ],
+   "desc": "A big bald policeman standing between rusty rails in a dark tunnel, holding a huge flashlight; in its white beam, three men holding long iron bars, blinking. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch25-3",
+   "line": "b4-ch25-3",
+   "where": "Ch 25, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. A gloved hand resting on the shoulder of a boy in a yellow helmet, at the mouth of a tunnel over the sea. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch26-1",
+   "line": "b4-ch26-1",
+   "where": "Ch 26 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Amos",
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. A police boat in clear green morning water under a white cliff: a boy in a life vest and a big bald man leaning back, holding a rope that goes down into the water; a thin boy at the front, pointing at three rocks; far below, a diver and silver bubbles. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch26-2",
+   "line": "b4-ch26-2",
+   "where": "Ch 26, half page",
+   "shape": "3:2",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A kitchen table: an old man with a white beard lifting the edge of a small book's cover with a thin knife; four boys leaning in to look; a clean cloth under the book. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch26-3",
+   "line": "b4-ch26-3",
+   "where": "Ch 26, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A tiny flat black square with a little green light, held in tweezers."
+  },
+  {
+   "file": "ca-b4-ch27-1",
+   "line": "b4-ch27-1",
+   "where": "Ch 27 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A kitchen table in late afternoon light: an old black iron box with four little wheels; four boys and two old men around it; a boy turning one wheel with shaking fingers. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch27-2",
+   "line": "b4-ch27-2",
+   "where": "Ch 27, small",
+   "shape": "1:1",
+   "cast": [
+    "Zeidy"
+   ],
+   "desc": "An old man with a white beard holding the plain inside cover of a small open book high above a candle; faint brown marks appearing on the page (the designer adds the letters). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch27-3",
+   "line": "b4-ch27-3",
+   "where": "Ch 27, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A white cloth spread over a box on a table, and beside it a small tin charity box."
+  },
+  {
+   "file": "ca-b4-ch28-1",
+   "line": "b4-ch28-1",
+   "where": "Ch 28 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shaul",
+    "Young Benny"
+   ],
+   "desc": "Night inside a dark, crowded room: a bearded man in round glasses lying over a thin boy on the floor, covering him with his whole body; around them, men lying flat with their hands over their heads; an orange glow in the broken window."
+  },
+  {
+   "file": "ca-b4-ch28-2",
+   "line": "b4-ch28-2",
+   "where": "Ch 28, half page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A doorway lit from behind by orange light: the dark shape of a young soldier, one hand raised, calling into the room."
+  },
+  {
+   "file": "ca-b4-ch28-3",
+   "line": "b4-ch28-3",
+   "where": "Ch 28, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Benny"
+   ],
+   "desc": "A boy's two hands pressed flat on a small brown book on a dusty floor."
+  },
+  {
+   "file": "ca-b4-ch29-1",
+   "line": "b4-ch29-1",
+   "where": "Ch 29 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11. A small shul by the sea on Shabbos morning: a Torah open on the bimah; a boy standing near it, listening hard; at the back, an old gray-bearded fisherman with wet eyes. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch29-2",
+   "line": "b4-ch29-2",
+   "where": "Ch 29, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. An old blue back door with peeling paint; a boy bending close to four small curly letters carved above the handle (the designer adds the letters). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch29-3",
+   "line": "b4-ch29-3",
+   "where": "Ch 29, half page",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy",
+    "Saba Benny",
+    "Shimmy"
+   ],
+   "desc": "Book 4: Shimmy is 11. Night, Havdalah: an old man with a white beard holding a cup of wine; a boy with glasses holding a braided candle; an old fisherman with his hand on a boy's shoulder; on the table, an iron box with four little wheels. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch30-1",
+   "line": "b4-ch30-1",
+   "where": "Ch 30 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Elisha",
+    "Zeidy"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. A dark kitchen lit only by moonlight: an old man with a white beard holding a tiny silver key on his open palm; the letter on its round head glows faint green (the designer adds the letter); boys' faces leaning in around him. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch30-2",
+   "line": "b4-ch30-2",
+   "where": "Ch 30, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11. An old gray-bearded fisherman bending over an old yellow page on a kitchen table, his big finger under a line; a boy leaning close beside him, whispering. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch30-3",
+   "line": "b4-ch30-3",
+   "where": "Ch 30, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A little bundle of dark red cloth opened on a table, full of brown cloves."
+  }
+ ]
+}

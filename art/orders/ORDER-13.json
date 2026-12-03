@@ -1,0 +1,310 @@
+{
+ "number": "13",
+ "title": "Book 4, Chapters 11-20",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-4/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b4-ch11-1",
+   "line": "b4-ch11-1",
+   "where": "Ch 11 opener, full page",
+   "shape": "2:3",
+   "cast": [],
+   "desc": "Night: five heads in life vests in a narrow channel of black water between two rocks, a rope running between them; all around their arms the water glows with soft blue sparks; above, the white cliff and stars."
+  },
+  {
+   "file": "ca-b4-ch11-2",
+   "line": "b4-ch11-2",
+   "where": "Ch 11, half page",
+   "shape": "3:2",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "The Gray Coat",
+    "Gadi"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Inside a dark railway tunnel: a red-bearded man in a diver's watch standing in front of four boys with his arms out, a flashlight beam on him from a tall man in a long gray coat. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch11-3",
+   "line": "b4-ch11-3",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 4: Shimmy is 11. A thin boy on a dark beach wiping his glasses on a wet shirt, smiling. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch12-1",
+   "line": "b4-ch12-1",
+   "where": "Ch 12 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11. Dawn on a porch above the sea: an old gray-bearded fisherman and a boy sitting side by side on the top step, shoulders touching; far up the coast, a thin old lighthouse on a dark point. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch12-2",
+   "line": "b4-ch12-2",
+   "where": "Ch 12, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11. A kitchen table: an old man's scarred hand holding a pencil over the blank margin of a newspaper (the designer sets three small Rashi letters there); a boy copying them. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch12-3",
+   "line": "b4-ch12-3",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [
+    "Saba Benny"
+   ],
+   "desc": "An old fisherman in a faded cap standing at a back door, turning his cap in his hands. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch13-1",
+   "line": "b4-ch13-1",
+   "where": "Ch 13 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Young Benny"
+   ],
+   "desc": "A crowded small hall in an old terminal at night: men and boys sitting on the floor against cracked walls; in the corner a white-haired old man on a wooden box, his sleeve pushed up (his arm turned away from us, nothing shows); a thin boy watching him."
+  },
+  {
+   "file": "ca-b4-ch13-2",
+   "line": "b4-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "1:1",
+   "cast": [
+    "Shaul",
+    "Young Benny"
+   ],
+   "desc": "A bearded man in round glasses holding a small open book up toward a single bulb high on a wall, a tiny silver needle between his fingers; a boy's face beside him in the shadow."
+  },
+  {
+   "file": "ca-b4-ch13-3",
+   "line": "b4-ch13-3",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A silver pen cap, open, with a thin needle hidden in its clip."
+  },
+  {
+   "file": "ca-b4-ch14-1",
+   "line": "b4-ch14-1",
+   "where": "Ch 14 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "Amos"
+   ],
+   "desc": "Book 4: Kivi is 11. Night in the pine hills: a police car parked under dark trees on a curve of road; in the back, a boy with heavy binoculars to his eyes, an old man with a white beard beside him; across a small valley, a big white villa with a red roof and a high wall. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch14-2",
+   "line": "b4-ch14-2",
+   "where": "Ch 14, half page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Through binoculars (a round view): a dark window, and inside it on a shelf behind glass a small brown book and, beside it, a tiny cold green glow (the designer shapes the glow; no letter drawn in the art)."
+  },
+  {
+   "file": "ca-b4-ch14-3",
+   "line": "b4-ch14-3",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 4: Shimmy is 11. A boy holding up a phone in a fat rubber case; a map with a blinking dot on the screen (seen from the side, nothing readable). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch15-1",
+   "line": "b4-ch15-1",
+   "where": "Ch 15 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Elisha",
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Night, a police car under dark pine trees: four boys and an old man crowded around a small glowing screen in the back seat; outside the window, a small drone rising into the dark. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch15-2",
+   "line": "b4-ch15-2",
+   "where": "Ch 15, half page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "From high above (the drone's view): a white villa with a red roof on a wooded hill; behind it a zig-zag path down through the trees to a tiny pale beach, a wooden pier and a low dark boat; two small figures carrying boxes."
+  },
+  {
+   "file": "ca-b4-ch15-3",
+   "line": "b4-ch15-3",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Moti"
+   ],
+   "desc": "A cheerful short policeman in a black kippah grinning over the seat of a car, holding out a bottle of water. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch16-1",
+   "line": "b4-ch16-1",
+   "where": "Ch 16 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "The Gray Coat"
+   ],
+   "desc": "Book 4: Kivi is 11. Night on a road in the pine hills: a tall pale man in a long gray coat bending to look in the window of a police car; on the car's hood, a small brown book; inside, a boy's frightened face close to the glass. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch16-2",
+   "line": "b4-ch16-2",
+   "where": "Ch 16, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "Amos"
+   ],
+   "desc": "Book 4: Kivi is 11. Inside a quiet room: an open glass cabinet, an empty velvet shelf with the faint shape where something lay; a big bald policeman with a torn jacket, an old man with a white beard, and a boy looking at it. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch16-3",
+   "line": "b4-ch16-3",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. A boy holding a little worn book up to his nose, frowning. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch17-1",
+   "line": "b4-ch17-1",
+   "where": "Ch 17 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Elisha"
+   ],
+   "desc": "Night, a police car on a road in the pines: a huge black dog lying on the road beside it, its nose on its paws, its head tilted; inside, a thin sunburned boy holding a small silver whistle to his lips at a cracked-open window. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch17-2",
+   "line": "b4-ch17-2",
+   "where": "Ch 17, half page",
+   "shape": "3:2",
+   "cast": [
+    "Elisha",
+    "Saba Benny"
+   ],
+   "desc": "On a porch under a lamp: an old gray-bearded fisherman holding a small brown book against his chest with both scarred hands, his eyes closed; a thin boy beside him with his hand on his arm. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch17-3",
+   "line": "b4-ch17-3",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. A boy's thumb pressing on the spine of a small worn book. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch18-1",
+   "line": "b4-ch18-1",
+   "where": "Ch 18 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shaul",
+    "Young Benny"
+   ],
+   "desc": "Friday evening in a crowded, shabby room: a bearded man in round glasses and a torn gray shirt standing facing a cracked wall, his hands over his eyes; a thin boy beside him; around them, tired men sitting on coats on the floor, some lifting their heads to sing."
+  },
+  {
+   "file": "ca-b4-ch18-2",
+   "line": "b4-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "A man's hand writing with the tip of a match on the plain inside cover of a small book; beside it a pen cap holding a few drops of orange juice; the page looks blank."
+  },
+  {
+   "file": "ca-b4-ch18-3",
+   "line": "b4-ch18-3",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Two hard white rolls on a handkerchief, and a twist of paper with salt."
+  },
+  {
+   "file": "ca-b4-ch19-1",
+   "line": "b4-ch19-1",
+   "where": "Ch 19 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Noam",
+    "Elisha",
+    "Zeidy"
+   ],
+   "desc": "Book 4: Noam is 12. A kitchen in the morning: a boy with his head down on his arms on the table, crying; a thin boy standing behind him with a hand on his back; an old man with a white beard taking off his glasses; plates of cold eggs. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch19-2",
+   "line": "b4-ch19-2",
+   "where": "Ch 19, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 4: Kivi is 11. Night: a boy at a little desk holding a page of a small open book up to a lamp; tiny points of light shine through the margin of the page like stars. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch19-3",
+   "line": "b4-ch19-3",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A hand wrapped in a white bandage, the fingertips just showing."
+  },
+  {
+   "file": "ca-b4-ch20-1",
+   "line": "b4-ch20-1",
+   "where": "Ch 20 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Saba Benny",
+    "Shimmy"
+   ],
+   "desc": "Book 4: Shimmy is 11. A kitchen table in the morning: a lamp pulled low on its chain; one boy holding up a page of a small book in front of the lamp, another boy looking through it, a third turning pages by the corner, a boy with glasses writing on a long strip of paper; an old fisherman pointing with his finger. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise."
+  },
+  {
+   "file": "ca-b4-ch20-2",
+   "line": "b4-ch20-2",
+   "where": "Ch 20, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "A page held to a lamp, the print showing through backwards, and a few tiny points of light in the white margin."
+  },
+  {
+   "file": "ca-b4-ch20-3",
+   "line": "b4-ch20-3",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An empty bedroom with a neatly made bed, an open window, and a folded paper on the pillow."
+  }
+ ]
+}

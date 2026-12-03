@@ -31,8 +31,17 @@ WHO_BOOK = {
         (r'old man in a black hat|one with a carved cane', 'Zeidy'), (r'baseball cap', 'Benny the guide'),
         (r'army-green jacket', 'Dod Eitan'), (r'four (small |wet |soaked )?boys', 'Yair')],
     3: [(r'binoculars', 'Yechiel'), (r'Yemenite head covering|shash|striped robe', 'Saba Saadia')],
-    4: [(r'whistle', 'Elisha'), (r'fisherman', 'Saba Benny')],
+    4: [(r'whistle|sunburned boy', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman|fisherman with', 'Saba Benny'),
+        (r'\bAmos\b|big bald (man|policeman)', 'Amos'), (r'\bGadi\b|red beard|red-bearded', 'Gadi'),
+        (r'\bMoti\b|short policeman|policeman at the wheel', 'Moti'),
+        (r'boy (in|with) (a|an|his) (life (vest|jacket)|yellow (cap|helmet))|boy with wavy brown hair', 'Kivi'),
+        (r'dark curly-haired boy', 'Noam'), (r'boy with glasses', 'Shimmy'),
+        (r'tired man with a bandaged hand|tired man sitting|tired man.s wrists|man sitting on the floor of a bare room', 'Dod Eitan'),
+        (r'round glasses|\bShaul\b', 'Shaul'), (r'Benny, 12|thin boy holding a small book|thin boy beside him|thin boy on the floor|\bBenny\b(?! Peretz)', 'Young Benny')],
 }
+_ov = ROOT / 'art' / 'orders' / 'cast-overrides.json'
+OVERRIDES = json.loads(_ov.read_text()) if _ov.exists() else {}
+SEASON = {4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
 FLASHBACK = re.compile(r'\b(19[0-9]{2})\b')
 
 
@@ -76,32 +85,44 @@ def picture(book, ch, k, text):
     for pat, name in WHO:
         if re.search(pat, text) and name not in cast:
             cast.append(name)
+    if book == 4 and re.search(r"(fisherman's|old man's) scarred hand|scarred hands", text):
+        cast = [c for c in cast if c != 'The Gray Coat']
     for pat, name in WHO_BOOK.get(book, []):
         if re.search(pat, text) and name not in cast:
             cast.append(name)
     if re.search(r'\b(three|the|four) (small |wet |soaked )?boys\b', text):
-        for n in ('Kivi', 'Noam', 'Shimmy'):
+        for n in (('Kivi', 'Noam', 'Shimmy', 'Elisha') if book == 4 and 'four' in text else ('Kivi', 'Noam', 'Shimmy')):
             if n not in cast:
                 cast.insert(0, n)
     old = FLASHBACK.search(text)
-    past = (old and int(old.group(1)) < 2000) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
+    past = (old and int(old.group(1)) < 2000) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
     if past and book == 2:
         if re.search(r'old man with a (long )?(gray|white) beard|old bookbinder', text):
             cast = [c for c in cast if c != 'Zeidy'] + (['Reb Shmuel'] if 'Reb Shmuel' not in cast else [])
         if re.search(r'boy of eleven|thin boy in a cap', text) and 'Young Mordechai' not in cast:
             cast.append('Young Mordechai')
     if past:  # a flashback: today's cast is not in it
-        cast = [c for c in cast if c not in ('Kivi', 'Noam', 'Shimmy', 'Zeidy', 'Abba', 'Dod Eitan', 'Elisha', 'Yair', 'Benny the guide')]
+        cast = [c for c in cast if c not in ('Kivi', 'Noam', 'Shimmy', 'Zeidy', 'Abba', 'Dod Eitan', 'Elisha', 'Yair', 'Benny the guide',
+                                             'Saba Benny', 'Amos', 'Gadi', 'Moti')]
+        if book == 4 and re.search(r'thin boy|\bboy\b', text) and 'Young Benny' not in cast:
+            cast.append('Young Benny')
         if book == 2:
             cast = ['Young Yosef Chai' if c == 'Yosef Chai' else c for c in cast]
             if re.search(r'two (barefoot |dusty )?boys|boys watching|boys of 1948', text, re.I):
                 cast += [c for c in ('Young Mordechai', 'Young Yosef Chai') if c not in cast]
+    if not past and book == 4:
+        cast = [c for c in cast if c not in ('Shaul', 'Young Benny')]
+    over = OVERRIDES.get(f'b{book}-ch{ch}-{k}')
+    if over is not None:
+        cast = over
     ages = []
     if 'Kivi' in cast: ages.append(f'Kivi is {7 + book}')
     if 'Noam' in cast: ages.append(f'Noam is {8 + book}')
     if 'Shimmy' in cast: ages.append(f'Shimmy is {7 + book}')
     if ages and book > 1:
         desc = f'Book {book}: {", ".join(ages)}. ' + desc
+    if book in SEASON and not past and cast:
+        desc += ' ' + SEASON[book]
     return {'file': f'ca-b{book}-ch{ch}-{k}', 'line': f'b{book}-ch{ch}-{k}', 'where': where,
             'shape': shape, 'cast': cast, 'desc': desc}
 
