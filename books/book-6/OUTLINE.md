@@ -398,7 +398,7 @@ The Collector shows his face: Mr. Julian Thorne. Grell steps from the dark with 
 ## Part 4: The Choice (31-40)
 
 ### 31. הַהַצָּעָה — The Offer
-Thorne tells his story: forty years ago, a rich young man, he offered poor young Zeidy a bag of money for one old sefer; Zeidy said 'It is not for sale. It is for learning.' Nobody had ever told Thorne no. Thorne offers Kivi everything if he joins him. Kivi says no. Thorne locks them in with the sefarim and goes up.
+Thorne tells his story: fifty years ago, a rich young man, he offered poor young Zeidy a bag of money for one old sefer; Zeidy said 'It is not for sale. It is for learning.' Nobody had ever told Thorne no. Thorne offers Kivi everything if he joins him. Kivi says no. Thorne locks them in with the sefarim and goes up.
 - **Cliffhanger:** They smell smoke: Thorne has set the wooden stair on fire.
 - **New words:** עָנִי (poor), אֶבְיוֹן (needy), דַּל (poor, weak), טָמֵא (impure)
 - **Review words:** עוֹרֵב מִבְצָר חֹרֶף שֹׁעֵר הִקְשִׁיב פָּדָה נִצַּח נְמָלָה גֹּרֶן דָּגָן חִטָּה שְׂעֹרָה פָּעַל הִצְלִיחַ יָצַר יָרֵא אָרַר תַּם הֶחֱרִים מֵעֶה
