@@ -110,7 +110,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, no wo
 ## Chapter 23: Following on Shabbos
 1. Two-page spread: a dim stone hall under the Hurva, one small Shabbos light far behind; Kivi in his red scarf pressing his ear to an old, rusty, arm-thick metal pipe that runs up the rough wall, eyes wide.
 2. Small: Benny in a black hat and dusty white sneakers walking past a dark niche, where Kivi crouches very small against the stone.
-3. Small, last page: a very tall man in a long gray coat and low hat stepping out of the shadow by a door, his scarred hand on the handle, smiling down.
+3. Small, last page: a very tall man in a long gray coat and low hat stepping out of the shadow at the foot of a stone stair, his scarred hand on the rail, smiling down.
 
 ## Chapter 24: The Gray Coat Speaks
 1. Two-page spread: a dim stone corridor under the shul; a very tall man in a long gray coat leaning in the doorway, holding a glowing phone out toward Kivi, who stands pressed against the wall in his red scarf, chin up.
