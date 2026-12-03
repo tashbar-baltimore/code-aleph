@@ -120,7 +120,7 @@ As the story bible decides, the Collector is **Mr. Julian Thorne** (in the Hebre
 - Airplane: צִפּוֹר שֶׁל בַּרְזֶל. Jeep or truck: עֲגָלָה שֶׁל בַּרְזֶל (after ch 4). The Collector's phone: כְּלִי קָטָן, "a voice from a little box".
 - Grell's scar: בָּרָק לָבָן עַל הַיָּד. Zeidy: זֵיידִי. Dod Eitan: דּוֹד אֵיתָן. Grandfather of Noam: אֲבִי אָבִי.
 - Words that are NOT on the list and must be avoided: week, quiet, fear (פַּחַד), car, phone, plane, bridge, clock, bag, which (אֵיזֶה), middle (אֶמְצַע: use בְּתוֹךְ / חֲצִי), paper, picture, word (מִלָּה: use דָּבָר), verse (פָּסוּק: say "the words of the navi"), end (סוֹף: use קָצֶה / קֵץ).
-- Homographs the checker may mix up: שַׁעַר / שֹׁעֵר / שֵׂעָר; כַּלָּה / כֻּלָּה; שָׁנִי / שְׁנֵי; נָע / נֹעַם; יָרֵא.
+- Homographs the checker may mix up: שַׁעַר / שֹׁעֵר / שֵׂעָר (in the story the gatekeeper is spelled in full, שׁוֹעֵר / הַשּׁוֹעֵר, so it stays apart from שער "gate" when nekudos drop; FORMS.csv has it); כַּלָּה / כֻּלָּה; שָׁנִי / שְׁנֵי; נָע / נֹעַם; יָרֵא.
 - Glosses: only this book's new (level 6) words, the first 3 times they appear in the book, all in the chapter that teaches them. Never use a level-6 word before its chapter.
 
 ## Real history in the flashbacks (checked; sources at the end)
