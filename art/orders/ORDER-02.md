@@ -1,8 +1,8 @@
-# Order 02 · CHECKED by account 1 (2026-12-02), NOT YET SENT: email with attachments was over the 10 MB limit; waiting for the HoS
+# Order 02 · SENT 2026-12-03 by Builder-RZHT to the image account (prompts as a text file + small JPEG copies of the 3 reference pictures, under 1 MB in all). Waiting for pictures.
 
 Book 1, Chapters 2-10, and the Hidden Library map. 22 pictures.
 
-Chapters 2-5 come from their written Pictures lines. Chapters 6-10 are not written yet; these pictures follow the outline, and I will change a line if the chapter changes before the order is sent.
+Chapters 2-10 are written now. Every picture follows that chapter's written Pictures lines (Ch 9 and 10 were changed on 2026-12-03 by Builder-RZHT to match the written chapters).
 
 Attach the approved reference pictures named in each prompt (art/pics). Every picture comes back to account 9 to be checked against this order and the picture rules before it goes in a book.
 
@@ -25,10 +25,10 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 | 15 | ca-b1-ch7-breath | Ch 7, small | 3:2 | ordered |
 | 16 | ca-b1-ch8-closet | Ch 8 opener, full page | 2:3 | ordered |
 | 17 | ca-b1-ch8-empty-wall | Ch 8, small | 3:2 | ordered |
-| 18 | ca-b1-ch9-oldest-shul | Ch 9 opener, two-page spread (keep faces away from the center) | 16:9 | ordered |
-| 19 | ca-b1-ch9-step | Ch 9, small | 3:2 | ordered |
-| 20 | ca-b1-ch10-locked-in | Ch 10 opener, full page | 2:3 | ordered |
-| 21 | ca-b1-ch10-ice-crack | Ch 10, small | 1:1 | ordered |
+| 18 | ca-b1-ch9-basement | Ch 9 opener, two-page spread (keep faces away from the center) | 16:9 | ordered |
+| 19 | ca-b1-ch9-thorne | Ch 9, small | 3:2 | ordered |
+| 20 | ca-b1-ch10-locked-in | Ch 10 opener, two-page spread (keep faces away from the center) | 16:9 | ordered |
+| 21 | ca-b1-ch10-beam | Ch 10, small | 3:2 | ordered |
 | 22 | ca-map-hidden-library | Endpapers, all 7 books (cut into 7 pieces by the designer; one piece per book) | 3:2 | ordered |
 
 ## Full prompts
@@ -328,7 +328,7 @@ The picture: Old faded wallpaper with a few old framed photographs (blurred figu
 Shape: 3:2.
 ```
 
-### 18. ca-b1-ch9-oldest-shul (16:9, Ch 9 opener, two-page spread (keep faces away from the center))
+### 18. ca-b1-ch9-basement (16:9, Ch 9 opener, two-page spread (keep faces away from the center))
 
 Attach: ca-cast-boys.png
 
@@ -341,16 +341,13 @@ Who is in it (keep their looks exactly):
 - Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 - Noam (9; ref ca-cast-boys, middle): tanned boy, dark curly hair with peyos tucked behind his ears, black kippah, olive-green quilted jacket, dark cargo pants, black boots, white tzitzis strings, confident grin.
 - Shimmy (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
-- Rebbe (Kivi's teacher; new): man in his 50s, black beard with gray in it, black hat, glasses, dark suit.
-- Mr. Julian Thorne (the museum's donor; new, no reference yet): tall, about 60, neat short silver beard, silver hair, warm smile, camel-colored wool coat, gray silk scarf, brown leather gloves. Looks kind and rich. Never show a ring on him.
-- Mr. Pike (museum guard; new): heavy-set man, short dark beard, gray guard's uniform with no badge text, a black ring on his hand.
 
-The picture: Inside a grand old 1845 shul that is now a museum: tall white columns, an empty upper gallery, tall arched windows, snow light pouring in, a carved wooden aron. A class of boys follows their Rebbe. Mr. Thorne leads the tour with a sweeping, friendly arm. Mr. Pike stands by a door. Kivi has turned away from the group, counting the doors.
+The picture: The low stone basement of an old 1845 shul, dim and dusty. Kivi crouches on a narrow old wooden staircase, his fingertips on a tiny carved mark on one step (a small blank shape; the designer sets the letter). Noam crouches beside him. Shimmy holds a small silver flashlight, its beam on the step. Behind them, the black arched mouth of an old brick matzah oven. Cold light from a high little window.
 
 Shape: 16:9.
 ```
 
-### 19. ca-b1-ch9-step (3:2, Ch 9, small)
+### 19. ca-b1-ch9-thorne (3:2, Ch 9, small)
 
 Attach: ca-cast-boys.png
 
@@ -360,16 +357,17 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their looks exactly):
+- Mr. Julian Thorne (the museum's donor; new, no reference yet): tall, about 60, neat short silver beard, silver hair, warm smile, camel-colored wool coat, gray silk scarf, brown leather gloves. Looks kind and rich. Never show a ring on him.
 - Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 - Noam (9; ref ca-cast-boys, middle): tanned boy, dark curly hair with peyos tucked behind his ears, black kippah, olive-green quilted jacket, dark cargo pants, black boots, white tzitzis strings, confident grin.
 - Shimmy (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
 
-The picture: Narrow old wooden basement stairs in dim light. One step is carved with a tiny border and a small blank gold-painted shape in its middle (the designer sets the letter). Kivi's sneaker rests on it; Noam and Shimmy lean down, listening hard.
+The picture: The dim basement of an old shul museum. Mr. Thorne, tall, silver-haired, in his camel coat and brown leather gloves, smiles warmly down at Kivi. Behind them, the boys lean over the wooden rail around an old mikvah pit dug up from the stone floor.
 
 Shape: 3:2.
 ```
 
-### 20. ca-b1-ch10-locked-in (2:3, Ch 10 opener, full page)
+### 20. ca-b1-ch10-locked-in (16:9, Ch 10 opener, two-page spread (keep faces away from the center))
 
 Attach: ca-cast-boys.png
 
@@ -379,30 +377,27 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their looks exactly):
-- Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 - Noam (9; ref ca-cast-boys, middle): tanned boy, dark curly hair with peyos tucked behind his ears, black kippah, olive-green quilted jacket, dark cargo pants, black boots, white tzitzis strings, confident grin.
+- Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 - Shimmy (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
 
-The picture: A pitch-dark old basement with brick arches and an old brick oven. The three boys press against the stone wall, eyes wide. From the top of the stairs a flashlight beam slants down toward them. Low on the wall beside them, a thin curl of white cold mist drifts out of a crack.
+The picture: A pitch-dark old museum basement with brick arches. The only light is a thin gray line under a small low door behind an old brick oven. Three boys press their backs against the stone wall, eyes wide: Noam holds his hand flat on Kivi's chest to keep him still; Shimmy clutches a small silver flashlight that has gone dead.
 
-Shape: 2:3.
+Shape: 16:9.
 ```
 
-### 21. ca-b1-ch10-ice-crack (1:1, Ch 10, small)
+### 21. ca-b1-ch10-beam (3:2, Ch 10, small)
 
-Attach: ca-cast-boys.png
+Attach: ca-b1-ch1-dark-shul.png
 
 ```
 Cinematic middle-grade adventure illustration: a rich, detailed digital painting in the same painted style as the attached reference pictures, with the sense of wonder of a great adventure film, but every object real and possible. Dramatic lighting: deep shadows, cold moonlight and snow light, warm lamp and candle glow, light falling in shafts through dust or snow. Vivid color, expressive faces, dynamic camera angles. Real places at their most dramatic. Old Jewish craftsmanship: carved wood, old brass, stone, worn leather. Exciting and tense, never gory.
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-Who is in it (keep their looks exactly):
-- Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
+The picture: Seen from the bottom of a narrow old wooden staircase in a dark basement: a strong white flashlight beam swings across the top of the stairs. Whoever holds it is hidden by the glare.
 
-The picture: Close-up of a crack low in an old stone wall. Feathery frost crystals grow around its edges and white cold mist drifts out. Kivi's fingertips are near it, his breath showing.
-
-Shape: 1:1.
+Shape: 3:2.
 ```
 
 ### 22. ca-map-hidden-library (3:2, Endpapers, all 7 books (cut into 7 pieces by the designer; one piece per book))
