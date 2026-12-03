@@ -302,9 +302,12 @@ class Lexicon:
             text = open(p, encoding="utf-8").read()
             for line in text.splitlines():
                 for piece in re.split(r"[,;()\[\]|:׃.]", line):
-                    toks = [plain_key(t) for t in HEB_TOKEN.findall(piece)]
+                    raw = HEB_TOKEN.findall(piece)
+                    toks = [plain_key(t) for t in raw]
                     toks = [t for t in toks if t]
                     if len(toks) == 1:
+                        if len(raw) == 1 and norm(raw[0]) in self.by_pointed:
+                            continue  # a word on the list (יוֹנָה, dove) stays a word, as in NAMES.csv
                         self.names_single.add(toks[0])
                     elif len(toks) > 1:
                         self.names_multi.append(tuple(toks))
