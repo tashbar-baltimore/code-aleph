@@ -1,6 +1,6 @@
 # Book 7: The Attic in Cairo (Grade 8): Outline
 
-Writer: account 8. Status: outline v1, 2026-12-02.
+Writer: account 8. Status: outline v1, 2026-12-02. Depth pass and chapters 1-40: Builder-RXVN (lane 7), from 2026-12-03. Where this outline and the depth pass below differ, the depth pass wins.
 
 ## The book in one breath
 
@@ -11,6 +11,94 @@ Five years after the lights went out in Zeidy's shul, the old shul phone rings a
 - **Start (where Book 6 ends, per books/book-6/OUTLINE.md):** Thorne, unmasked, escaped with Keys 3 and 5 and a photo of Uri's letter (the seventh Key is in Mitzrayim, "in the house of hidden pages"). The boys hold Keys 1, 2, 4 and 6. Baltimore, before Chanukah; Kivi is weeks from his bar mitzvah; a black card with a gold ז and Thorne's ring seal: "Cairo. Before your bar mitzvah." Zeidy: "Then we go to Cairo."
 - **End (the bible's end):** the stolen Keys won back, Thorne faced and taken by the police, the Hidden Library opened and brought up to Yerushalayim, Kivi bar mitzvah in Yerushalayim and sworn in as a Keeper. Last line: הָאוֹצָר הַגָּדוֹל מִכֹּל הוּא יֶלֶד שֶׁיּוֹדֵעַ לִקְרֹא אוֹתוֹ. (The greatest treasure is a boy who can read it.)
 - **Book 6 links used:** old Uri hid the king's letter and "the seventh secret" in the geniza of his shul in Mitzrayim (Book 6, Ch 38): that geniza is the Ben Ezra's, and Key 7 has waited there since. The page of seven gold letters with one missing (Book 6, Ch 37) is completed by the ז. Thorne's grudge (Zeidy's "not for sale, it is for learning") is the root of Ch 37.
+
+## Depth pass (Builder-RXVN, 2026-12-03; binding for the chapters)
+
+Where this outline and the depth pass differ, the depth pass wins. Start state checked against the end of `books/book-6/OUTLINE.md` (Ch 40 and "End state"): Keys 1, 2, 4, 6 with the boys; Keys 3 and 5 and a photo of Uri's letter with Thorne; the black card with the gold ז; "Then we go to Cairo." It matches.
+
+### The book's layers
+- **The big mystery:** where is Key 7, and what does the Hidden Library need to open? **Three threads braided around it:** (1) Yosef and Nissim in 1896 (the flashbacks): how the page was torn in two and where the box went; (2) who in Cairo works for Thorne: Ezra? Uncle Nouri? (3) Grell's scar and his hesitation (seeded in Book 6 Ch 31 and 36): enemy or not?
+- **The Torah heart:** לֹא בַשָּׁמַיִם הִוא ... כִּי קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ. The Torah is not up in the sky and not across the sea: it is near, in your mouth and your heart. Everyone climbs up to the attic; the Key is down, in the heart of the shul. Thorne owns pages; Kivi can read them. A Keeper is not the one who holds the Torah but the one who learns it. Proven by the story, said by nobody as a lecture.
+- **Kivi's arc:** the boy who keeps his fears to himself (heights, failing Zeidy) learns to say them aloud to the grown-ups (Ch 12: "I am afraid", and he climbs tied on) and to lead by noticing and by reading. In the end his strength is what he can say by heart.
+- **Noam's arc:** impatience. In Ch 3 he wants to fly ahead alone; his father says no, and he obeys, hard as it is (the hook is about someone else). In Ch 31 he waits for the low water and the rope, and that is why he comes up.
+- **Shimmy's arc:** his mouth gets him taken (Ch 7-8), his hands get him out (the light code) and his tracker wins the middle of the book (Ch 2, 17, 23).
+- **Ezra's arc:** torn between his uncle and his friends; he learns that keeping a secret for the wrong person is a kind of lie, and tells the truth (Ch 11, 22).
+- **False leads (at least two):** (1) **Ezra is the spy** (Ch 9 hook: Ezra and the page are gone; Ch 11: the microphone is in his bag). Turned in Ch 11: Zeidy let him go and knew where he was (to bring Nissim's half), and in Ch 22 Nouri admits he sewed the microphone into his nephew's bag. (2) **The attic** (Ch 5-13): every clue seems to point up, to the famous room with no door. Turned in Ch 14: Rashi on Devarim 30:12, written on the wall by Yosef: if it were up in the heavens you would need to climb after it. It is not up. (3) **Grell is the last danger** (Ch 6, 14, 16, 26). Turned in Ch 29 and 34: he is the one who puts out the fire.
+- **The mid-book turn (Ch 19-23):** the hunt is no longer "find Key 7 before Thorne". The Keys are words; the door opens only for a reader who says them by heart. Thorne can hold every Key and still not open it. Now he needs Kivi, and the danger moves from the Keys to the boy.
+- **The re-read twist:** Thorne cannot read. Every time he seemed to read, someone read for him. In Ch 1 the torn page in its sleeve is sealed **upside down** under his ring print; he stole Kivi's notebook because it is a dictionary made by a boy, word by word in Kivi's hand (Ch 1, 4: the circled word is a word he could copy, not read); in Ch 9 Nouri reads the Hebrew aloud to him in the villa; the microphone (Ch 11) is so he can hear Kivi read; on the bridge he holds the page upside down again (Ch 17); in Ch 19 he says "read for me". The answer in Ch 37: ninety thousand pages and not one he can read.
+- **Series seeds paid off here:** the seven gold letters (Book 6 Ch 37) with the ז; Book 1's half-map; Zeidy's "everything, almost" (Book 1 Ch 39); Grell's scar and his לֹא (Book 6 Ch 31, 36); Key 6's word בְּפִיךָ (Book 6 Ch 29); Reb Shmuel's "a boy with the word in his mouth" (Book 5 Ch 38); Zeidy's "not for sale, it is for learning" (Book 6). **The last seed is a door, not a mystery:** the new empty notebook (Ch 39-40) for the next boy.
+
+### Safety, halacha and morals (fixes to the chapters below)
+- **Grown-ups who know, every time.** In Cairo, Dod Eitan (with Noam) and Zeidy are with the boys. From Ch 8 a Cairo police officer, **Captain Adel** (made up, kind, tired, honest), knows the case, and from Ch 21 he works with Dod Eitan. Every outing has a grown-up; the boys never sneak, never go out at night alone, never break into anything, never trespass. Visits to the Ben Ezra are with the permission of the Jewish community's caretaker (made up, **Mr. Levi**, old, keys on a string) and the site's guards, in the open.
+- Ch 1: Zeidy calls the police about the theft at once; they come, write it down, and find nothing. Then Shimmy remembers the tracker.
+- Ch 2: Abba drives; Zeidy calls the airport police on the way. They are minutes late. Nobody runs past a gate.
+- Ch 3: **Noam does not fly alone.** Noam begs to go ahead; Dod Eitan says no and they fly together. New hook: Dod Eitan calls: a Cairo guide named Nouri Sasson "is already waiting for us at the airport. And I told nobody we were coming."
+- Ch 4: Dod Eitan and Noam meet the plane with Ezra and Uncle Nouri.
+- Ch 7-8: Shimmy is taken from the well's yard while the boys stand with Dod Eitan (the cloth-seller's men, from behind the fence). Dod Eitan calls the police at once; Captain Adel comes. Shimmy's light code tells them which room; **the police open the door**, not the boys. The cloth-seller slips out the front and into Uncle Nouri's car (hook kept).
+- Ch 9: the boys do not follow anyone at night. Dod Eitan drives, the boys stay in the car with him, and they watch from across the road ("We look. We do not touch"). Zeidy knows where they are. Through the lit window: Thorne's ring and Nouri taking an envelope.
+- Ch 9 hook / Ch 11: Ezra did not run off. He asked Zeidy in the night, Zeidy allowed it, and Dod Eitan's friend drove him to his grandmother's old flat to bring Nissim's half; Ezra begged Zeidy not to tell the boys, because it meant telling about his uncle. That is the turn of Ch 11, and Ezra learns that a secret kept for the wrong person is not kindness.
+- Ch 12-14: no night climb, no climbing through a wind-catcher shaft. After the site closes, with Mr. Levi's permission and the guards watching, Dod Eitan (a climber) sets a ladder and a safety rope; every boy climbs tied on. Kivi tells Dod Eitan he is afraid and climbs anyway, saying Tehillim. Someone below unties the ladder (Ch 13 hook); in Ch 14 Dod Eitan calls Mr. Levi and the police, then lowers the boys one by one on his own climbing rope (he always carries two, as in Book 6). Grell, hiding in the gallery, grabs Noam at the bottom and is gone down the stairs before Dod Eitan can get down. The police are called at once.
+- Ch 16-17: **the police plan the exchange.** Captain Adel's men are on the bridge in plain clothes. Thorne demands the reader himself, so Kivi carries the Keys, with Zeidy and Dod Eitan beside him. Kivi will not lie and will not carry fake Keys. **Zeidy decides**, not Kivi: "פִּקּוּחַ נֶפֶשׁ. A Key we can find again. A life, no" (the line of Book 6 Ch 1). No national flags: the flags are signal flags on the mast of a felucca, where Dod Eitan's friend hangs a warning in the Keepers' color code; Bamidbar 2:2 (אִישׁ עַל דִּגְלוֹ) is how Kivi first learns the word.
+- Ch 18: nobody jumps onto a moving train. The police follow Thorne's car to the station; Dod Eitan and the boys board with Captain Adel, with tickets. Kivi searches with Dod Eitan; in the crowd between two cars they are pushed apart for a moment, and the hand closes on Kivi's shoulder.
+- Ch 19-21: **no escape through a window.** Kivi takes back his own notebook from the desk ("this is mine"), and uses his phone call to Zeidy to say pesukim that name the next station; Captain Adel's men are waiting there and board. Thorne's men vanish into the crowd with the case; Thorne, with lawyers' papers, says the boy "wandered into my car". The police cannot hold him without the Keys, and they are gone. פִּסֵּחַ (lame) is Grell, limping since the flood of Book 6.
+- Ch 23-24: Thorne's men digging in the courtyard: Mr. Levi calls the guards and the police; the men drive off before they come.
+- Ch 26-27: the channel under the well is entered by day, with Dod Eitan leading, Mr. Levi's permission, Captain Adel's man at the top, and everyone roped. The standoff: Noam's shout carries up the curved tunnel (the whispering gallery) to the police at the top; Thorne and Grell run before they come down. Nobody escapes "through the water".
+- Ch 28: Kivi speaks with Grell only with Zeidy and Dod Eitan beside him, in the hotel lobby.
+- Ch 30-31: the night in the shul is planned with Mr. Levi and Captain Adel. Noam does not dive into black water: the water under the stone is low (the dams) and waist-deep; Noam goes down tied on, with Dod Eitan holding the rope and a light. Thorne got in earlier by paying a guard.
+- Ch 32-34: **lives first.** Thorne's men hold Shimmy and Ezra; Zeidy tells Kivi to open the door: "Lives come first." Kivi says the pasuk and the door opens. Thorne pushes in first, sees pages he cannot read, and strikes a match inside: "If I cannot have it, no one will." Everyone shouts for help and calls the police; Grell beats out the fire with his scarred hands and Dod Eitan pulls the builders' sand chain (Kivi remembers it from the old Keeper's words in the Ch 25 flashback). Nobody stays in a burning room: Zeidy sends the boys out first. Halacha: we save sefarim from a fire, but never at the price of a life.
+- Ch 36: Kivi does not chase Thorne alone. Dod Eitan goes up first; Thorne, at the edge, will talk only to "the reader"; Kivi climbs up behind Dod Eitan, tied on, with his knees shaking. The police are on the stairs.
+- Ch 39: **nothing is smuggled.** The Library goes up to Yerushalayim in the open: the Jewish community of Cairo, the Egyptian authorities and the Keepers sign every paper first. "Quiet boxes" means boxes packed with care, not hidden ones.
+- Flashbacks (1896): Nissim's night climb for the page is told as a wrong turn that he regrets (Ch 15, he gives the gold back). When Yosef is locked in, his grandfather calls the men of the shul and the guards, and they bring him down.
+- No women in pictures; the women of the families are in the text only. No Hatikvah, anthems, flags of a state or ceremonies anywhere.
+
+### Text and Hebrew notes
+- In Hebrew the Name is never written. Hashem is השם (or ה׳ in a quote). Pesukim with a Name stop before it: Bereishis 28:12 ends at הַשָּׁמָיְמָה; Bereishis 50:25 is quoted only from וְהַעֲלִתֶם. Mishlei 3:15 is not quoted (its written and read forms differ).
+- Pesukim are checked letter by letter against the Westminster Leningrad Codex (Sefaria cannot be reached from the writer's machine). Checked 2026-12-03: Devarim 30:11-14, Devarim 17:16 (end), Shemos 2:3, Bereishis 28:12, Tehillim 119:18 and 119:105, Yirmiyahu 32:14 (end), Bereishis 50:25 (end), Bamidbar 2:2, Devarim 31:21, Mishlei 6:23.
+- **Rashi is told in the characters' own words, never on a quote line**, because no Rashi text could be checked from this session: "Rashi says: pitch on the outside, clay on the inside"; "Rashi says: if it were in the heavens, you would have to climb up after it to learn it". If a later writer can check the exact words, he may quote them on a `> ` line.
+
+### Chapter by chapter (turn / new question / Keeper world detail / clue the reader can catch, paid off)
+| Ch | Turn | New question | World detail | Reader clue (paid off) |
+| --- | --- | --- | --- | --- |
+| 1 | The phone that has not rung in five years rings at 9:14, the minute of Book 1 | Why steal a boy's notebook, not the Keys? | Keeper notebook: every word a boy learns, in his own hand | The page in the sleeve is sealed upside down (Ch 17, 37) |
+| 2 | The thief is not Thorne but a man in a long gray coat | How did Grell get into the shul? | The sheimos box floor on a counterweight; Keys ring like tuning forks | The box sinks only for the weight of a sefer (Ch 31) |
+| 3 | Zeidy's family did not begin in Europe: it began in Cairo | Who in Cairo knew they were coming? | The letter-wheel lock that opens to a word | Zeidy's grandfather's name is Yosef, like the Yosef who said "carry my bones up" (Ch 39) |
+| 4 | Ezra, a stranger, knows Kivi's name before he is told | Who is reading Kivi's notebook? | Nilometer: the old cubit marked in stone | The circled word is copied, not read: the letters are traced over (Ch 37) |
+| 5 | The old shamash's "page that must never leave" is not the whole page: it holds a Key | What did the dealer see? | The geniza: a room with no door, kept by dry air | The pen code (each letter the one before it) (Ch 6) |
+| 6 | The opening is sealed, but the scratches under it are new to nobody: they are 1896 | Who else has read them? | Raking light shows any scratch | Grell's hand on the rail: the white scar (Ch 29) |
+| 7 | The well is not a tale only: it breathes, and water runs out of built stones | What was built down there? | Rashi on Moshe's basket: pitch outside, clay inside | Cool air from below (Ch 11, 26) |
+| 8 | The kind cloth-seller is the trap; the "friend" is in Nouri's car | Is Ezra's uncle Thorne's man? | Snail purple, אַרְגָּמָן, turns purple in the sun | The purple thread on Grell's coat (Ch 16) |
+| 9 | The guide is paid by Thorne; Nouri reads the Hebrew aloud to him | Does Ezra know? | Feluccas sail up with the wind, float down with the current | Thorne turns a Hebrew book to look at, never to read (Ch 37) |
+| 10 | Nissim, the good friend, takes the dealer's gold | Will he sell the page? | The scholar's sacks: the real 1896 story | The receipt's weight hides a word (Ch 10 code) |
+| 11 | Ezra did not betray them: Zeidy knew | Who put the microphone in his bag? | Micrography: a border made of letters | The microphone's thread is purple (Ch 8, 22) |
+| 12 | Kivi says "I am afraid" aloud, and that is why he climbs safely | Who sealed the opening with a new brick? | Wind-catchers: houses that breathe | The knock code of the Keepers (Book 3) |
+| 13 | The guard of the geniza is not a snake but an owl | Who untied the ladder? | Keepers let a scary tale live to keep thieves away | Yosef's words "the heart, not the head" (Ch 23) |
+| 14 | The Key was never up: Rashi says so on the wall | Then where is "down"? | Rashi script, the Keepers' hand | Grell looks at his scar before he takes Noam (Ch 16) |
+| 15 | Nissim gives the gold back, and tears the page | Where did Nissim's half go? | The Nile flood before the dams | Nissim's shoe (Ch 11, Ezra's family) |
+| 16 | Grell, the captor, speaks Hebrew to Noam, and gives him water | Who taught Grell Hebrew? | Wind south, current north: a compass on the river | Grell says a word from a sefer (Ch 29) |
+| 17 | Kivi gives the Keys, and wins Noam; Thorne holds the page upside down | What will Thorne do with Keys he cannot read? | Signal flags in a color code; אִישׁ עַל דִּגְלוֹ | Alexandrite: green in the sun (Ch 18) |
+| 18 | The ring is red under a lamp: the man in the crowd is Thorne himself | Where is the case? | The desert begins in one straight line | Ticket numbers make a pasuk number (Ch 19) |
+| 19 | The Keys are words; side by side they read Devarim 30:14 | Where is the seventh word? | The Keys ring the trop | Thorne cannot say the words aloud (Ch 37) |
+| 20 | Yosef, locked in the dark, is not afraid: he says Tehillim by heart | Who lit the smoke? | Telling the hours by one star | The scratched message is the one of Ch 13 |
+| 21 | The reader refuses, and speaks only pesukim, and the police understand them | What does Nouri have to tell? | Pesukim as a Keeper's code | Grell limps (Book 6's flood) |
+| 22 | The traitor is a frightened father, not a bad man | What is the room with no door under the shul? | Two plans laid against the window | Nouri sewed the microphone (Ch 11) |
+| 23 | Key 7 is "in your heart": the heart of the shul, not the head | How do you get under a floor of stone? | The winter sun marks the center | The tracker on Thorne's car (Ch 2, 17) |
+| 24 | The maaser ledger is not money: it is a map in tenths | Who told Thorne about the well? | The cubit from the Nilometer (Ch 4) | The ledger's last line is a pasuk (Ch 30) |
+| 25 | The grandfather does not run from the fire: he builds a box like Moshe's | Where will it hide? | Pitch outside, clay inside | The sand on the grandfather's hands (Ch 34) |
+| 26 | The breathing well leads to a door, not to the Key | Who is behind them? | Mirrors of polished metal carry daylight | Seven keyholes shaped like letters (Ch 32) |
+| 27 | Noam's shout is not panic: it is a call up the tunnel to the police | Now that Thorne knows the door, what will he do? | The whispering tunnel | Thorne's threat: "burn" (Ch 33) |
+| 28 | On Shabbos the hunt stops, and that is when Kivi understands | Why does Grell come alone? | The Purim of Cairo, 1524 | Zeidy's grandfather was humble: he never signed his name (Ch 38) |
+| 29 | Grell, the thief, once saved a sefer from a fire | Will Grell stand against Thorne? | Ink and page burn differently | "Tomorrow night" (Ch 31) |
+| 30 | The box is hidden in water on purpose, at low water | Who will come back for it? | Yirmiyahu's clay jar: so it lasts many days | The dealer's words (Ch 31-37) |
+| 31 | The stone sinks only for the weight of a sefer (Ch 2), and Thorne was inside all along | How did he get in? | The dams keep the water low | Thorne paid a guard (Ch 37) |
+| 32 | Kivi holds all seven Keys and still cannot win alone | Will he open the door? | Each Key rings in its place, in the order of the tune | The last word, לַעֲשֹׂתוֹ, is not a Key (Ch 33) |
+| 33 | The door opens for the words, not for the metal | What is inside? | Salt bricks, wind shaft, mirrors | Thorne's match (Ch 34) |
+| 34 | The Gray Coat puts out the fire | Where is Thorne going? | Sand from the ceiling smothers fire | Grell's burnt hands (Ch 39) |
+| 35 | The Keys were sent away on purpose, one to each place of danger | Who is "the boy who will come"? | The half-map of Yerushalayim | It joins Book 1's half (Ch 38-39) |
+| 36 | At the edge, Thorne is the frightened one | What does he want from the reader? | Bats in old roofs | The top page in the sack (Ch 37) |
+| 37 | The Collector cannot read | "A page with your name on it"? | A child's alphabet sheet, a thousand years old | Yosef's letter (Ch 38) |
+| 38 | The letter knows Kivi's family's name | Where must the Library go? | Mirrors light the center shelf first | "Bring my half of the map" (Ch 39) |
+| 39 | Grell goes to the police himself | What is the last thing in the room? | Micrography of Bereishis 50:25 | The empty notebook (Ch 40) |
+| 40 | The last Key is not metal: it is the boy who reads | Who is the next boy? | Key 1 rings at the Kosel, as in Book 1 | Re-read: Ch 1's "every word since he was eight" |
 
 ## How it pays off the series
 
