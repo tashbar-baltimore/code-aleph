@@ -1,0 +1,161 @@
+{
+ "number": "05",
+ "title": "Book 1, Chapters 16-20",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-1/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b1-ch16-1",
+   "line": "b1-ch16-1",
+   "where": "Ch 16 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "Zeidy's study at night; Zeidy holds a small brass disk up to a green desk lamp, and on the white wall a round shadow glows with dots of light lined up into a word (set in by the designer); Kivi and Noam stare, open-mouthed."
+  },
+  {
+   "file": "ca-b1-ch16-2",
+   "line": "b1-ch16-2",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A huge gray glove turned inside out on a kitchen table, with a small white label sewn inside the cuff (set in by the designer) and a paper cleaner's tag pinned on."
+  },
+  {
+   "file": "ca-b1-ch16-3",
+   "line": "b1-ch16-3",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Kivi in his socks in a dark hallway, lifting the receiver of an old phone on the wall."
+  },
+  {
+   "file": "ca-b1-ch17-1",
+   "line": "b1-ch17-1",
+   "where": "Ch 17 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "Zeidy's dark kitchen at midnight; Kivi in his socks holding an old wall phone, Noam pressed against the other side of the receiver to listen, a notebook open on the counter; snow at the black window."
+  },
+  {
+   "file": "ca-b1-ch17-2",
+   "line": "b1-ch17-2",
+   "where": "Ch 17, half page",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy"
+   ],
+   "desc": "Zeidy in his robe, white hair messy, holding the phone with a face like stone."
+  },
+  {
+   "file": "ca-b1-ch17-3",
+   "line": "b1-ch17-3",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Zeidy's warm old hands pressing a small, worn black Tehillim into Kivi's hands."
+  },
+  {
+   "file": "ca-b1-ch18-1",
+   "line": "b1-ch18-1",
+   "where": "Ch 18 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "A white snowy sidewalk at morning by a little park; small footprints that suddenly stop among big boot prints and tire tracks; Kivi kneeling, holding Zeidy's black hat in one hand and the carved lion-head cane in the other; Noam beside him; a long straight line in the snow pointing to a park bench."
+  },
+  {
+   "file": "ca-b1-ch18-2",
+   "line": "b1-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A park bench in fresh snow, tiny bird tracks and frozen crumbs underneath."
+  },
+  {
+   "file": "ca-b1-ch18-3",
+   "line": "b1-ch18-3",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A folded note falling out of a small, worn black Tehillim onto a wooden floor."
+  },
+  {
+   "file": "ca-b1-ch19-1",
+   "line": "b1-ch19-1",
+   "where": "Ch 19 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "The back room at Zeidy's house; Kivi holds a handwritten note up to a small hot lamp, and faint brown lines creep across its bottom, a drawing of a bench, an arrow and a tower (set in by the designer); Noam, kneeling on the cot, sniffs the paper."
+  },
+  {
+   "file": "ca-b1-ch19-2",
+   "line": "b1-ch19-2",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "Noam walking two fingers across a blanket, \"step, step,\" while Kivi watches and writes in his notebook."
+  },
+  {
+   "file": "ca-b1-ch19-3",
+   "line": "b1-ch19-3",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A closed bedroom door, a big shadow of two men in police caps on the hallway floor beneath it."
+  },
+  {
+   "file": "ca-b1-ch20-1",
+   "line": "b1-ch20-1",
+   "where": "Ch 20 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy",
+    "Abba"
+   ],
+   "desc": "Zeidy's kitchen; two police officers (one tall with a gray mustache, one young with red ears) look at a handwritten note; Kivi stands straight and tells them everything, Abba's hand on his shoulder, Noam at the table."
+  },
+  {
+   "file": "ca-b1-ch20-2",
+   "line": "b1-ch20-2",
+   "where": "Ch 20, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "Noam and Kivi gripping hands across the kitchen table like brothers, the old map spread between them."
+  },
+  {
+   "file": "ca-b1-ch20-3",
+   "line": "b1-ch20-3",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A window at dusk, snow falling, and a flash of lightning lighting up the snowy rooftops."
+  }
+ ]
+}

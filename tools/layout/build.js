@@ -56,6 +56,13 @@ function parseChapter(file) {
       const desc = text.replace(/\s*\(Ordered:.*?\)\.?/, '').trim();
       return { id, desc, spread: /spread/i.test(text), last: /^last page/i.test(text) };
     });
+  // A line with no `id` tag gets its id from an order (art/orders/*.json, "line": "b1-ch2-1"),
+  // or else the standard id ca-bN-chC-K (K = the line's number in the chapter's Pictures list).
+  pictures.forEach((p, i) => {
+    if (p.id) return;
+    const key = `b${meta.book}-ch${meta.chapter}-${i + 1}`;
+    p.id = orderIds[key] || `ca-b${meta.book}-ch${meta.chapter}-${i + 1}`;
+  });
   return {
     book: Number(meta.book), chapter: Number(meta.chapter), title: meta.title,
     story: paragraphs(sections.story), notebook,
@@ -95,6 +102,11 @@ function inline(text) {
 }
 
 // ---------- pictures ----------
+const orderIds = {};
+const ORDERS = path.join(ROOT, 'art', 'orders');
+if (fs.existsSync(ORDERS)) for (const f of fs.readdirSync(ORDERS).filter(f => f.endsWith('.json'))) {
+  for (const p of JSON.parse(fs.readFileSync(path.join(ORDERS, f), 'utf8')).pictures || []) if (p.line) orderIds[p.line] = p.file;
+}
 const picSettings = fs.existsSync(path.join(LAYOUT, 'pictures.json'))
   ? JSON.parse(fs.readFileSync(path.join(LAYOUT, 'pictures.json'), 'utf8')) : {};
 

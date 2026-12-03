@@ -1,0 +1,191 @@
+{
+ "number": "04",
+ "title": "Book 1, Chapters 11-15, and three pictures left from Chapters 6-8",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-1/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b1-ch6-2",
+   "line": "b1-ch6-2",
+   "where": "Ch 6, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up through the magnifying glass: the drawing's columns and doorways seem made of tiny marks, too small to read (the tiny letters are set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch7-3",
+   "line": "b1-ch7-3",
+   "where": "Ch 7, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Zeidy on an icy path holding up his carved cane, its lion-head handle turned to the sky, Kivi looking up at it."
+  },
+  {
+   "file": "ca-b1-ch8-2",
+   "line": "b1-ch8-2",
+   "where": "Ch 8, small",
+   "shape": "1:1",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "Zeidy leaning close to his kitchen window, breathing on the cold glass; Kivi and Noam gasp at a faint shape in the fog (set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch11-1",
+   "line": "b1-ch11-1",
+   "where": "Ch 11 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [],
+   "desc": "Inside the black mouth of an old brick matzah oven, three boys squeezed together, knees to chins; outside, a flashlight beam and a pair of huge wet boots, the left heel notched."
+  },
+  {
+   "file": "ca-b1-ch11-2",
+   "line": "b1-ch11-2",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "A hand with a jagged white scar lifting the lid of a wooden step; under it, a tiny wooden hammer on a curled spring, and a hole full of old sawdust."
+  },
+  {
+   "file": "ca-b1-ch11-3",
+   "line": "b1-ch11-3",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "A small dented tin box, dusty, with a rusty clasp, held in Kivi's hands."
+  },
+  {
+   "file": "ca-b1-ch12-1",
+   "line": "b1-ch12-1",
+   "where": "Ch 12 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "The Gray Coat"
+   ],
+   "desc": "Night on the old shul's snowy roof under a sky full of bright stars; three boys sitting in a row at the top of the slope, Shimmy in the middle holding both their hands, about to slide; behind them, a scarred hand reaching out of a tiny open window."
+  },
+  {
+   "file": "ca-b1-ch12-2",
+   "line": "b1-ch12-2",
+   "where": "Ch 12, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "Noam, in his green jacket, hugging a tall white pillar inside the dark balcony, climbing toward a tiny square window under the roof; Kivi below, clutching the pillar and looking up, afraid."
+  },
+  {
+   "file": "ca-b1-ch12-3",
+   "line": "b1-ch12-3",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Kivi's bedroom floor, a small open tin box, and a yellow folded map with one corner torn off."
+  },
+  {
+   "file": "ca-b1-ch13-1",
+   "line": "b1-ch13-1",
+   "where": "Ch 13 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Kivi's bedroom at night; Kivi holds an old yellow map up to his glowing desk lamp, light shining through it; Noam points at it, Shimmy gapes, Zeidy leans close from the bed with his glasses on the tip of his nose (the pale words inside the paper are set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch13-2",
+   "line": "b1-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of the old map: a blue mitten-shaped harbor, a thin blue stream, a tiny fish, a tiny tower with a round clock, a dotted path, and one corner torn away."
+  },
+  {
+   "file": "ca-b1-ch13-3",
+   "line": "b1-ch13-3",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A dark snowy street seen from a window; between two houses, a flashlight beam pointing up."
+  },
+  {
+   "file": "ca-b1-ch14-1",
+   "line": "b1-ch14-1",
+   "where": "Ch 14 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Sunset over a frozen harbor; an old three-masted wooden ship locked in gray ice, icicles hanging from its ropes; on a frozen pier, Zeidy with his cane, Kivi and Shimmy holding Noam's legs as he hangs upside down over the edge."
+  },
+  {
+   "file": "ca-b1-ch14-2",
+   "line": "b1-ch14-2",
+   "where": "Ch 14, half page",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "Under the pier in black shadow: a small dark rowboat in broken ice, and a tall man in a long gray coat and low hat reaching up toward a rusty iron ring carved with a fish."
+  },
+  {
+   "file": "ca-b1-ch14-3",
+   "line": "b1-ch14-3",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A pale hand holding up a torn corner of old yellow paper, showing half a loaf of bread and three small stones."
+  },
+  {
+   "file": "ca-b1-ch15-1",
+   "line": "b1-ch15-1",
+   "where": "Ch 15 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Dusk on the frozen harbor, a huge crack zigzagging across the ice; Shimmy in the black water clinging to a scarf; Kivi flat at the pier's edge holding the other end; Zeidy reaching down with his cane, its curved lion-head handle hooking Shimmy's hood; a small dark rowboat pulling away toward an old icebound ship."
+  },
+  {
+   "file": "ca-b1-ch15-2",
+   "line": "b1-ch15-2",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Noam"
+   ],
+   "desc": "Noam's open palm in a warm car, holding a small heavy brass disk full of tiny holes, with tiny marks all around its edge (set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch15-3",
+   "line": "b1-ch15-3",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Shimmy wrapped like a burrito in Zeidy's big coat, opening a blue, cold fist to show a big wet gray glove."
+  }
+ ]
+}
