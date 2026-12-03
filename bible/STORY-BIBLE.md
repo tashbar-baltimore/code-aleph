@@ -150,6 +150,16 @@ The HoS read the first chapters: "not bad", but he wants "every line suspenseful
 - After each book the Collector leaves a black card with the next gold letter (ב after Book 1, ... ז after Book 6).
 - Key 5 is stolen on Shavuos morning at the Kosel (end of Book 5). Book 6 opens in Elul, three months later; the Collector then holds Keys 3 and 5.
 
+## HoS decisions, 2026-12-03 (binding on every book)
+
+1. **Yeshivish families.** The books are written for yeshivish homes. No Zionist or secular-national symbols held up as values: no Hatikvah or any anthem, no flag-waving, no state ceremonies, no secular heroes as role models. Real history (1948, Entebbe, 1967) is told through frum eyes: Hashem's help, nissim, mesiras nefesh for Torah and for Jewish lives. Soldiers and police may appear as people who protect Jews; the values the story admires are always Torah values. Book 2: the password is no longer the anthem. Root תִּקְוָה in a pasuk the boys learned (for example Yirmiyahu 31:16, "וְיֵשׁ תִּקְוָה לְאַחֲרִיתֵךְ ... וְשָׁבוּ בָנִים לִגְבוּלָם", checked letter by letter and quoted exactly on a `> ` line), and keep the oath's last line וְהַתִּקְוָה לְעוֹלָם tied to that pasuk, never to a song.
+2. **The pull of the great fantasy series, kept frum** (see "The pull"). Mrs. Tendler and the HoS want what makes those series addictive: a hidden world beside ours with its own history, rules, ranks, tools and places; an ordinary boy who finds he belongs; a wise mentor with secrets; objects and details a boy collects; mysteries planted early and paid off books later; a villain whose threat grows; loyal friends, humor, and a hook at the end of every chapter; the reader grows up with the hero, one grade per book. Never what is against the Torah: no magic or kishuf, no lying, sneaking or defying parents and rebbeim, no revenge, no cool villain, nothing a yeshivish parent would not want in the house.
+3. **Which words.** The words a boy meets most are the words most frequent in Tanach that are also used in everyday modern Hebrew. They are taught first (words/core.csv levels follow this) and reinforced most: besides the 1-3-7-15-30 comebacks, the 150 most common such words (the "anchor words") come back at least once in every 10 chapters for the rest of the series. The checker reports them with `--book N`.
+4. **Hebrew names in Hebrew letters, always.** Every Hebrew name of a person or place is written in Hebrew letters, never in English letters: קִיבִי, נֹעַם, שִׁימִי, אַבָּא, אִמָּא, יְרוּשָׁלַיִם (a possessive is קִיבִי's). The list is `bible/NAMES.csv` (hebrew, english spellings); add a row for every new Hebrew name. Non-Hebrew names and titles stay in English (Zeidy, Reb, Rebbe, Mr. Grell, Benny, Baltimore). Names are not vocabulary: never glossed, never on the word list.
+5. **Nekudos drop after 7 uses.** A Hebrew word or name has full nekudos in its first 7 uses in the whole series (counted in reading order; prefixes and endings do not matter, so וְהַבַּיִת is a use of בַּיִת); from its 8th use on it is printed without nekudos. Write everything with full nekudos, then run `python3 tools/fix.py --book N`, which writes the names in Hebrew and drops the nekudos where they are due. The Keeper Notebook, Code corner and `> ` quotes keep their nekudos.
+6. **Zeidy's age** (about 80, or a few years more by the dates) does not matter; do not change chapters for it.
+7. **Questions and updates** go by email to the addresses in `CONTACTS.md`, only when they matter (see PROMPTS.md, "Builders"). Picture orders go to the image account there.
+
 ## Writing rules every writer follows
 
 **Suspense**
@@ -172,7 +182,7 @@ The HoS read the first chapters: "not bad", but he wants "every line suspenseful
 
 **Hebrew**
 
-- Every Hebrew word is in Hebrew letters with full nekudos. Only words in `words/core.csv` with level <= the book number.
+- Every Hebrew word is in Hebrew letters, with full nekudos for its first 7 uses in the series and none after (HoS decision 5 above). Only words in `words/core.csv` with level <= the book number. Hebrew names are always in Hebrew letters (decision 4).
 - A word is glossed only in the book that teaches it (its level): the first 3 times it appears there it is followed by its meaning in parentheses, שֶׁלֶג (snow); after that, never. Words from earlier books are never glossed (they are comebacks; the Notebook and tests carry them).
 - Exact pesukim, Rashi and Chazal go on their own line starting with `> `, with the source; they are never changed, glossed or word-checked. Names go in `books/book-N/NAMES.md`; inflected forms (present tense, לִי, אוֹתוֹ, ...) in `books/book-N/FORMS.csv` (form, word on the list, gloss) so the checker can read them.
 - Each word comes back 1, 3, 7, 15 and 30 chapters after it is taught (across books too: the first chapters of a book bring back the last book's words).

@@ -18,6 +18,16 @@ Rules it follows (bible, "Hebrew"):
 - Names listed in books/book-N/NAMES.md are skipped.
 - books/book-N/FORMS.csv (form, word on the list, gloss) is read before the checker's own lookup.
 - Prefixes and endings on the list (הַ־, וַיּ־, ־וֹ, ־ִים ...) are found inside the words they are attached to.
+
+HoS decisions, 2026-12-03:
+- Hebrew names are always written in Hebrew letters. bible/NAMES.csv (hebrew, english spellings) lists them;
+  an English spelling in the story text is a PROBLEM. `python3 tools/fix.py --book N` changes them for you.
+- Nekudos: the first 7 uses of a word (or name) in the whole series have full nekudos; from use 8 on, none.
+  Counted in series order, prefixes and endings ignored (וְהַבַּיִת is a use of בַּיִת). `tools/fix.py` drops them for you.
+  The Keeper Notebook, Code corner and Pictures keep their nekudos, and so do "> " lines.
+- Anchor words: the most common words of Tanach that are also everyday modern Hebrew (top ANCHOR_TOP by
+  tanach_count, modern_ok=yes) come back at least once in every ANCHOR_GAP chapters after they are taught
+  (reported with --book N).
 """
 import argparse
 import csv
@@ -31,6 +41,7 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_WORDS = os.path.join(ROOT, "words", "core.csv")
 BOOKS_DIR = os.path.join(ROOT, "books")
+NAMES_CSV = os.path.join(ROOT, "bible", "NAMES.csv")
 CHAPTERS_PER_BOOK = 40
 
 # Bible table: words per chapter and longest sentence.
@@ -47,6 +58,9 @@ NEW_WORDS_RANGE = {1: (2, 3), 4: (6, 8)}  # the bible only fixes these two books
 COMEBACKS = (1, 3, 7, 15, 30)
 GLOSSED_USES = 3
 NOTEBOOK_MAX = 5
+POINTED_USES = 7  # HoS 2026-12-03: nekudos for the first 7 uses in the series, then none
+ANCHOR_TOP = 150
+ANCHOR_GAP = 10
 
 # Points and cantillation, without maqaf (05BE), paseq (05C0), sof pasuq (05C3), nun hafukha (05C6).
 MARKS = "֑-ׇֽֿׁׂׅׄ͏"
@@ -205,6 +219,7 @@ class Lexicon:
         self.forms_plain = {}  # plain -> (list word, gloss, file)
         self.names_single = set()  # plain keys
         self.names_multi = []  # tuples of plain keys
+        self.english_names = []  # (compiled regex, english, hebrew) from bible/NAMES.csv, longest first
         if self.ok:
             self._load_words()
         self._load_forms_and_names()
@@ -253,6 +268,26 @@ class Lexicon:
                     val = (word, gloss, os.path.relpath(p, ROOT))
                     self.forms.setdefault(form, val)
                     self.forms_plain.setdefault(plain_key(form), val)
+        if os.path.exists(NAMES_CSV):
+            pairs = []
+            with open(NAMES_CSV, encoding="utf-8-sig", newline="") as f:
+                for rec in csv.reader(f):
+                    if len(rec) < 2 or not re.search("[א-ת]", rec[0]):
+                        continue
+                    heb = norm(rec[0].strip())
+                    toks = [plain_key(t) for t in HEB_TOKEN.findall(heb)]
+                    on_list = heb in self.by_pointed  # a word on the list (יִשְׂרָאֵל) stays a word
+                    if toks and not on_list:
+                        if len(toks) == 1:
+                            self.names_single.add(toks[0])
+                        else:
+                            self.names_multi.append(tuple(toks))
+                    for eng in rec[1].split("|"):
+                        eng = eng.strip()
+                        if eng:
+                            pairs.append((eng, heb))
+            pairs.sort(key=lambda x: -len(x[0]))
+            self.english_names = [(re.compile(r"(?<![A-Za-z])" + re.escape(e) + r"(?![A-Za-z])"), e, h) for e, h in pairs]
         for p in sorted(glob.glob(os.path.join(BOOKS_DIR, "book-*", "NAMES.md"))):
             text = open(p, encoding="utf-8").read()
             for line in text.splitlines():
@@ -286,6 +321,19 @@ class Lexicon:
             if rest in self.names_single and rest != plain:
                 return True
         return False
+
+    def name_core(self, plain):
+        """The name inside a token (without its prefix letters), or None."""
+        if plain in self.names_single:
+            return plain
+        for rest, _ in prefix_options(plain):
+            if rest in self.names_single and rest != plain:
+                return rest
+        if not self.by_plain.get(plain):
+            for name in self.names_multi:  # one part of a longer name (יוֹסֵף חַי)
+                if plain in name:
+                    return plain
+        return None
 
     @functools.lru_cache(maxsize=None)
     def lookup(self, token):
@@ -572,6 +620,59 @@ class Series:
         return self._used[c.global_index]
 
 
+def strip_nikud(tok):
+    return NIKUD.sub("", tok)
+
+
+def story_lines(c):
+    """(line number, text) of the story body, without '> ' quote lines."""
+    for off, line in enumerate(c.body.splitlines()):
+        if not is_quote_line(line):
+            yield c.body_start_line + off, line
+
+
+def pointing_uses(chapters, lex, upto=None):
+    """Every Hebrew word and name in the story text of these chapters (series order), numbered by
+    how many times that word has been used in the series so far.
+    Yields (chapter, line number, match start, match end, token, n)."""
+    counts = {}
+    for c in chapters:
+        if upto is not None and c.global_index > upto:
+            break
+        for ln, line in story_lines(c):
+            for m in HEB_TOKEN.finditer(line):
+                tok = norm(m.group(0)).strip("'\"")
+                if is_letter_only(tok):
+                    continue
+                plain = plain_key(tok)
+                core = lex.name_core(plain)
+                if core is not None:
+                    key = "N:" + core
+                else:
+                    rows, _, _ = lex.lookup(tok)
+                    rows = sorted(rows, key=lambda r: r["_level"])
+                    if rows:
+                        seen = [r for r in rows if counts.get(r["id"])]
+                        key = max(seen, key=lambda r: counts[r["id"]])["id"] if seen else rows[0]["id"]
+                    else:
+                        key = "P:" + plain
+                counts[key] = counts.get(key, 0) + 1
+                yield c, ln, m.start(), m.end(), tok, counts[key]
+
+
+def english_name_hits(c, lex):
+    """English spellings of Hebrew names in the story text: {english: (hebrew, count, first line)}."""
+    hits = {}
+    for ln, line in story_lines(c):
+        for rx, eng, heb in lex.english_names:
+            found = rx.findall(line)
+            if found:
+                h = hits.setdefault(eng, [heb, 0, ln])
+                h[1] += len(found)
+                line = rx.sub(" ", line)  # so "Yosef" is not counted again inside "Yosef Chai"
+    return hits
+
+
 def where(c):
     return f"Book {c.book} Ch {c.chapter}"
 
@@ -681,9 +782,30 @@ def check_chapter(path, lex, series):
         r.note(f"{len(new_words)} new words; the bible asks for {rng[0]}-{rng[1]} per chapter in Book {book}.")
 
     uses = ch.hebrew_uses(lex)
-    for tok, glossed, ln, gloss in uses:
-        if not is_letter_only(tok) and not NIKUD.search(tok):
-            r.problem(f"line {ln}: '{tok}' has no nekudos. Every Hebrew word needs full nekudos.")
+
+    # Hebrew names in Hebrew letters (HoS 2026-12-03).
+    for eng, (heb, n, ln) in english_name_hits(ch, lex).items():
+        r.problem(f"line {ln}: '{eng}' ({n}x in this chapter) is a Hebrew name: write it in Hebrew letters, {heb}. "
+                  f"`python3 tools/fix.py --book {book}` does it.")
+
+    # Nekudos: uses 1-7 in the series pointed, from use 8 on not (HoS 2026-12-03).
+    if ch.global_index is not None and series is not None:
+        bad_on, bad_off = [], []
+        for c, ln, a, b, tok, n in pointing_uses(series.chapters, lex, upto=ch.global_index):
+            if c.global_index != ch.global_index:
+                continue
+            has = bool(NIKUD.search(tok))
+            if n <= POINTED_USES and not has:
+                bad_on.append(f"'{tok}' (line {ln}, use {n})")
+            elif n > POINTED_USES and has:
+                bad_off.append(f"'{tok}' (line {ln})")
+        if bad_on:
+            r.problem(f"{len(bad_on)} Hebrew words are in their first {POINTED_USES} uses in the series and need full nekudos: "
+                      + ", ".join(bad_on[:8]) + (" ..." if len(bad_on) > 8 else ""))
+        if bad_off:
+            r.problem(f"{len(bad_off)} Hebrew words are past use {POINTED_USES} in the series and must lose their nekudos: "
+                      + ", ".join(bad_off[:8]) + (" ..." if len(bad_off) > 8 else "")
+                      + f". `python3 tools/fix.py --book {book}` does it.")
 
     if not lex.ok:
         r.note(f"Word list {os.path.relpath(lex.path, ROOT)} not found: word, level, gloss and teaching checks skipped.")
@@ -837,6 +959,45 @@ def comeback_report(book, lex, series):
     return r
 
 
+def anchor_rows(lex):
+    rows = [x for x in lex.rows if not x["_affix"] and (x.get("modern_ok") or "").strip().lower() == "yes"]
+    rows.sort(key=lambda x: -int((x.get("tanach_count") or "0").strip() or 0))
+    return rows[:ANCHOR_TOP]
+
+
+def anchor_report(book, lex, series):
+    r = Report(f"Book {book} anchor words (the {ANCHOR_TOP} most common Tanach words used in modern Hebrew: "
+               f"once taught, back at least once in every {ANCHOR_GAP} chapters)")
+    if not lex.ok:
+        r.print()
+        return r
+    lo_g = (book - 1) * CHAPTERS_PER_BOOK + 1
+    hi_g = book * CHAPTERS_PER_BOOK
+    for x in anchor_rows(lex):
+        t = series.taught_at.get(x["id"])
+        if x["_level"] > book:
+            continue
+        start = t.global_index if t else (lo_g - 1 if x["_level"] < book else None)
+        if start is None:
+            continue
+        last = start
+        for g in range(start + 1, hi_g + 1):
+            if g not in series.by_index:
+                if g < lo_g:
+                    last = g  # an earlier book's chapter not written yet: do not blame this book
+                    continue
+                break  # stop at the first chapter of this book not written yet
+            if x["id"] in series.used_ids(series.by_index[g]):
+                last = g
+            elif g >= lo_g and g - last >= ANCHOR_GAP:
+                c = series.by_index[g]
+                r.problem(f"'{x['hebrew']}' ({x.get('english', '')}) has not come back for {ANCHOR_GAP} chapters; "
+                          f"use it in {where(c)} or the chapter before.")
+                last = g  # report each gap once
+    r.print()
+    return r
+
+
 def explain(lex, word):
     rows, tags, how = lex.lookup(word)
     t = norm(word)
@@ -874,6 +1035,7 @@ def main():
     reports = [check_chapter(f, lex, series) for f in files]
     if a.book:
         reports.append(comeback_report(a.book, lex, series))
+        reports.append(anchor_report(a.book, lex, series))
     bad = sum(1 for r in reports if r.problems or r.divine)
     print(f"\n{len(reports) - bad} passed, {bad} with problems.")
     if any(r.divine for r in reports):

@@ -4,6 +4,38 @@ New here, or giving an account to someone? Read [START-HERE.md](START-HERE.md).
 
 Started 2026-12-01. Target: boys reading on 2026-12-15.
 
+## Lanes for builders (accounts 11+; see PROMPTS.md, "Builders")
+
+A builder claims the first free lane from the top, does it to the finish, then claims the next. A lane is **free** when "Claimed by" is empty, or its last heartbeat is more than 6 hours old **and** nothing was pushed in its folder for 6 hours (`git log -1 --format=%cr -- <folder>`). The original account for that folder may take it back any time by writing its name in the row; the builder then moves to the next free lane.
+
+| # | Lane | Folder | Original owner | Claimed by | Last heartbeat (UTC) | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Book 1 pilot finish: `tools/fix.py --book 1`, every Book 1 flag on this board, depth pass Ch 4-40, checker clean (`--book 1`), tests in `teacher/book-1/` updated to match. **Due 2026-12-12** (class reads from 12-15). | books/book-1, teacher/book-1 | 2 | | | Ch 1-3 depth done |
+| 2 | Book 2 finish: Hatikvah out (bible, HoS decision 1), every Book 2 flag, Book 1 comebacks and anchor words, `fix.py --book 2`, depth pass Ch 9-10 and 19-40, checker clean | books/book-2 | 3 | | | Ch 1-8, 11-18 depth done |
+| 3 | Book 3: depth pass on the outline, then Ch 1-40 | books/book-3 | 4 | | | Outline, Ch 1-2 |
+| 4 | Book 4: depth pass on the outline, then Ch 1-40 | books/book-4 | 5 | | | Outline, Ch 1-2 |
+| 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | | | Outline |
+| 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | | | Outline, Ch 1 |
+| 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | | | Outline |
+| 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | | | Book 1 done; Book 2 Ch 1-8, 11-18 |
+| 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | | | Order 02 checked, not sent |
+
+## Decisions taken (HoS may overrule)
+(Builders: one line each, newest first: date, what you decided, why, where.)
+
+## Emails to send
+(For accounts with no email tool: the email as you would send it. Anyone with an email tool sends it and deletes it here.)
+
+## HoS, 2026-12-03 (binding; full text in the bible, "HoS decisions, 2026-12-03")
+- **Yeshivish families: Hatikvah is out**, and with it every Zionist or secular-national symbol held up as a value. History is told through frum eyes.
+- **The pull of the great fantasy series, kept frum**: build every book on it.
+- **Words:** the most frequent words of Tanach that are also everyday modern Hebrew are taught first and reinforced most (anchor words: back at least every 10 chapters; `check.py --book N` reports them).
+- **Hebrew names always in Hebrew letters** (`bible/NAMES.csv`). **Nekudos drop after a word's 7th use in the series.** `python3 tools/fix.py --book N` does both; the checker enforces both. Owners of Books 1 and 2: run it first (it takes a second), then fix what the checker lists.
+- **Zeidy's age does not matter.** Leave it.
+- **Questions and updates by email** (CONTACTS.md): few, only what matters. **4 more accounts (builders)** start now; they take the free lanes above.
+
+## Accounts
+
 | Account | Job | Status |
 | --- | --- | --- |
 | 1 | Lead: word list, story bible, sample, sends picture orders, final check | Story bible done (with wonder rules and decisions between books). Sample Ch 1 done (waiting for HoS approval). Word list done: words/core.csv (1,000 words, levels 1-7). Picture order 1 sent. |
@@ -15,7 +47,7 @@ Started 2026-12-01. Target: boys reading on 2026-12-15.
 | 7 | Book 6, The King Who Chose (Grade 7) | Outline done: `books/book-6/OUTLINE.md` (40 chapters, all 150 level-6 words placed with comebacks, 8 Khazar flashbacks, sources). Mr. Thorne is unmasked in Ch 30; the outline lists the hints I pay off (ring tap, leather-and-peppermint smell, a Hebrew word he shouldn't know). Book 5 writer: I start one week after Key 5 is stolen, Keys 3 and 5 with the Collector; please let Kivi glimpse words on Key 5 about "the fortress of the king who chose". Writing chapters now. |
 | 8 | Book 7, The Attic in Cairo (Grade 8) | Outline done: `books/book-7/OUTLINE.md` (40 chapters, all 100 level-7 words placed, flashbacks to Fustat 1896). Writing chapters next. |
 | 9 | Art and design | Book 1 sample PDF done with real cover and Ch 1 pictures (`out/book-1-sample.pdf`). Order 02 READY TO SEND (`art/orders/ORDER-02.md`, 22 pictures: Book 1 ch 2-10 + the Hidden Library map). Rank card (`out/rank-card-book-1.pdf`) and endpaper map piece (`out/endpaper-book-1.pdf`) designed; the same tool makes every book's. |
-| 10 | Checker, teacher guide, tests | 2026-12-02 (evening). **Done:** the checker (bible rules, prefixes and endings, הֲ־, FORMS.csv, NAMES.md, `--why`; duplicate-row bug fixed); `tools/wordchart.py`; `teacher/DAILY-ROUTINE.md`; **all Book 1 tests: Ch 1-40, Mission Checks 1-8, the final Mission Check and the Aleph rank card** (oath now matches Ch 39); Book 1 word chart; read-through of Book 1 Ch 21-40 (flags below); `depth/DEPTH.md`; `girls/PLAN.md` (on hold). Book 2 tests for Ch 1-8 and 11-18, Mission Checks 1 and 3 (the chapters with a depth pass). **Next:** Book 2 tests for Ch 9-10 and 19-40 and Mission Checks 2, 4-8 as account 3 finishes each depth pass; re-run the checker as accounts 2 and 3 push and update the tests their fixes touch. |
+| 10 | Checker, teacher guide, tests | 2026-12-02 (evening). **Done:** the checker (bible rules, prefixes and endings, הֲ־, FORMS.csv, NAMES.md, `--why`; duplicate-row bug fixed); `tools/wordchart.py`; `teacher/DAILY-ROUTINE.md`; **all Book 1 tests: Ch 1-40, Mission Checks 1-8, the final Mission Check and the Aleph rank card** (oath now matches Ch 39); Book 1 word chart; read-through of Book 1 Ch 21-40 (flags below); `depth/DEPTH.md`; `girls/PLAN.md` (on hold). Book 2 tests for Ch 1-8 and 11-18, Mission Checks 1 and 3 (the chapters with a depth pass). **Next:** Book 2 tests for Ch 9-10 and 19-40 and Mission Checks 2, 4-8 as account 3 finishes each depth pass; re-run the checker as accounts 2 and 3 push and update the tests their fixes touch. 2026-12-03: checker enforces the HoS rules of 12-03 (names in Hebrew from `bible/NAMES.csv`, nekudos only for the first 7 uses, anchor words every 10 chapters); `tools/fix.py --book N` does names and nekudos; builder lanes, CONTACTS.md and the builder prompt (PROMPTS.md, START-HERE.md) set up for the HoS. |
 
 ## Notes from account 1
 - 2026-12-02: **For a rav before print:** every chapter with `rav_check:` in its front matter (first: Book 1 Ch 7, pikuach nefesh on Shabbos). Decided: no pipe or smoking in any book; the Collector's trace is leather and peppermint.
@@ -93,7 +125,7 @@ Clean: Book 2 Ch 4, 5, 11, 14, 15, 17. No Divine Name, magic, smoking or changed
 - Ch 2 (line 184) "The last time I saw that wall from inside, I was eleven" vs Ch 3 and Ch 5 (he came back many times as a grown man). Ch 3 (line 24) "I was eleven. Like you will be soon, Kivi": Kivi is about 9. "Not much older than you."
 - Ch 18 (lines 8, 106): Tiferes Yisrael blown up on "the night of May 20, 1948". Most sources say about May 21 (or after the surrender). Check the date, or leave the shul unnamed that night.
 - More, from writing the Book 2 tests: Ch 3 vs Ch 6: Zeidy does not know where the other half went, but Yosef Chai says "We hid the map together." Ch 6: סְלִיחָה is "the only polite Hebrew word he had", but he says בְּבַקָּשָׁה next and learned תּוֹדָה in Ch 2 ("one of the few"). Ch 8: "only one arch standing for many years": the arch was rebuilt as a memorial in 1977; "a few years ago" for 2010 is 16 years. Ch 12: a church bell tells them it is noon (optional: a clock). Ch 13: everyone knows Grell is coming to the cellar that night; Dod Eitan phones the police first, as in Ch 11. Ch 14: the Code corner "Answer from Chapter 13" (a green glow on an old table) matches nothing in Ch 13. Ch 16: its Code corner says the sneakers are confirmed "in Chapter 19"; Ch 8 says Chapter 22. Ch 18: "three nights of work" on the fake key, but Reb Shmuel was hurt on May 19 (Ch 14): "two nights".
-- **For the HoS (via account 1):** Ch 6 (line 74): the password is Hatikvah, the anthem ("We sang it. In the shelter"). Some frum parents will not want the anthem as the holy word. If he wants it changed: תִּקְוָה from a pasuk or a niggun, without naming the anthem. (Book 2 Ch 39's oath line וְהַתִּקְוָה לְעוֹלָם ties in.)
+- **DECIDED by the HoS 2026-12-03: Hatikvah is out** (bible, HoS decision 1). Was: Ch 6 (line 74): the password is Hatikvah, the anthem ("We sang it. In the shelter"). Some frum parents will not want the anthem as the holy word. If he wants it changed: תִּקְוָה from a pasuk or a niggun, without naming the anthem. (Book 2 Ch 39's oath line וְהַתִּקְוָה לְעוֹלָם ties in.)
 
 ### Book 1, read-through Ch 21-40 by account 10, 2026-12-02 (for account 2; account 1 where marked)
 **Safety and the call-for-help rule (most important; HoS: "if someone's life is even a little in danger, you call"):**
@@ -119,7 +151,7 @@ Clean: Book 2 Ch 4, 5, 11, 14, 15, 17. No Divine Name, magic, smoking or changed
 - Ch 24: "Shimmy's great-great-grandfather"; Ch 22 makes him Rafi's grandfather, so Shimmy's great-grandfather.
 - Ch 30: Zeidy ate nothing "for two days" vs "not since the sun came up yesterday". Kivi asks "Who is he?" about the man in the photo; Ch 6 and 8 already say Zeidy's teacher.
 - Ch 31: the museum trip was Ch 9, not "the very first day"; Ch 9 never shows Pike touching the scarf (add one line there to make the clue fair). Ch 31 also has two quotes in a row from one speaker.
-- Ch 32: "He sighed. 'For seventy-eight years...'" reads as Kivi; it is Zeidy. 1948 + 78 years makes Zeidy about 87; the bible says about 80 (account 1: pick one).
+- Ch 32: "He sighed. 'For seventy-eight years...'" reads as Kivi; it is Zeidy. (Zeidy's age: HoS 2026-12-03, does not matter; leave it.)
 - Ch 33 "not even three weeks" vs Ch 35 "almost a חֹדֶשׁ"; Ch 40 "a month ago". Make them all "three weeks" / "a few weeks".
 - Ch 34: "a slice of moon, thin and silver" a few nights after Ch 27's full moon; a thin moon is not up late at night. "The bright moon".
 - Ch 39: "three feet of snow" is beyond Baltimore's record (about 29 inches, 2016). "Two feet".
