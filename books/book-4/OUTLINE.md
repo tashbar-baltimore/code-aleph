@@ -56,9 +56,9 @@ Binding on every chapter below; each chapter now has a **Depth** line (its turn,
 
 The message, once fully read (pages + dots + pinholes):
 
-> הַמַּפְתֵּחַ בְּדֶרֶךְ הַבַּרְזֶל תַּחַת הָרֹאשׁ הַלָּבָן. מִן הַיָּם, בַּקִּיר הַשְּׂמֹאל, הָאֶבֶן הָאַרְבָּעִים. דַּבֵּר אֶל הַסֶּלַע, אַל תַּכֶּה. הַדָּבָר אֲשֶׁר נָתַתִּי לְךָ הוּא הַמַּפְתֵּחַ.
+> הַמַּפְתֵּחַ בְּדֶרֶךְ הַבַּרְזֶל תַּחַת הָרֹאשׁ הַלָּבָן. מִן הַיָּם, בַּקִּיר הַשְּׂמֹאל, הָאֶבֶן: עֲשָׂרָה, אַרְבַּע פְּעָמִים. דַּבֵּר אֶל הַסֶּלַע, אַל תַּכֶּה. הַדָּבָר אֲשֶׁר נָתַתִּי לְךָ הוּא הַמַּפְתֵּחַ.
 
-(The key is in the iron road under the white head. From the sea, in the left wall, the fortieth stone. Speak to the rock, do not strike. The word I gave you is the key.)
+(The key is in the iron road under the white head. From the sea, in the left wall, the stone: ten, four times. (אַרְבָּעִים is a level-6 word, so the number is a riddle: four times ten, forty; Ch 20.) Speak to the rock, do not strike. The word I gave you is the key.)
 
 "The iron road" is the old British railway tunnel; "the white head" is Rosh HaNikra, the white chalk cliff.
 
@@ -209,7 +209,7 @@ Flashbacks (8 chapters, about one in five): 27 June - 4 July 1976. Each flashbac
 - **New words:** שָׁר, עָזַר, הִסְתִּיר, נִצַּב
 - **Review words:** מַר, עָיֵף, כָּתֵף, רָעֵב, לָמַד, חֲצִי, שָׁחֹר, הֵבִין
 - **Code / password / map:** Dod Eitan's song: the reader finds the hidden words.
-- **Depth:** Turn: they came to listen, and they were heard. Question: who on the ship is watching the beach every night? World: Keeper niggunim carry words. Clue: Dod Eitan sings one word twice, אַרְבָּעִים (the stone, Ch 20). Wonder: a whisper heard across half a kilometer of water (explained Ch 9: the dish gathers sound to one point). Safety: grown-ups with them, police on the road; Noam's rush is shown as wrong and costs him.
+- **Depth:** Turn: they came to listen, and they were heard. Question: who on the ship is watching the beach every night? World: Keeper niggunim carry words. Clue: under the song, the dish catches a man's voice in English: '...tomorrow... the old man's boat...' (paid off Ch 9, and it clears Yosef the fisherman for the reader before Kivi). Wonder: a whisper heard across half a kilometer of water (explained Ch 9: the dish gathers sound to one point). Safety: grown-ups with them, police on the road; Noam's rush is shown as wrong and costs him.
 ### 8. Sand and Heat
 - **What happens:** FLASHBACK, 27-28 June 1976. Seven hours on the ground at Benghazi in the heat; then south to Entebbe, Uganda, and into the old terminal. Thirst, fear, children crying. Shaul gives Benny his water. That night, Shaul starts writing in the blank pages at the back of the Chumash.
 - **Cliffhanger:** A hijacker sees him writing, and grabs the Chumash out of his hands.
@@ -303,7 +303,7 @@ Flashbacks (8 chapters, about one in five): 27 June - 4 July 1976. Each flashbac
 - **New words:** מַרְאֶה, פַּעַם, רֹחַב, יָסַף
 - **Review words:** חָלָה, הוֹשִׁיעַ, כֹּחַ, נִשְׁבַּע, קָרַע, מְעִיל, נַעַל, חַיִּים, מִסְפָּר, בָּחַר, חָלַק, עָזַב, לָבָן, מַפָּה, מִזְרָח, שְׂמֹאל
 - **Code / password / map:** Pinhole message; Rashi letters ע פ צ.
-- **Depth:** Turn: the Collector had the book for days and never saw the most important part, because he only looked at it. Question: where is Saba Benny? World: Parshas Chukas, the parsha of that Shabbos in 1976 and of this Shabbos too. Clue: the holes are under the letters of אַרְבָּעִים (Dod Eitan's song, Ch 7).
+- **Depth:** Turn: the Collector had the book for days and never saw the most important part, because he only looked at it. Question: where is Saba Benny? World: Parshas Chukas, the parsha of that Shabbos in 1976 and of this Shabbos too. Clue: the pinholes give the number as a riddle, עֲשָׂרָה, אַרְבַּע פְּעָמִים: the boy reading can work out forty before Kivi says it.
 
 ## Part 3: The Iron Road (21-30)
 
