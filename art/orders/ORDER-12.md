@@ -155,7 +155,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Shaul (Book 4 flashbacks, 1976, about 45; new): short black beard, round glasses, black kippah, white shirt (later torn and gray), a pen in his pocket.
 - Young Benny (Book 4 flashbacks, 1976, 12; new): thin, big ears, short brown hair, small black kippah, striped shirt, white tzitzis strings.
 
-The picture: Inside an old passenger plane in 1976: a young man with a thin face standing in the aisle (the gun only half seen, low), passengers ducking; in the front, a calm man with a short black beard and round glasses bending forward, his hand slipping a small worn book into the shirt of a thin, big-eared boy.
+The picture: Inside an old passenger plane in 1976: a young man with a thin face standing in the aisle (the gun only half seen, low), men and boys ducking (only men and boys in view); in the front, a calm man with a short black beard and round glasses bending forward, his hand slipping a small worn book into the shirt of a thin, big-eared boy.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -171,7 +171,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described; police officers, pilots, soldiers and other men in uniform may be clean-shaven, with a uniform cap and no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-The picture: An airplane window with a low red sun over flat brown land, a runway below.
+The picture: An airplane window with a high white sun over flat brown land, a runway below.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

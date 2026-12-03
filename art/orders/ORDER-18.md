@@ -57,7 +57,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Zeidy (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 - Yechiel (Book 3's new friend, 10; ref ca-cast-book3-friends, left, from order 3): slim, dark skin, black curly peyos down to his jaw, large white knitted kippah, binoculars around his neck, sand-colored shirt, white tzitzis strings.
 
-The picture: Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A sunny front room with open windows; Zeidy and the four boys sitting on cushions on the floor around a low table with an old yellow note with faint brown lines on it; Yechiel holding up a phone for Kivi, who looks without touching it. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.
+The picture: Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A sunny front room with open windows; Zeidy and the four boys sitting on cushions on the floor around a low table with an old yellow note with faint brown lines on it; Yechiel, a little apart, looking at a phone by himself while the others wait it. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

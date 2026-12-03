@@ -15,8 +15,8 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 2. Small: a fisherman's scarred hand gently touching a yellow page covered in curved, unreadable marks (the marks are shapes only, no real letters).
 
 ## Chapter 3: Flight 139
-1. Inside an old passenger plane in 1976: a young man with a thin face standing in the aisle (the gun only half seen, low), passengers ducking; in the front, a calm man with a short black beard and round glasses bending forward, his hand slipping a small worn book into the shirt of a thin, big-eared boy.
-2. Small: an airplane window with a low red sun over flat brown land, a runway below.
+1. Inside an old passenger plane in 1976: a young man with a thin face standing in the aisle (the gun only half seen, low), men and boys ducking (only men and boys in view); in the front, a calm man with a short black beard and round glasses bending forward, his hand slipping a small worn book into the shirt of a thin, big-eared boy.
+2. Small: an airplane window with a high white sun over flat brown land, a runway below.
 
 ## Chapter 4: Letters like Waves
 1. Saba Benny's sunny kitchen: Kivi bent over two old yellow pages with a big magnifying glass, Noam, Shimmy (glasses, gray hoodie) and a thin sunburned boy with a silver whistle leaning close; Zeidy and a gray-bearded fisherman watching from the table. The pages show only wavy shapes, no real letters.

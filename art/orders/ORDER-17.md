@@ -154,7 +154,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Mori Zecharia (Book 3 flashbacks, 1949; new): old teacher, long gray beard, dark robe, Yemenite head covering, a cane.
 - Young Saadia (Book 3 flashbacks, Yemen and Aden 1949, 14; new): thin boy, dark curly peyos, small black kippah, long pale robe, sandals or barefoot, the leather-covered sefer in his arms.
 
-The picture: A long line of Yemenite Jewish families walking through a hot desert; old men riding donkeys, fathers carrying bundles, boys with white head cloths; in front, very old Mori Zecharia with his stick; fourteen-year-old Saadia near the back, holding his little brother Avraham's hand.
+The picture: A long line of Yemenite Jewish men and boys walking through a hot desert; old men riding donkeys, fathers carrying bundles, boys with white head cloths; in front, very old Mori Zecharia with his stick; fourteen-year-old Saadia near the back, holding his little brother Avraham's hand.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
