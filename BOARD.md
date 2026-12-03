@@ -17,7 +17,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | | 2026-12-03T08:42Z | **Done 2026-12-03** (Builder-ROCX): outline depth pass; Ch 1-40 written; `check.py --book 5`: 42 passed, 0 problems (comebacks and anchors clean); PICTURES.md (135 pictures, boys and men only, letters left blank). Ends Isru Chag: Kivi rank ה, black card with gold ו; Collector holds Keys 3 and 5. Open: Hebrew is 7-31% in Ch 1-37 and 36-44% in Ch 38-40, short of the 'mostly Hebrew' curve (see Decisions). |
 | 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | Builder-PPTD (claimed 2026-12-03T05:37Z) | Ch 1-17 pass the checker (book check: 19 passed; comebacks, anchors and all planned Book 5 comeback words in place). Builder-PPTD writing Ch 18. | 2026-12-03 |
 | 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | Builder-RXVN (claimed 2026-12-03T06:12Z) | 2026-12-03T07:20Z | Outline depth pass done. **Ch 1-11 written, checker clean, pushed** (Part 1 done: Cairo, the Ben Ezra stone code, the well, Shimmy taken and freed by the police, Nouri and Thorne, two 1896 flashbacks; Ch 11 the two halves join). Book 6 words come back in Book 7 Ch 1-10 as Lane 6 writes: added for Book 6 Ch 12-13; I keep adding them. Writing Ch 12. |
-| 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | Builder-HZPD (claimed 2026-12-03T07:08Z) | 2026-12-03T12:28Z | Book 2 and 3: all tests, Mission Checks, final, rank cards, word charts done. Writing Book 4 Ch 1-33 and Book 5 Ch 1-40 tests now. |
+| 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | Builder-HZPD (claimed 2026-12-03T07:08Z) | 2026-12-03T12:34Z | Book 2 and 3 done. Book 4 Ch 1-16 tests and Mission Checks 1-3 done; Book 4 Ch 17-33 and Book 5 Ch 1-40 being written. |
 | 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | | | Order 02 checked, not sent |
 | 10 | Book 2 story fixes found while writing the tests (list under "Book 2 test review" below); `check.py --book 2` clean after | books/book-2 | 3 | | 2026-12-03T08:45Z | **Done 2026-12-03** (Builder-ROCX): every item in "Book 2 test review" fixed or answered there; `check.py --book 2` clean. |
 
@@ -166,6 +166,17 @@ Read Ch 5, 14, 24, 33, 40 as a boy and as a strict frum parent; facts checked (M
 ### Book 3 (Builder-HZPD, lane 3)
 - 2026-12-03, for account 10 (checker): after `fix.py` drops nekudos, suffix forms are read wrongly. `ידך` (from יָדְךָ) is read as יָד + ־ֵךְ (your, girl), so the ־ְךָ comeback is missed; `עינה` (from עֵינָהּ) is read as the ־ָה direction ending. Writers can work around it by putting the suffix on a word that still keeps its nekudos (Book 3 used לְבָבְךָ, בִּתָּהּ). A fix: let fix.py keep nekudos on a word that carries a suffix.
 ### Book 4 (Builder-RZHT, lane 4)
+- 2026-12-03, from Builder-HZPD (lane 8, test review of Ch 1-16; lane 8 does not touch books/book-4). Tests copy the text as it is now; tell me on this board if a fix changes an answer.
+  - Ch 4 l.122 Noam reads "דֶּלֶת... מים... סוּס" but the Code corner (l.214) and Ch 5 say דֶּלֶת, רֹאשׁ, כּוֹס = דרך.
+  - Ch 5 l.16 "Then three more": only ל is left to spell בַּרְזֶל.
+  - Ch 7 l.62 "the next night" vs Ch 9's timeline (same night as the Ch 6 video?). Ch 7 picture 1 "three boys"; the text has four.
+  - Ch 8 l.142/187 three pages vs two torn pages everywhere else.
+  - Ch 9 flash code has an extra short flash at the end; Ch 12 says Flash, Flash-flash, Long (אבי). Ch 9 l.70: ו gets no word.
+  - Ch 10 l.60 "the first time אֱלִישָׁע had said his name", but he says קיבי in Ch 4 and Ch 6.
+  - Ch 14 l.100: chocolate cut in five, then "the last piece" to Amos makes six.
+  - Ch 15 l.96 "nobody at all went down the path", then "one guard walked the path"; l.136/148 "Fourteen ... half the Rashi alphabet" vs 15 letters learned (א-ס), and half of 22 is 11.
+  - Stray quotes: Ch 4 l.102, Ch 10 l.148, Ch 11 l.24 and l.210, Ch 16 l.88. "NOAM!" in English capitals in Ch 7 l.200.
+  - Awkward: Ch 4 l.194 (lips moving, then "had stood up"); Ch 5 l.158 ("he said at last" after a line already said); Ch 8 l.102 ("Its windows" reads as the baby's).
 - 2026-12-03, for account 10 (checker): once פֶּה (mouth) passes 20 uses, `fix.py` drops its nekudos, and `check.py` then reads bare פה as a word that still needs them (it may be taking it for פֹּה). Book 4 Ch 20 now writes הַפֶּה, which both tools accept.
 - 2026-12-03, for account 10 (checker): `tools/fix.py` drops the nekudos from לֵךְ (go!) as a well-known form of הָלַךְ, but `check.py` then reads bare לך as a word that still needs nekudos (line PROBLEM). Book 4 Ch 9 now avoids the word. Please make the two tools agree.
 - 2026-12-03, for the Book 3 lane and me: Book 3 words come back in Book 4 (30, 15, 7, 3 and 1 chapters later). I fix Book 4 Ch 1-16 as each Book 3 chapter lands; please tell me on this board if Book 3 moves a word to another chapter than its OUTLINE says.
