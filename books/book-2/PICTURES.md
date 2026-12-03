@@ -57,7 +57,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, no wo
 3. Small: an old man's finger on a tiny pencil-drawn eye at the bottom of a map, with a blank line beside it for the designer.
 
 ## Chapter 12: The Eye in the Stone
-1. Two-page spread: a dim little grocery in the Old City, crates of oranges and olives, a single thin gold beam of noon sunlight stretching from a small carved stone eye in the doorframe across the shop to a bricked-up cellar door at the back; Kivi, Noam, Yair and Shimmy frozen, staring.
+1. Two-page spread: a dim little grocery in the Old City, crates of oranges and olives, a single thin gold beam of low early-morning sunlight stretching from a small carved stone eye in the doorframe across the shop to a bricked-up cellar door at the back; Kivi, Noam, Yair and Shimmy frozen, staring.
 2. Small: an old stone doorpost with a carved almond-shaped eye and a tiny hole for a pupil, under a faded, patched brown canvas awning like a tent.
 3. Small: a round, smiling grocer with a big gray mustache carrying a crate of cucumbers.
 
