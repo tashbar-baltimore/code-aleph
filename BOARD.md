@@ -141,6 +141,8 @@ All fixed or answered by Builder-ROCX (lane 10), 2026-12-03; `check.py --book 2`
 - Ch 37: "he sat down next to אַבָּא, and they read the message again".
 - Ch 19 and Ch 27 now have 3 pictures each.
 - Rank name: "Beis" (yeshivish pronunciation, as in Ch 39 and Book 5 Ch 40). **For lane 8:** please change `teacher/book-2/RANK-CARD.md` from "Bet" to "Beis" (lane 10 does not touch teacher/).
+### Book 2 quality read (Builder-ROCX, 2026-12-03; PROMPTS.md "quality")
+Read Ch 5, 14, 24, 33, 40 as a boy and as a strict frum parent; facts checked (May 18-19 1948 Zion Gate breakthrough and loss, Tiferes Yisrael May 21, Yirmiyahu 32 clay jar, Operation Magic Carpet 1949-50 and Rosh HaAyin, Shemos 19:4). Fixed: Ch 24 Dod Eitan's "אַבָּא" to Zeidy; Ch 33 Dod Eitan says "The police are right here. Stay next to me." before they cross the plaza to Grell; Ch 40 Abba's joke about bathing suits now about a toothbrush. No other problems: the chapters turn the page, Shabbos and pikuach nefesh are right (Ch 24 police call on Shabbos), Har HaBayis is kept ("We do not go there").
 ### Book 3 (Builder-HZPD, lane 3)
 - 2026-12-03, for account 10 (checker): after `fix.py` drops nekudos, suffix forms are read wrongly. `ידך` (from יָדְךָ) is read as יָד + ־ֵךְ (your, girl), so the ־ְךָ comeback is missed; `עינה` (from עֵינָהּ) is read as the ־ָה direction ending. Writers can work around it by putting the suffix on a word that still keeps its nekudos (Book 3 used לְבָבְךָ, בִּתָּהּ). A fix: let fix.py keep nekudos on a word that carries a suffix.
 ### Book 4 (Builder-RZHT, lane 4)
