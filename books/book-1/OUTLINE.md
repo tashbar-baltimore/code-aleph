@@ -257,15 +257,15 @@ The first full Keeper sentence, read word by word: הַסּוֹד בְּרֹאש
 **Code:** the full sentence (the reader reads it before Noam does).
 
 ### 27. The Clock Tower
-Kivi tells Abba everything; Abba drives them and waits at the door with the night guard. The old elevator stops halfway; the boys take the iron stairs up and up. Kivi hates heights. He davens and climbs. At the top: giant clock faces of glass, the יָרֵחַ and a כּוֹכָב behind the backward letters, pigeons, יוֹנָה after יוֹנָה, a frightened צִפּוֹר beating at the glass. The brass disk fits the hub of a small old dial in the wall.
-**Cliffhanger:** A step behind them. The Gray Coat stands between the boys and the stairs. "Good evening, Kivi."
+Kivi tells Abba everything; Abba calls the police first, then drives them, and stays with them every step. The old elevator stops halfway; Abba is too big for the roof hatch, so Kivi climbs five rungs up the shaft, Abba's hand on his sneaker, and pulls the lever that opens the top-floor doors; Abba lifts everyone out. Kivi hates heights. He davens and climbs. At the top: giant clock faces of glass, the יָרֵחַ and a כּוֹכָב behind the backward letters, pigeons, יוֹנָה after יוֹנָה, a frightened צִפּוֹר beating at the glass. The brass disk fits the hub of a small old dial in the wall.
+**Cliffhanger:** A step behind them. The Gray Coat stands between them and the stairs. "Good evening, Kivi."
 **Wonder:** the giant clock works: four huge faces with letters instead of numbers, driven only by heavy falling weights on long chains (real: the tower's clock runs on gravity).
 **New words:** יָרֵחַ (moon), כּוֹכָב (star), יוֹנָה (dove), צִפּוֹר (bird)
 **Review words:** הַ־, זֶה, ־ִי, רָאָה, רֶכֶב, צוּר, מְעָרָה, אֶרֶץ, נַעַר, יֶלֶד, אָח, שַׂר, גַּג, אֶחָד, שְׁנַיִם, שְׁלֹשָׁה
 **Code:** the brass disk on the dial (the letters line up into a word).
 
 ### 28. Kivi's Choice
-Grell does not grab. He offers. כֶּסֶף, זָהָב, Zeidy back tonight, if Kivi tells him what the dial says. Kivi could say a wrong word and Grell would never know. He does not. "I won't tell you. And I won't lie to you." Grell looks at him a long time. The great clock strikes; the gears groan; the pigeons explode into the air, and in the storm of wings the boys run. Grell לָקַח the brass disk, but Kivi has already read it.
+Grell does not grab. He offers. כֶּסֶף, זָהָב, Zeidy back tonight, if Kivi tells him what the dial says. Kivi could say a wrong word and Grell would never know. He does not. "I won't tell you. And I won't lie to you." Grell looks at him a long time. The great clock strikes; the gears groan; the pigeons explode into the air, and in the storm of wings Kivi turns the dial. Grell לָקַח the brass disk and runs; Abba lets him go (the guard has radioed the police). Kivi has already read it.
 **Cliffhanger:** Kivi read the dial: the place where the Collector keeps what he steals. "That's where Zeidy is."
 **Wonder:** the brass disk on the old dial: when it turns, the clock's own letters line up behind its holes to spell the answer.
 **New words:** נָתַן (give), לָקַח (take), כֶּסֶף (silver, money), זָהָב (gold)
@@ -273,7 +273,7 @@ Grell does not grab. He offers. כֶּסֶף, זָהָב, Zeidy back tonight, if
 **Code:** the dial word (given in the text only, never in the picture).
 
 ### 29. The Warehouse
-A dark warehouse by the harbor, the address the dial gave. Shimmy opens the side lock with a bent paper clip. Inside: stolen treasures, a חֶרֶב, a מָגֵן, a silver עֲטָרָה for a Sefer Torah, a carved כִּסֵּא as if for a מֶלֶךְ, torn sefarim behind glass. Abba has called the police; they are slow. A knock code, two and one, comes through a wall.
+A dark warehouse by the harbor, the address the dial gave. Abba calls the police again when they hear the knock; the boys wait in the locked car until two officers cut the padlock, check the building, and bring them in behind them. Inside: stolen treasures, a חֶרֶב, a מָגֵן, a silver עֲטָרָה for a Sefer Torah, a carved כִּסֵּא as if for a מֶלֶךְ, torn sefarim behind glass. Abba has called the police; they are slow. A knock code, two and one, comes through a wall.
 **Cliffhanger:** A door marked with a gold א. From behind it: Zeidy's niggun, the one he hums on Thursday nights.
 **Wonder:** in the warehouse, a silver crown for a Sefer Torah chimes softly in a draft; its little bells are tuned (real old Torah crowns have bells).
 **New words:** חֶרֶב (sword), מָגֵן (shield), עֲטָרָה (crown), מֶלֶךְ (king)
@@ -281,8 +281,8 @@ A dark warehouse by the harbor, the address the dial gave. Shimmy opens the side
 **Code:** the knock code from Chapter 10 (the reader answers it).
 
 ### 30. Zeidy Found
-Zeidy יָשַׁב on a crate, tied, alive, smiling. "I knew you would read it." He has not אָכַל their food; only water from a paper כּוֹס. "You בָּא," he whispers. His first question: "Do you have my cane?" Kivi does. The boys cut the ropes; sirens arrive at last. Pike is caught at the gate. Grell is gone.
-**Cliffhanger:** On the warehouse wall, a map of Baltimore with one red pin, in Zeidy's shul, and the stolen 1948 photo. The old man's face is circled in red. "Who is he?"
+Zeidy יָשַׁב on a crate, tied, alive, smiling. "I knew you would read it." He has not אָכַל their food; only water from a paper כּוֹס. "You בָּא," he whispers. His first question: "Do you have my cane?" Kivi does. An officer forces the door; Abba cuts the ropes; Zeidy eats a rugelach (mezonos) from Uncle Rafi; more police arrive. Pike is caught at the gate. Grell is gone.
+**Cliffhanger:** On the warehouse wall, a map of Baltimore with one red pin, in Zeidy's shul, and the stolen 1948 photo. The old man's face, Zeidy's teacher, is circled in red. "Who would circle him? And why?"
 **Wonder:** Zeidy scratched a message on the warehouse's frosted window with his fingernail, from inside. Kivi breathes on it and it shows.
 **New words:** יָשַׁב (sit; live), אָכַל (eat), כּוֹס (cup), בָּא (come)
 **Review words:** חֶרֶב, מָגֵן, עֲטָרָה, מֶלֶךְ, יָרֵחַ, כּוֹכָב, יוֹנָה, צִפּוֹר, עֶבֶד, שַׁעַר, פָּנִים, טַבַּעַת, שֶׁמֶשׁ, רוּחַ, קָטָן, גָּדוֹל
@@ -293,7 +293,7 @@ Zeidy יָשַׁב on a crate, tied, alive, smiling. "I knew you would read it."
 ### 31. The Gray Coat's Mistake
 Zeidy is home and the house is full of food and family. But a big gray כֶּלֶב, Grell's dog, is found wandering at the warehouse and brought to the police; Shimmy feeds it rugelach and it follows him everywhere. Zeidy says Grell is a דֹּב: slow, strong, and he never stops; and the Collector is a נָחָשׁ. Grell's mistake: a slip of paper rolled inside the dog's collar.
 **Cliffhanger:** The paper: "The night of the great storm. The shul. Bring the boy." The radio: the worst storm in 50 years arrives tomorrow.
-**Wonder:** Shimmy finds a tracking chip, smaller than a button, sewn into Kivi's red scarf. That is how the Gray Coat always knew. Old Keeper cleverness against new machines.
+**Wonder:** Shimmy finds a tracking chip, smaller than a button, sewn into Kivi's red scarf. That is how the Gray Coat always knew. Old Keeper cleverness against new machines. Zeidy sends it straight to the police captain.
 **New words:** כֶּלֶב (dog), זְאֵב (wolf), דֹּב (bear), נָחָשׁ (snake)
 **Review words:** יָשַׁב, אָכַל, כּוֹס, בָּא, נָתַן, לָקַח, כֶּסֶף, זָהָב, רֶכֶב, צוּר, מְעָרָה, אֶרֶץ, שֵׁם, אִישׁ, רַע, טוֹב, שֶׁלֶג, אוֹר
 **Code:** the collar note, half in Hebrew words (the reader reads the Hebrew half).
@@ -349,7 +349,7 @@ Noam leaps from the bimah and bangs the shofar cabinet; Grell turns; Kivi runs t
 **Code:** the half map (the reader knows חוֹמָה from the drawings).
 
 ### 38. Escape in the Snow
-Out the back door into the blizzard. The boys run through the park, the גַּן, Grell close behind. Across a frozen stream, a small נָהָר. The ice cracks under Grell, not under the light boys. He goes in; a drop of דָּם on the snow from his scarred hand. Kivi throws his scarf, not the map, and the boys pull him out, because you save a life. Grell crawls up, stares at Kivi, and is gone, leaving his heavy wet gray coat on the ice. The שָׁמַיִם clear; stars.
+Out the back door into the blizzard. The boys run through the park, the גַּן, Grell close behind. Across a frozen stream, a small נָהָר. The ice cracks under Grell, not under the light boys. He goes in; a drop of דָּם on the snow from his scarred hand. The boys shout to the far flashlights for help; Kivi lies flat on the bank and throws his scarf, not the map, and the boys pull him out, because you save a life. (They crossed the ice only to escape; you never walk on ice.) Grell crawls up, stares at Kivi, and is gone, leaving his heavy wet gray coat in the snow. The שָׁמַיִם clear; stars.
 **Cliffhanger:** In the gray coat's pocket: a plane ticket. To Tel Aviv. Next month.
 **Wonder:** after the blizzard the sky clears to more stars than Kivi has ever seen over the city; frozen stream ice sings and cracks.
 **New words:** שָׁמַיִם (sky, heaven), נָהָר (river), דָּם (blood), גַּן (garden)
@@ -361,13 +361,13 @@ Warm at last, Zeidy tells them everything, almost. The Keepers began long ago; t
 A bouquet arrives from Mr. Thorne of the museum, "so sorry to hear of your troubles." Zeidy sets it outside the door without a word.
 **Cliffhanger:** Zeidy stops at the last line of the oath. "That line, I tell you only in Yerushalayim."
 **Wonder:** Zeidy opens his closet's false back and shows the boys his 1948 Keeper tools: a loupe, a glass pen, a little brass bell.
-**The pull:** the oath (bible canon): Zeidy says it aloud, "Ani shomer. Hasod belibi." "I am a Keeper. The secret is in my heart." Kivi can already write the second half in Hebrew: הַסּוֹד בְּלִבִּי. The first word he will learn to write in Yerushalayim (שָׁמַר is a level-2 word, so it is given in English letters only). Zeidy's loupe shows the bit-word: two tiny letters, כ and י. "A word you will understand much later." Zeidy makes Kivi an Aleph, the first Keeper rank; Noam and Shimmy too. The boy reading earns his Aleph rank card at the Mission Check.
+**The pull:** the oath (bible canon): Zeidy says it aloud, "Ani shomer. Hasod belibi." "I am a Keeper. The secret is in my heart." Kivi can already write אֲנִי and the second half in Hebrew: הַסּוֹד בְּלִבִּי. The word shomer he will learn to write in Yerushalayim (שָׁמַר is a level-2 word, so it is given in English letters only). Zeidy's loupe shows the bit-word: two tiny letters, כ and י. "A word you will understand much later." Zeidy makes Kivi an Aleph, the first Keeper rank; Noam and Shimmy too. The boy reading earns his Aleph rank card at the Mission Check.
 **New words:** נָבִיא (prophet), מִזְבֵּחַ (altar), צֹאן (sheep, flock), בָּקָר (cattle)
 **Review words:** שָׁמַיִם, נָהָר, דָּם, גַּן, נֶשֶׁר, סוּס, גָּמָל, חֲמוֹר, חֹדֶשׁ, שָׁנָה, מִדְבָּר, שָׂדֶה, רֶכֶב, צוּר, מְעָרָה, אֶרֶץ, עַמּוּד, אֶבֶן, קוֹל
 **Code:** the oath (the reader reads it in Hebrew).
 
 ### 40. Next Stop, Yerushalayim
-A letter from Yerushalayim: Noam's big brother's bar mitzvah, and the whole family is invited. A farewell seudah: יַיִן for kiddush, בָּשָׂר, פְּרִי, Ima's best cake, Uncle Rafi's challah, Shimmy invited too. Kivi writes the 150th word in his notebook. That night he finds something under his pillow: a black card with a gold ב.
+A letter from Yerushalayim: Noam's big brother's bar mitzvah, and the whole family is invited. A farewell seudah: יַיִן for a l'chaim, בָּשָׂר, פְּרִי, Ima's best cake, Uncle Rafi's challah, Shimmy invited too. Kivi writes the 150th word in his notebook. That night he finds something under his pillow: a black card with a gold ב.
 **Cliffhanger:** Zeidy looks at it and goes white. "That card is not from the Keepers."
 **Wonder:** the gold ב glows faint green in the dark under the pillow, like the Key. Whoever made it knows Keeper work.
 **New words:** יַיִן (wine), בָּשָׂר (meat, flesh), פְּרִי (fruit), אֵם (mother)
