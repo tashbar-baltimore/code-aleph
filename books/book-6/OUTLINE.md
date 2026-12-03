@@ -1,6 +1,6 @@
 # Book 6: The King Who Chose (הַמֶּלֶךְ שֶׁבָּחַר) — Outline
 
-Grade 7. All Hebrew, simple. 40 chapters, 4 parts of 10. Writer: account 7.
+Grade 7. All Hebrew, simple. 40 chapters, 4 parts of 10. Writer: account 7. Depth pass and chapters 1-40: Builder-PPTD (lane 6), from 2026-12-03. Where this outline and the depth pass below differ, the depth pass wins.
 
 ## The Collector is revealed: Mr. Julian Thorne
 
@@ -13,16 +13,91 @@ As the story bible decides, the Collector is **Mr. Julian Thorne** (in the Hebre
 - **He knows a Hebrew word he should not know:** in ch 23 he reads a carved word before Kivi does.
 - **Never in the same room as the Collector's calls:** in ch 17 the Collector's voice comes from "the little box" while Thorne is "out walking".
 
-**His story (ch 31):** forty years ago young Thorne, son of a rich man, found out about the Keepers. He came to young Mordechai Stern (Zeidy) with a bag of money for one old sefer. Zeidy, poor then, said: "It is not for sale. It is for learning." Nobody had ever said no to Thorne. He has wanted every Key since, and wanted Zeidy to watch him win.
+**His story (ch 31):** fifty years ago young Thorne, son of a rich man, found out about the Keepers. He came to young Mordechai Stern (Zeidy) with a bag of money for one old sefer. Zeidy, a poor young bookbinder's helper then, said: "It is not for sale. It is for learning." Nobody had ever said no to Thorne. He has wanted every Key since, and wanted Zeidy to watch him win.
 
 ## Start and end of Book 6
 
-**Start state (from the bible: where Book 5 ends):** Key 5 was found and then stolen at the Kosel in the Yom Tov crowd. The Collector holds **Keys 3 and 5**; the boys hold **Keys 1, 2 and 4**. Book 6 opens in Yerushalayim in Elul, one week later. Kivi saw the words carved on Key 5 before it was taken; that is how the trail goes north. (Book 5 writer: if you can, let Kivi see words on Key 5 like *"the next is in the fortress of the king who chose"*. If you end differently, tell me in BOARD.md and I will adapt chapters 1-2.)
+**Start state (from the bible and the Book 5 outline):** Key 5 was found and then stolen on Shavuos morning at the Kosel. The Collector holds **Keys 3 and 5**; the boys hold **Keys 1, 2 and 4**. Book 6 opens in Yerushalayim at the start of Elul, **three months after Shavuos** (bible, "Decisions between books"); the family came back for Elul. Kivi is 12, Noam 13, Shimmy 12. Kivi still blames himself for Key 5. He has two things from Book 5: the words on Key 5's shaft, בְּהַר הַצָּפוֹן, אֵצֶל הַמֶּלֶךְ אֲשֶׁר בָּחַר, and the light-message from the Book 5 sunrise (Ch 30), which Binyamin said is "what the Key needs": in Book 6 it is the first words of Devarim 33:4, תּוֹרָה צִוָּה לָנוּ מֹשֶׁה, and it opens Uri's door (Ch 28). (Note to the Book 5 builder on BOARD.md.) Those words send the trail north.
 
 **End state (where Book 7 begins):** The boys hold **Keys 1, 2, 4 and 6**. The Collector, now unmasked as Mr. Thorne, escaped with **Keys 3 and 5** and a photo of Uri's letter, which says the seventh Key is in Mitzrayim, "in the house of hidden pages" (the Cairo Geniza). The king's chest of sefarim is safe with the Keepers. Yona of the Red Village is the new young Gatekeeper. Last scene: Baltimore, before Chanukah; Kivi (12 in this book, bar mitzvah coming in the winter, so that he is bar mitzvah in Book 7 as the bible says) gets a black card with a gold ז and Thorne's ring seal: "Cairo. Before your bar mitzvah." Zeidy: "Then we go to Cairo."
 
+## Depth pass (Builder-PPTD, 2026-12-03; binding for the chapters)
+
+### The book's layers
+- **The big mystery:** where is Key 6, and who is the Collector? **Three threads braided around it:** (1) the Gatekeeper: enemy or Keeper? (2) Uri's story in the flashbacks: how the king's key came to the mountains, and where Uri went after (it points to Book 7); (3) the cut page: someone close to the boys cut Kivi's drawing of Key 5 out of his notebook (Ch 2). Who?
+- **The Torah heart:** בְּחִירָה, choosing. The king chose Torah over the wise men's offers. Uri chooses to stay (Ch 27). Kivi, who could not hold on to Key 5, learns that what a Keeper holds is not metal but Torah, and when Thorne offers him everything "like the king", he chooses as the king did (Ch 30-31). Zeidy's line from long ago, "It is not for sale. It is for learning," is the book's last word on Thorne.
+- **Kivi's arc:** he opens the book blaming himself for Key 5 and hiding it (his flaw: he keeps his fears to himself). He grows by telling Zeidy the truth (Ch 8), leading by noticing (Ch 21-26), and choosing (Ch 31).
+- **False leads (at least two):** (1) the Gatekeeper is the Collector's man (Ch 6-18: fox-fur hat, burns a page with a drawing of Key 5, a staff mark near the place Dod Eitan fell); turned in Ch 19. (2) The village cook Reb Gavriel, a newcomer who asks too many questions and was seen at the bathhouse (Ch 7, 15); turned in Ch 20: he is the Gatekeeper's watchman, a Keeper. (3) The "voice in the little box" comes while Thorne is beside the boys (Ch 23), so he cannot be the Collector; in Ch 30 it is a recording Grell played from below.
+- **The mid-book turn (Ch 19-21):** the hunt changes from "find Key 6 before the Collector" to "the lock needs Key 5, which the Collector has": the boys cannot win alone, and the Collector knows it. He has been waiting for them to open the door for him.
+- **The re-read twist:** Thorne is the Collector, and every kindness was a move: he cut the page at breakfast with his little silver letter-knife (Ch 2), the page burned by the Gatekeeper was that page (Ch 6, explained Ch 19), he came "to help" the night the box was opened (Ch 7), he offered to keep the Keys "safe" (Ch 17), he separated Zeidy from the boys (Ch 23), and in Ch 2 he said, smiling, "Every man must choose, like the king," the same words he says in Ch 30. Peppermint near the notebook (Ch 2) and in the dark behind the door (Ch 29).
+- **Series seeds:** Key 6's bit carries the word בְּפִיךָ (Ch 29; Kivi remembers Reb Shmuel's "a boy with the word in his mouth", Book 5 Ch 38); the six gold letters with a seventh place empty (Ch 37, completed in Book 7); Uri's letter points to the geniza in Mitzrayim (Ch 33, 38); **Grell's hesitation at the fire** (Ch 31: he stares at the burning stair near the sefarim, his scarred hand shakes, and he says "לֹא" to Thorne once; it grows in Book 7, where his scar's story is told). Kivi earns rank ו; the reader earns the ו card. The Book 6 piece of the Hidden Library map is the drawing on the king's chest lid (Ch 29).
+
+### Safety, halacha and morals (fixes to the chapters below)
+- **Grown-ups who know, every time.** Dod Eitan leads every outing from Ch 6 to Ch 16; from Ch 17 (his leg hurt) Yona's father **Reb Yechezkel** (a Keeper's son, calm, a shepherd) goes with the boys, and Dod Eitan directs by radio. The boys never sneak, never go out at night alone, never break into anything.
+- Ch 6: the boys do not follow the Gatekeeper alone. Kivi tells Dod Eitan what he saw; Dod Eitan takes them to watch from far away: "We look. We do not touch."
+- Ch 9: the trap with the open box was set by Kivi **with Zeidy** (Zeidy's watchfulness in Ch 7 is because he knew). They set out before dawn with Dod Eitan and Reb Yechezkel, and Zeidy knows the route.
+- Ch 10: everyone crosses tied to a second safety rope that Dod Eitan rigs; when the main rope is cut, the safety rope holds Kivi and he swings into the wall (Ch 11). Dod Eitan calls the village and the police on the radio at once.
+- Ch 12-16: Dod Eitan is with them in the cave and on the mountain; he radios for help as soon as there is a signal. Ch 15: Dod Eitan goes forward to look and tells the boys to stay; Shimmy, cold and hungry, talks too loud and is caught. Ch 16: Dod Eitan and Kivi plan the Hebrew orders together; Dod Eitan is the one who takes Shimmy out. On the way down Dod Eitan, walking last, is gone (Ch 16 hook).
+- Ch 17: Dod Eitan is found; a doctor from Quba sets his leg. Yona's empty bed: the adults call the police at once.
+- Ch 19: no break-in. Zeidy, Reb Yechezkel and the boys knock on the Gatekeeper's door; he opens; Yona is inside, safe (he went at night when the raven came for him, and left a note his mother found only later).
+- Ch 20: the adults lead the escape over the roofs; the police are called; the Gatekeeper is taken, so the police search the mountain.
+- Ch 23: the police from Quba are coming by the long road with Zeidy in Thorne's hired jeep; the boys climb the short way with Reb Yechezkel and Thorne. (Thorne arranged it: re-read twist.) Grell's men take Zeidy's jeep on the road.
+- Ch 25: Kivi goes down the rope to Noam tied on, with Reb Yechezkel holding it.
+- Ch 27: **Uri does not trick anyone.** He stays, hides the key inside the fortress, and when the riders' leader asks, he says only: "I will not tell you." The riders search, find nothing they can read, and leave when the beacon fires show a Khazar troop coming (Ch 33). Mesirus nefesh, without a lie.
+- Ch 31: the fire is real danger; they shout for help, try the radio (no signal under stone), then follow the smoke. Grell's one "לֹא" (series seed above).
+- Ch 34-35: no race by the boys. Reb Yechezkel and the village men, with Dod Eitan on the radio, plan; the police are told and are cut off by the avalanche. The boys' job is to show the men the goat path and to watch from a high rock with Reb Yechezkel. Grell, running from the men, grabs Kivi on the bank, and the flood takes them both.
+- Ch 36: in the flood **Grell pulls Kivi out**, then runs (series seed: Book 7's Grell). Kivi tells Thorne only the truth. Thorne and Grell escape with Keys 3 and 5 and a photo of Uri's letter. Police and a doctor; everyone is checked.
+- Ch 37: the mincha pasuk is told in the characters' own words (no Tanach text could be checked from this session); quote only what is checked.
+- No women in pictures; the women of the village and Yona's mother are in the text only. No Hatikvah, flags or state ceremonies anywhere.
+
+### Chapter by chapter (turn / new question / Keeper world detail / clue the reader can catch, paid off)
+| Ch | Turn | New question | World detail | Reader clue (paid off) |
+| --- | --- | --- | --- | --- |
+| 1 | The tapping at the window is not a stone or a thief: a raven with a letter | Who sent it, and how does he know where Kivi sleeps? | The ש scratched on the raven's leg ring, the Keeper safe mark | The gate drawing has 40 tiny steps (Ch 9, 21) |
+| 2 | Thorne, a kind helper, knows the Red Village; the page is gone | Who cut the page? | The Keys ring and glow; Keeper metalwork | Thorne's silver letter-knife and peppermint by the notebook (Ch 19, 30) |
+| 3 | The merchant is not reading for himself: he is paid by a "collector of letters" | Is there a Collector in every age? | The scribe's micrography crown | The merchant's ring with a dark stone (Ch 31) |
+| 4 | The driver is not theirs | Who knew their route? | Zeidy's map code: letters for numbers | Thorne asked for the flight time (Ch 23) |
+| 5 | The carpet is a map | Who asked about the fortress yesterday? | Mountain Jews' Keeper links | The carpet's border knots (Ch 9) |
+| 6 | The scary Gatekeeper burns a drawing of Key 5 | Why does he have it? | The staff's notches, the raven lands on it | Kivi's tiny ש in the corner of the burning page (Ch 19) |
+| 7 | Keys box open, Keys gone... | Who opened it? | The sun-window on the shul stone | Zeidy keeps touching his tzitzis (Ch 9) |
+| 8 | The king's chest holds sefarim, not gold | Why would anyone hide books with a key? | Whispering gallery | The key's crown (Ch 29) |
+| 9 | The Keys were never in the box: Kivi and Zeidy set the trap | Who took the bait stone? | The carpet map's colors and knots | A stone missing from the shul wall (Ch 12) |
+| 10 | The Gatekeeper lets them pass | Who cut the rope? | Keeper safety knot | Boot heel with a nail pattern (Ch 15) |
+| 11 | A fox shows the way | Who lit the match? | The ice cave | The match is a hotel match from Quba (Ch 17) |
+| 12 | The cave message matches the shul stone | What does "the one the Collector knows" mean? | Breath letters on frost | Missing letters spell a number (Ch 21) |
+| 13 | Tuvi falls, Uri alone | Did Tuvi live? | Beacon fires | Uri's key in his chest-pocket (Ch 22) |
+| 14 | They come out at the fortress | Who is digging? | Cave stream, waterfall | Eagles' nest (Ch 15) |
+| 15 | Grell has Key 5 | Who sent it? | Eagles vs drone | Grell's radio: "the Master" speaks English with a soft voice (Ch 30) |
+| 16 | Hebrew is the boys' secret weapon | Where is Dod Eitan? | Hebrew as the Keepers' language | "Three days" (Ch 23) |
+| 17 | Thorne offers to keep the Keys | Who pushed Dod Eitan? | Glow fades in the dark | A staff mark, but the wrong size (Ch 19) |
+| 18 | Tuvi lived; the oath | Who is "the boy who can read"? | The rain channel | The cistern (Ch 26) |
+| 19 | The Gatekeeper is a Keeper; the burned page was Kivi's own | Who at breakfast cut it? | The family book in micrography | "Closer than you think" (Ch 30) |
+| 20 | The Gatekeeper stays so they can run | What does the riddle need? | The scytale | Reb Gavriel the cook is a watchman (Ch 20) |
+| 21 | The last line means Key 5 | How can they get Key 5? | Riddle solved with notebook words | "Only the one the Collector knows" = Key 5 |
+| 22 | Uri pours metal into the lock: only the Keys can open it | Why many keys? | Water lock | The channel (Ch 26-28) |
+| 23 | The voice in the box speaks while Thorne is beside them | Then who is the Collector? | Cable car, frozen waterfall | Thorne reads a carved word (Ch 30) |
+| 24 | The grain words open the floor | Where is Noam? | Counterweight floor | Wheat, barley order (Ch 26) |
+| 25 | The glow finds Noam | Who moves the rope? | Glowing Keys | Frog's croak means air above (Ch 26) |
+| 26 | The door needs Key 5 | How does Thorne have it? | Olive, fig, grain door | Thorne's sleeve wet with door-channel water (Ch 30) |
+| 27 | Uri will not lie | Will the riders kill him? | Gatekeeper's oath kept | The beacon fires (Ch 33) |
+| 28 | The door opens with the light-message | What is inside? | Keys ring in order | Thorne hums the notes before they ring (Ch 30) |
+| 29 | The treasure is sefarim and a letter | Who taps the ring? | Salt and cedar keep it dry | בְּפִיךָ on Key 6's bit (Book 7) |
+| 30 | The Collector is Thorne | What will Kivi choose? | Shadow message | Every clue since Ch 2, remembered |
+| 31 | Kivi chooses; Thorne sets fire | Will they get out? Why did Grell say לֹא? | Smoke shows the air | Grell's scar (Book 7) |
+| 32 | The way of the fox | Can they catch the convoy? | Bees' comb | Uri's second half: "the seventh" (Ch 33) |
+| 33 | Uri goes to Mitzrayim | What is "the seventh"? | Geniza: holy pages are hidden, not burned | Lighthouse (Book 7's sea) |
+| 34 | The storm helps the boys | Will the ford hold? | First snow, avalanche | River color (Ch 35) |
+| 35 | Grell grabs Kivi | Will Kivi live? | Reading a flood | Grell's hesitation (Ch 36) |
+| 36 | Grell saves Kivi; Thorne escapes | What does Thorne have? | Keys ring in Thorne's bag | The photo of Uri's letter (Ch 39) |
+| 37 | The oldest secret: books are for learning | What is the missing seventh letter? | Shadow letters in the cover | Six gold letters, the seventh missing (Book 7) |
+| 38 | Old Uri hides the letter in a geniza | Who will read it? | Geniza attic, no stairs | "A boy who can read" (Book 7) |
+| 39 | Yona becomes Gatekeeper | Where is Thorne going? | The Gatekeeper's staff passed on | Ticket to Cairo (Ch 40) |
+| 40 | The card glows: Thorne copied the Keepers | Will they go? | Rank ו | Gold ז (Book 7) |
+
 ## New characters
 
+- **Reb Yechezkel** (יְחֶזְקֵאל), Yona's father, the Gatekeeper's son: a quiet shepherd, strong, few words. Goes with the boys from Ch 17. Looks: short brown beard, flat wool cap, sheepskin coat, a shepherd's staff.
+- **Reb Gavriel** (גַּבְרִיאֵל), the village cook: a false lead, really the Gatekeeper's watchman.
 - **Yona** (יוֹנָה), 12, a Mountain Jew boy of the Red Village (Qırmızı Qəsəbə, near Quba, Azerbaijan). Speaks Hebrew from school, knows every goat path, owns a stubborn donkey. Grandson of the Gatekeeper. Looks: dark eyes, black hair, a flat wool cap, a brown sheepskin vest.
 - **The Gatekeeper** (הַשֹּׁעֵר), Yona's grandfather, about 85. Fox-fur hat, white beard, a long staff. Looks frightening, is a Keeper: the last of the family of Tuvi, which has guarded the fortress for a thousand years. He sends messages by a tame raven. The boys (and the reader) suspect him first.
 - **Flashback hero: Uri** (אוּרִי), 12 in about 960, son of King Yosef's scribe in the Khazar capital on the Itil. Made up. Later he hides the king's chest and Key 6 in a mountain fortress and, as a man, carries the king's last letter to Mitzrayim.
@@ -71,7 +146,7 @@ Pictures: boys and men only. Yona's grandmother and the women of the village app
 ## Part 1: The Raven's Letter (1-10)
 
 ### 1. הָעוֹרֵב — The Raven
-Yerushalayim, Elul, one week after Key 5 was stolen at the Kosel. Kivi cannot sleep; he keeps writing the words he saw on Key 5 before it was taken: 'the next one is in the fortress of the king who chose.' Something black taps on the window: a raven with a tiny scroll tied to its leg. The note, in Hebrew, says the Collector is going north and the boys must reach 'the fortress' before the winter snow closes the mountains. It is signed with a drawing of a gate.
+Yerushalayim, the first night of Elul, three months after Key 5 was stolen at the Kosel. Kivi cannot sleep; he keeps writing the words he saw on Key 5 before it was taken: 'the next one is in the fortress of the king who chose.' Something black taps on the window: a raven with a tiny scroll tied to its leg. The note, in Hebrew, says the Collector is going north and the boys must reach 'the fortress' before the winter snow closes the mountains. It is signed with a drawing of a gate.
 - **Cliffhanger:** Kivi looks down into the dark street. A very tall man stands under the lamp, looking up at the raven, and at Kivi.
 - **New words:** עוֹרֵב (raven), מִבְצָר (fortress), חֹרֶף (winter), שֹׁעֵר (gatekeeper)
 - **Review words:** —
@@ -80,7 +155,7 @@ Yerushalayim, Elul, one week after Key 5 was stolen at the Kosel. Kivi cannot sl
 - **Wonder:** A tame raven carries a letter to the right window in the right house at night. (Explained ch 6: ravens are among the cleverest birds; they learn routes and remember a face for years.)
 
 ### 2. מִי הַמֶּלֶךְ? — Who Is the King?
-Breakfast council with Zeidy, Dod Eitan, Noam and Shimmy. Which king 'chose'? Zeidy tells of a nation in the far north whose king chose Torah: the Khazars. Their land touched the Caucasus mountains. Mr. Mr. Thorne, the charming book collector and museum donor from Baltimore who 'happens' to be in Yerushalayim, joins them and knows of an all-Jewish village in those mountains, the Red Village. He turns his silver ring as he talks.
+Breakfast council with Zeidy, Dod Eitan, Noam and Shimmy. Which king 'chose'? Zeidy tells of a nation in the far north whose king chose Torah: the Khazars. Their land touched the Caucasus mountains. Mr. Thorne, the charming book collector and museum donor from Baltimore who 'happens' to be in Yerushalayim, joins them and knows of an all-Jewish village in those mountains, the Red Village. He turns his silver ring as he talks.
 - **Cliffhanger:** Kivi opens his Keeper Notebook to show Mr. Thorne his drawing of Key 5. The page has been cut out.
 - **New words:** לְאֹם (nation), רָצָה (want; accept), זָר (stranger), שָׂחַק (laugh; play)
 - **Review words:** עוֹרֵב מִבְצָר חֹרֶף שֹׁעֵר
@@ -116,7 +191,7 @@ Dod Eitan's quick move saves them at the cliff; the fake driver runs. They reach
 - **Wonder:** In Yona's house, a Quba carpet whose pattern, Kivi notices, is not a pattern: it is a map. (Paid off ch 9.)
 
 ### 6. הַשֹּׁעֵר — The Gatekeeper
-An old man in a fox-fur hat watches them everywhere. The villagers call him 'the Gatekeeper' and say he guards nothing. He rebukes the boys: 'Go home before the winter.' Noam is sure he is the Collector's man. That night the boys follow him to the ruined bathhouse.
+An old man in a fox-fur hat watches them everywhere. The villagers call him 'the Gatekeeper' and say he guards nothing. He rebukes the boys: 'Go home before the winter.' Noam is sure he is the Collector's man. Kivi tells Dod Eitan; that night Dod Eitan takes the boys to watch him from far away at the ruined bathhouse.
 - **Cliffhanger:** They watch him burn a page in the fire, and on the page, for one second, Kivi sees a drawing of Key 5.
 - **New words:** שׁוּעָל (fox), הוֹכִיחַ (rebuke; prove), נָכְרִי (foreign; foreigner), יָשָׁר (straight; honest)
 - **Review words:** אַרְמוֹן מַלְכָּה פֶּחָה חֲצֹצְרָה קִרְיָה נָוֶה צָעַק עֵדֶר
@@ -222,7 +297,7 @@ FLASHBACK. Uri, alone now, reaches the mountain fortress with the chest. Tuvi li
 - **Wonder:** The fortress gathers rain in a channel cut in the rock that fills a hidden cistern (real ancient water-saving).
 
 ### 19. בֵּית הַשֹּׁעֵר — The Gatekeeper's House
-The boys break into the Gatekeeper's house to find Yona, and find him safe: Yona is the Gatekeeper's grandson. The old man is no enemy: he is the last of the line of Tuvi, a Keeper, and the raven was his. He warns them: 'The Collector is close to you. Closer than you think.'
+The police are called; Zeidy, Reb Yechezkel and the boys knock at the Gatekeeper's house, and he lets them in. Yona is there, safe: Yona is the Gatekeeper's grandson. The old man is no enemy: he is the last of the line of Tuvi, a Keeper, and the raven was his. He warns them: 'The Collector is close to you. Closer than you think.'
 - **Cliffhanger:** The door bursts open: Grell.
 - **New words:** לְבוּשׁ (clothing), שֵׂעָר (hair), נָחַל (inherit), בֶּשֶׂם (spice, perfume)
 - **Review words:** עֲגָלָה אוֹפָן תָּעָה מְסִלָּה חָרָשׁ פִּנָּה יָתֵד בָּקַע הִקְשִׁיב פָּדָה נִצַּח נְמָלָה נָצַר אוּלָם סַף שְׁבִיעִי
@@ -288,12 +363,12 @@ Kivi finds Noam on a ledge; together they find the forty steps down. At the bott
 - **Wonder:** The door's carved channel is dry; water must come from the stream above (the channel of ch 18).
 
 ### 27. הַכְּפִיר — The Young Lion
-FLASHBACK. The Rus reach the fortress gate. Tuvi is too old to fight. Uri could run with the key. He chooses to stay, to hide the key inside the fortress, and to trick the riders with a false treasure.
+FLASHBACK. The Rus reach the fortress gate. Tuvi is too old to fight. Uri could run with the key. He chooses to stay with Tuvi and hide the key inside the fortress. He will not lie and will not tell.
 - **Cliffhanger:** The riders' leader holds Uri by the neck: 'Where is the king's key?'
 - **New words:** כְּפִיר (young lion), הִשְׂכִּיל (be wise; succeed), חָדַל (stop), נָתַץ (smash)
 - **Review words:** חָרָשׁ פִּנָּה יָתֵד בָּקַע פָּרַץ אָבָה הֵרִיעַ הִדִּיחַ גֹּרֶן דָּגָן חִטָּה שְׂעֹרָה זַיִת תְּאֵנָה תְּבוּאָה כָּרַע
 - **Code / password / map:** no
-- **Wonder:** Uri sends the riders after a false treasure by a light signal on the cliff.
+- **Wonder:** Uri lights the beacon on the cliff, the old signal of Ch 13, calling the Khazar troops in the valley.
 
 ### 28. מַפְתֵּחַ מִסְפָּר חֲמִשָּׁה — Key Number Five
 Thorne has Key 5 'bought back from a dealer'. Zeidy is uneasy but agrees. The Keys go in, one by one. The lock turns. Every boy's reader is shouting 'Don't!' on this page.
@@ -338,7 +413,7 @@ Uri's letter, read by firelight, tells of a second way out: 'the way of the fox'
 - **Wonder:** The way out passes a wall of wild bees' comb, gold in the dawn light; Kivi wraps a sefer in his shirt.
 
 ### 33. אֶל מִצְרַיִם — To Mitzrayim
-FLASHBACK. The riders leave with the false treasure. Uri, now grown, gives the fortress to Tuvi's sons and travels far across seas to Mitzrayim, carrying the king's last letter, to put it where Jews put holy pages: a geniza.
+FLASHBACK. The riders search, find nothing they can read, and flee when the beacon fires show a Khazar troop coming. Uri, now grown, gives the fortress to Tuvi's sons and travels far across seas to Mitzrayim, carrying the king's last letter, to put it where Jews put holy pages: a geniza.
 - **Cliffhanger:** Uri writes one last line in the letter, about 'the seventh'.
 - **New words:** תֵּבֵל (world), אִי (island), סוּף (reeds (Yam Suf)), פֶּסַח (Pesach)
 - **Review words:** אַרְמוֹן מַלְכָּה פֶּחָה חֲצֹצְרָה נָצַר אוּלָם סַף שְׁבִיעִי זַיִת תְּאֵנָה תְּבוּאָה כָּרַע אָרַר תַּם הֶחֱרִים מֵעֶה דְּבוֹרָה לִקֵּט פָּשַׁט כֻּתֹּנֶת
@@ -346,7 +421,7 @@ FLASHBACK. The riders leave with the false treasure. Uri, now grown, gives the f
 - **Wonder:** Uri sails past the great lighthouse of Alexandria, still standing then (real).
 
 ### 34. הַגֶּשֶׁם — The Rain
-A storm breaks over the mountain. Thorne's wagons must cross the river ford below the village. Yona knows a goat path that gets there first. The boys run with Yona's donkey through the rain.
+A storm breaks over the mountain. Thorne's wagons must cross the river ford below the village. Yona knows a goat path that gets there first. Reb Yechezkel leads the boys and Yona's donkey through the rain to show the village men the way; the police are called and are cut off.
 - **Cliffhanger:** The river is rising, and Thorne's first wagon is already in it.
 - **New words:** עָב (cloud), גֶּשֶׁם (rain), אָתוֹן (donkey (female)), עֵגֶל (calf)
 - **Review words:** עֲגָלָה אוֹפָן תָּעָה מְסִלָּה לְבוּשׁ שֵׂעָר נָחַל בֶּשֶׂם כְּפִיר הִשְׂכִּיל חָדַל נָתַץ עָנִי אֶבְיוֹן דַּל טָמֵא תֵּבֵל אִי סוּף פֶּסַח
