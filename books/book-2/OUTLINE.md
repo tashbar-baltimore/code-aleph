@@ -120,7 +120,7 @@ Kivi notices what is on Yosef Chai's door: the word תִּקְוָה cut into th
 - **Wonder:** Kivi breathes on the glass pane: a word appears in the fog, cut so lightly into the glass it shows only on breath: תִּקְוָה. That is the password.
 
 ### 7. Rooftops
-Noam and Yair race over the flat roofs of the Quarter after the Gray Coat; Kivi, who hates heights, follows with Shimmy. They lose him at a gap between two roofs. Kivi finds what he dropped: a page from Benny's tour-booking pad. Benny is the friendly tour guide the family hired that morning.
+With Dod Eitan, the boys watch the Gray Coat from far off over the flat roofs of the Quarter ("We watch"); they lose him at a gap between two roofs. Noam, held by Dod Eitan, picks up what he dropped: a page from Benny's tour-booking pad. Benny is the friendly tour guide Abba booked from Baltimore weeks before.
 - **Cliffhanger:** Kivi steps back from the gap, and the old roof edge cracks under his foot.
 - **New:** מַהֵר, נָפַל, עָלָה, יָרַד
 - **Review:** תִּקְוָה, אַתָּה, כֵּן, אַיִן, נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
@@ -350,7 +350,7 @@ Alleys, stairs, the Cardo; Noam over a wall, Kivi's red scarf flying. They corne
 - **Wonder:** Racing through the Cardo, the old Roman main street, now under the Jewish Quarter.
 
 ### 35. Where Key 1 Is
-Zeidy, smiling, twists the lion-head handle of his cane (mended since Baltimore): Key 1 is back inside. After the Gray Coat took the box, Zeidy remembered Reb Shmuel's rule and moved Key 1 out of the scarf: "Nobody looks twice in the same place." The police take Benny. But the Gray Coat sends a message.
+Zeidy, smiling, twists the lion-head handle of his cane (mended since Baltimore): Key 1 is back inside. Before they went down to the water, Zeidy remembered Reb Shmuel's rule (never the box and the Key in one place) and moved Key 1 out of the scarf: "Nobody looks twice in the same place." The police take Benny. But the Gray Coat sends a message.
 - **Cliffhanger:** "Bring Key 1 to the Hurva at dawn, or the box goes into the fire."
 - **New:** מִשְׁפָּט, לֵבָב, שָׂפָה
 - **Review:** גָּדַל, יָלַד, נַעֲרָה, עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, מָוֶת, מֵת, נָשִׂיא, אָדוֹן, מָלֵא, שָׂם, אֲשֶׁר, עַל, סְלִיחָה, הָיָה, אֶת
