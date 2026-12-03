@@ -4,7 +4,7 @@ Private repository: these addresses stay here and in no public place. Read this 
 
 | Who | Address | Send |
 | --- | --- | --- |
-| Rabbi Meir Khaver, Head of School (HoS) | rabbikhaver@gmail.org | Real decisions only he can make; a short update when a book is finished or something big happens |
+| Rabbi Meir Khaver, Head of School (HoS) | rabbikhaver@tashbarbaltimore.org | Real decisions only he can make; a short update when a book is finished or something big happens |
 | Mrs. Tendler, 3rd grade teacher, co-lead | antendler@gmail.com | The same emails as the HoS (put both in To) |
 | Image account (pictures) | khaver.meir@gmail.com | Picture orders only: numbered list, file names, size, exact prompt (see `art/`) |
 
