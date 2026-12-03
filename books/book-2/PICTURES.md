@@ -162,8 +162,8 @@ Collected from each chapter's Pictures section. Boys and men only, modest, no wo
 3. Last page: a young man in a baseball cap over his kippah running up the steps into a dark alley, a long wet red scarf streaming from his hand; Kivi reaching after it.
 
 ## Chapter 34: The Chase through the Quarter
-1. Two-page spread: the Cardo at night, an old Roman street sunk below the modern street, a long row of tall stone columns, some broken; Benny in his cap running between them with the red scarf, Noam running along the top of a low wall above, Kivi and Yair racing down the stone stairs.
-2. Small: the Hurva plaza at night, the great white shul and its dark dome against the stars; Benny backed against a bench, tearing at the red scarf, the boys closing in.
+1. Two-page spread: the Cardo at night, an old Roman street sunk below the modern street, a long row of tall stone columns, some broken; Benny in his cap running between them with the red scarf, Kivi and Yair racing down the stone stairs, a police officer on a horse at the far end.
+2. Small: the Hurva plaza at night, the great white shul and its dark dome against the stars; Benny backed against a bench, tearing at the red scarf; Dod Eitan (short beard, army-green jacket) blocking the alley with Noam behind him, Kivi and Yair at the top of the stairs.
 3. Small, last page: the torn red scarf hanging open and empty in Benny's hands.
 
 ## Chapter 35: Where Key 1 Is
