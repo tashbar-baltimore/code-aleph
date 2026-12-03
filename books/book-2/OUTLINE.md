@@ -53,7 +53,7 @@
 
 **The turn in the middle (Ch 19-20):** the Key they risked everything for is a fake. עַיִן also means "spring", so the hunt changes from stones to water.
 
-**The ending twist that rewards a re-read:** the password תִּקְוָה, from the glass (Ch 6) and the cellar song (Ch 9), is also the box's lock (Ch 37). Other details gain new meaning: Zeidy's "one word changed" (Ch 1); Key 1's ring (Ch 2) against the fake key's clack (Ch 20); Mr. Thorne asking on the plane, "The Hurva. Do you know it?" (Ch 1), then later "a spring, an עַיִן, as you say" (Ch 39); the לֹא carved on the eye stone (Ch 17), which was Mordechai's own warning (Ch 18).
+**The ending twist that rewards a re-read:** the password תִּקְוָה, from the glass (Ch 6) and the pasuk in the cellar (Ch 9, וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ, Yirmiyahu 31:16), is also the box's lock (Ch 37). Other details gain new meaning: Zeidy's "one word changed" (Ch 1); Key 1's ring (Ch 2) against the fake key's clack (Ch 20); Mr. Thorne asking on the plane, "The Hurva. Do you know it?" (Ch 1), then later "a spring, an עַיִן, as you say" (Ch 39); the לֹא carved on the eye stone (Ch 17), which was Mordechai's own warning (Ch 18).
 
 **Seeds for later books:** the 1948 stranger (Book 5); the micrography eagle and the third Key (Book 3); the four tiny letters on Key 2's bit (Book 7); Thorne's peppermint and ring (Book 6).
 
@@ -112,7 +112,7 @@ Present. With Dod Eitan, the boys go to Yosef Chai's house in the Quarter; they 
 - **Wonder:** Yosef Chai's door has an old glass pane, always a little foggy. Kivi notices faint marks in it (pay-off Ch 6).
 
 ### 6. The Password
-Kivi notices what is on Yosef Chai's door: a faded paper with the first notes of Hatikvah, and a lamp that is always lit. He whispers to Zeidy: תִּקְוָה (hope). The door opens and the two old men hold each other and cry. Yosef Chai's half-map is safe: the thief missed it, because it is hidden where the two boys hid it in 1948, under the Hurva.
+Kivi notices what is on Yosef Chai's door: the word תִּקְוָה cut into the door glass (Yosef Chai cut it there after 1967, from the pasuk וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ), and a lamp that is always lit. He whispers to Zeidy: תִּקְוָה (hope). The door opens and the two old men hold each other and cry. Yosef Chai's half-map is safe: the thief missed it, because it is hidden where the two boys hid it in 1948, under the Hurva.
 - **Cliffhanger:** Yair, at the window, points: a tall man in a gray coat is standing on the roof across the alley, watching.
 - **New:** תִּקְוָה, אַתָּה, כֵּן, אַיִן
 - **Review:** עַל, סְלִיחָה, הָיָה, אֶת, עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
@@ -136,7 +136,7 @@ Noam catches Kivi's wrist. Next day, Benny gives the family a tour of the Hurva:
 - **Wonder:** At 4 o'clock, sun through holes in a metal plate on the Hurva courtyard wall throws a shadow-shape of a ב onto one step: a Keeper shadow message.
 
 ### 9. Flashback: Two Halves (May 16-18, 1948)
-The siege. Mordechai and Yosef Chai carry messages through small holes the defenders knocked between houses, so they don't have to cross open streets. Water and bread run short ("דַּי," says Yosef Chai, "enough!"). Reb Shmuel tears a map in two: one half for each boy. "If one of you is caught, the other still has half." He sets the password: תִּקְוָה.
+The siege. Mordechai and Yosef Chai carry messages through small holes the defenders knocked between houses, so they don't have to cross open streets. Water and bread run short ("דַּי," says Yosef Chai, "enough!"). Reb Shmuel tears a map in two: one half for each boy. "If one of you is caught, the other still has half." He sets the password: תִּקְוָה, from the pasuk וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ (no anthem, HoS decision 1).
 - **Cliffhanger:** as the boys leave, a stranger in a long coat is standing in the alley, a man nobody in the Quarter knows.
 - **New:** שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי
 - **Review:** חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ, תִּקְוָה, אַתָּה, כֵּן, אַיִן, תּוֹדָה, בְּבַקָּשָׁה, מִשְׁפָּחָה, ־ִים, ־וֹת
@@ -382,7 +382,7 @@ Kivi grabs Key 2 and runs up the stairs to the walkway around the Hurva's dome, 
 - **Wonder:** The walkway around the Hurva's dome, high above the Quarter at sunrise: the whole Old City spread out like the map.
 
 ### 39. Ari's Bar Mitzvah
-The seudah: music, Zeidy and Yosef Chai dance together, Ari's dvar Torah on hope. Zeidy keeps his Book 1 promise and tells the boys the last line of the Keeper oath: וְהַתִּקְוָה לְעוֹלָם ("and the hope, forever"). A generous donor to the Hurva, Mr. Thorne, comes to wish mazel tov (Collector hint). In a quiet room Zeidy opens the copper box all the way. Under Key 2 lies a tiny rolled paper in an old hand.
+The seudah: music, Zeidy and Yosef Chai dance together, Ari's dvar Torah on hope. Zeidy keeps his Book 1 promise and tells the boys the last line of the Keeper oath: וְהַתִּקְוָה לְעוֹלָם ("and the hope, forever"), the hope of the pasuk on the glass, not of any song. A generous donor to the Hurva, Mr. Thorne, comes to wish mazel tov (Collector hint). In a quiet room Zeidy opens the copper box all the way. Under Key 2 lies a tiny rolled paper in an old hand.
 - **Cliffhanger:** Yair reads it aloud: the third Key "flew away on wings of eagles," and Zeidy goes silent.
 - **New:** יָשָׁן
 - **Review:** אֵת, אַחַר, מִטָּה, כִּלָּה, ־ֵךְ, אַיִל, עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּה, מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, שִׁשָּׁה, רֵעַ, שָׁלַח, דַּי
