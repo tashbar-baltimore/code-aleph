@@ -323,7 +323,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
-- Young Binyamin (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 
 The picture: A hill in the dark before dawn, covered with thousands of seated men and boys in many kinds of clothes (white beards, fur hats, long robes, caps), little groups around small lights, learning from open books; at the top of a road, young soldiers stand by an old stone gate; far below, work lamps light a path of boards through ruins.
 
@@ -342,7 +342,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
-- Young Binyamin (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 
 The picture: A father in Shabbos clothes, with his young sons beside him, pours milk from a big jug into a paper cup for a young soldier with a bandaged hand (boys and men only in the picture).
 
@@ -361,7 +361,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
-- Young Binyamin (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 - Reb Shmuel (bookbinder, 1948; ref ca-cast-1948, middle, from order 3): long gray beard, glasses on a string, black kippah, leather apron, and the same carved honey-brown cane as Zeidy's.
 
 The picture: Dawn at the Western Wall, the huge old stones lit gold; a vast crowd of men and boys; a young soldier with his right hand and forehead pressed to a stone; behind him a small bent old man with a white beard, a long black coat and a stick.
@@ -381,7 +381,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
-- Young Binyamin (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 - Reb Shmuel (bookbinder, 1948; ref ca-cast-1948, middle, from order 3): long gray beard, glasses on a string, black kippah, leather apron, and the same carved honey-brown cane as Zeidy's.
 
 The picture: From behind the soldier and the old man: across the crowd, by some steps, five men standing very still; one in a yellow hat and tan jacket, one tall in a gray coat, one with a camera.

@@ -41,7 +41,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 - **The driver** (Book 3, the Gray Coat's hired man; new): thin, short beard, sunglasses, cap.
 - **Tzuriel** (Book 5's new friend, 12; ref ca-cast-book5-tzuriel, from order 24): thin, red hair, freckles, white shirt, black kippah, a canvas bag with his own Tanach, white tzitzis strings.
 - **Binyamin** (Book 5, about 79, Zeidy's oldest friend; ref ca-cast-book5-binyamin, left, from order 24): big frame grown thin, white crew-cut hair, short white beard, big hands, knitted kippah; in hospital, a hospital gown, his faded red paratrooper beret on the bedside table.
-- **Young Binyamin** (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- **Young Binyamin** (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 - **Yonatan** (Book 5 flashbacks, 1967, 20; ref ca-cast-book5-1967, middle, from order 24): Binyamin's best friend, slim, dark curly hair, wire glasses, paratrooper uniform and red beret, a small Tehillim in his pocket.
 - **Nissim** (Book 5, about 80, the falafel man; ref ca-cast-book5-binyamin, right, from order 24): small and wiry, white mustache, white apron, a cap over his kippah, quick kind eyes.
 - **Young Nissim** (Book 5 flashbacks, 1967, about 20; ref ca-cast-book5-1967, right, from order 24): short and wiry, curly hair, big mustache, kippah, an apron, a big round copper pot.
