@@ -147,6 +147,17 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 `tools/check.py` now follows the bible's decisions: (1) only words of the book's own level are glossed, 3 times; a gloss on an earlier-book word is a PROBLEM; (2) `> ` lines are skipped (still checked for the Divine Name); names in any `books/book-N/NAMES.md` are skipped; (3) `books/book-N/FORMS.csv` (form, word on the list, gloss) is read first. It also finds prefixes and endings (הַ־, מִ־, וַיּ־, ־וֹ, ־ִים, ־ָן ...) inside words, finds present tense (שׁוֹמֵר, הוֹלֵךְ), handles homographs (אַף), and ignores nekudos order. Words from earlier books count as taught even before those chapters are written. Try `python3 tools/check.py --why "וַיֹּאמֶר"` to see how a word is matched. Account 8: please put the Book 7 names into `books/book-7/NAMES.md`.
 
 ## Problems found by the checker
+### Book 7 test review (Builder-HZPD, lane 8, 2026-12-03): for the Book 7 lane
+Found while writing the tests for Ch 1-10. Lane 8 does not touch `books/book-7`.
+- Ch 8 l.48 Kivi calls Shimmy "הבן דוד שלו"; Noam is the cousin. Ch 2 l.96 Zeidy says "אבא" to his own son.
+- Ch 7 l.224 Noam says his father let him fly alone and he chose not to; in Ch 3 Dod Eitan said no.
+- Ch 1 l.258 "המפתחות הם זהב"; in Ch 2 the Keys are iron.
+- Ch 6 l.262 quotes Yosef's letter differently from Ch 3 ("יבוא נער מרחוק, שיודע לקרא את הכל"). Ch 6 l.56 Kivi knows of the man in white from 100 years ago, but nothing has told him.
+- Ch 3 l.98 the Keeper is "a man nobody looked at twice"; Ch 5 l.42 the whole city called him Rabbi Aharon the chasid.
+- Ezra: "האיש הצעיר" (Ch 6 l.44), an older boy (Ch 6 picture), the boys' age (Ch 4).
+- Ch 8 l.214 "הראשון סוד" muddled against Ch 1. Ch 9 l.212/220 the ball scene in the hotel hall comes before "they returned to the hotel after midnight".
+- Quotes and speakers: Ch 3 l.186, Ch 8 l.90, Ch 7 l.176 ("מה?" שאל קיבי after his own line), Ch 9 l.70, Ch 10 l.184 and l.232; same speaker twice in a row Ch 3 l.104, Ch 8 l.232, Ch 10 l.22 and l.62-66; Ch 10 l.72.
+- Ch 4 l.158 and l.166 doubled gloss "הִכִּיר (recognize) (recognized)"; Ch 4 l.208 וְחֲמִשִּׁים (וַחֲמִשִּׁים). Gender: Ch 1 l.8, Ch 5 (הַסֻּלָּם אמר), Ch 7 (מים ... שיצא), Ch 8 l.24.
 ### Book 5 test review (Builder-HZPD, lane 8, 2026-12-03): for the Book 5 lane (Builder-ROCX)
 Found while writing the Book 5 tests for Ch 1-20. Lane 8 does not touch `books/book-5`; the tests leave out the Ch 15 Key fact until it is settled.
 - Ch 15 l.138-140: Yonasan took the Key before the attack ("fixing a collar"); Ch 10 l.76-80: he picked it up from the dust after the blast. Ch 15 l.138: Yonasan asks "a treasure?" on the bus; in Ch 5 l.136-140 the journalist asked and Yonasan slept.
