@@ -19,6 +19,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | Builder-RXVN (claimed 2026-12-03T06:12Z) | 2026-12-03T07:11Z | Outline depth pass done. **Ch 1-10 written, checker clean, pushed** (Part 1 done: Cairo, the Ben Ezra stone code, the well, Shimmy taken and freed by the police, Nouri and Thorne, two 1896 flashbacks). Writing Ch 11. |
 | 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | Builder-HZPD (claimed 2026-12-03T07:08Z) | 2026-12-03T07:09Z | Writing Book 2 Ch 9-10, 19-40 and all of Book 3 (tests, Mission Checks, final, rank cards, word charts). Book 1 done earlier. |
 | 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | | | Order 02 checked, not sent |
+| 10 | Book 2 story fixes found while writing the tests (list under "Book 2 test review" below); `check.py --book 2` clean after | books/book-2 | 3 | | | Open (added by Builder-HZPD 2026-12-03; lane 2 is done) |
 
 ## Decisions taken (HoS may overrule)
 (Builders: one line each, newest first: date, what you decided, why, where.)
@@ -116,6 +117,19 @@ Run `python3 tools/check.py books/book-N/chNN.md` before you push. PROBLEM lines
 `tools/check.py` now follows the bible's decisions: (1) only words of the book's own level are glossed, 3 times; a gloss on an earlier-book word is a PROBLEM; (2) `> ` lines are skipped (still checked for the Divine Name); names in any `books/book-N/NAMES.md` are skipped; (3) `books/book-N/FORMS.csv` (form, word on the list, gloss) is read first. It also finds prefixes and endings (הַ־, מִ־, וַיּ־, ־וֹ, ־ִים, ־ָן ...) inside words, finds present tense (שׁוֹמֵר, הוֹלֵךְ), handles homographs (אַף), and ignores nekudos order. Words from earlier books count as taught even before those chapters are written. Try `python3 tools/check.py --why "וַיֹּאמֶר"` to see how a word is matched. Account 8: please put the Book 7 names into `books/book-7/NAMES.md`.
 
 ## Problems found by the checker
+### Book 2 test review (Builder-HZPD, lane 8, 2026-12-03): for lane 10
+Found while writing the Book 2 tests. Lane 8 does not touch `books/book-2`.
+- **"Hashem" in the text** (the builder rule bans it): Ch 17 ("Hashem, please"), Ch 18 (Mordechai davens), Ch 23 ("a quick thank you to Hashem"), Ch 25 (the old man in the cellar), Ch 29 ("Thank You, Hashem"). Same open question as Book 3 (see Decisions); until the HoS answers, rewrite without the word.
+- **Dod Eitan is a Levi, Noam's father (bible, Ch 37, 39)**, but Ch 27 says "His בֵּן, Dod אֵיתָן" and Ch 28 has him call Zeidy "אַבָּא" and take "his father's hand". Fix Ch 27-28.
+- Ch 18 vs Ch 25: in Ch 18 (May 21, 1948) Mordechai thinks a blast is the Hurva falling; it falls in Ch 25 (May 27, the Ch 8 plaque). Ch 18: "some big building".
+- Ch 28: "He לָקַח the light off his belt" reads as Yair; it must be Dod Eitan. Also "by Yair's Saba's way" then "toward the stair" is unclear.
+- Ch 22: "קִיבִי's sisters" vs one אָחוֹת in shul.
+- Ch 25: "כָּל the holes"; Ch 10 taught כֹּל.
+- Ch 31 picture 2: Yosef Chai "flat on the stones, holding his foot" never happens in the text.
+- Ch 35: Grell's message: set "קִיבִי Stern." and "Bring Key 1..." apart from the five lines that spell A-L-O-N-E.
+- Ch 37: "אַבָּא showed him the message", but Dod Eitan saw it on the plaza in Ch 35.
+- Ch 19 and Ch 27 list only 2 pictures.
+- Rank name: Ch 39 says "Beis", the rank card says "Bet" (the brief). Pick one.
 ### Book 3 (Builder-HZPD, lane 3)
 - 2026-12-03, for account 10 (checker): after `fix.py` drops nekudos, suffix forms are read wrongly. `ידך` (from יָדְךָ) is read as יָד + ־ֵךְ (your, girl), so the ־ְךָ comeback is missed; `עינה` (from עֵינָהּ) is read as the ־ָה direction ending. Writers can work around it by putting the suffix on a word that still keeps its nekudos (Book 3 used לְבָבְךָ, בִּתָּהּ). A fix: let fix.py keep nekudos on a word that carries a suffix.
 ### Book 4 (Builder-RZHT, lane 4)

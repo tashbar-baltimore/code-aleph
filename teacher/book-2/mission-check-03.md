@@ -43,5 +43,5 @@ Name: ______________________
 6. find
 7. middle
 8. On the old doorpost of a little grocery, under a canvas awning like a tent (once the bookbinder's shop). At noon the sun shone through the tiny hole in the eye, and a thin gold line landed on the bricked-up cellar door.
-9. The middle one, חֲמִשָּׁה (five). He davened to Hashem for mercy, calmed down, and remembered the number by the steps on the map.
+9. The middle one, חֲמִשָּׁה (five). He davened for help, calmed down, and remembered the number by the steps on the map.
 10. "There is hope! Here is the doorway!" (or "Here is the opening!")
