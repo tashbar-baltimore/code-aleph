@@ -30,7 +30,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 - **Yeshivish families: Hatikvah is out**, and with it every Zionist or secular-national symbol held up as a value. History is told through frum eyes.
 - **The pull of the great fantasy series, kept frum**: build every book on it.
 - **Words:** the most frequent words of Tanach that are also everyday modern Hebrew are taught first and reinforced most (anchor words: back at least every 10 chapters; `check.py --book N` reports them).
-- **Hebrew names always in Hebrew letters** (`bible/NAMES.csv`). **Nekudos drop after a word's 7th use in the series.** `python3 tools/fix.py --book N` does both; the checker enforces both. Owners of Books 1 and 2: run it first (it takes a second), then fix what the checker lists.
+- **Hebrew names always in Hebrew letters** (`bible/NAMES.csv`). **Nekudos (relaxed by the HoS the same day):** Books 1-2 keep them all; from Book 3 on, words known for two books and used 20+ times lose them. `python3 tools/fix.py --book N` does both; the checker enforces both. Owners of Books 1 and 2: run it first (it takes a second), then fix what the checker lists.
 - **Zeidy's age does not matter.** Leave it.
 - **Questions and updates by email** (CONTACTS.md): few, only what matters. **4 more accounts (builders)** start now; they take the free lanes above.
 

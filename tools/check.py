@@ -22,7 +22,8 @@ Rules it follows (bible, "Hebrew"):
 HoS decisions, 2026-12-03:
 - Hebrew names are always written in Hebrew letters. bible/NAMES.csv (hebrew, english spellings) lists them;
   an English spelling in the story text is a PROBLEM. `python3 tools/fix.py --book N` changes them for you.
-- Nekudos: the first 7 uses of a word (or name) in the whole series have full nekudos; from use 8 on, none.
+- Nekudos (relaxed by the HoS the same day): Books 1-2 keep full nekudos. From Book 3 on, a word or name is printed
+  without nekudos once it was first used 2 or more books earlier and has been used more than 20 times in the series.
   Counted in series order, prefixes and endings ignored (וְהַבַּיִת is a use of בַּיִת). `tools/fix.py` drops them for you.
   The Keeper Notebook, Code corner and Pictures keep their nekudos, and so do "> " lines.
 - Anchor words: the most common words of Tanach that are also everyday modern Hebrew (top ANCHOR_TOP by
@@ -58,7 +59,16 @@ NEW_WORDS_RANGE = {1: (2, 3), 4: (6, 8)}  # the bible only fixes these two books
 COMEBACKS = (1, 3, 7, 15, 30)
 GLOSSED_USES = 3
 NOTEBOOK_MAX = 5
-POINTED_USES = 7  # HoS 2026-12-03: nekudos for the first 7 uses in the series, then none
+# Nekudos (HoS 2026-12-03, relaxed the same day: "use your judgment"): Books 1-2 keep full nekudos.
+# From Book 3 on, a word or name drops them once it was first used at least 2 books earlier
+# and has been used more than UNPOINTED_AFTER times in the series.
+FIRST_UNPOINTED_BOOK = 3
+KNOWN_BOOKS = 2
+UNPOINTED_AFTER = 20
+
+
+def unpointed_due(book, first_book, n):
+    return book >= FIRST_UNPOINTED_BOOK and first_book <= book - KNOWN_BOOKS and n > UNPOINTED_AFTER
 ANCHOR_TOP = 150
 ANCHOR_GAP = 10
 
@@ -634,8 +644,9 @@ def story_lines(c):
 def pointing_uses(chapters, lex, upto=None):
     """Every Hebrew word and name in the story text of these chapters (series order), numbered by
     how many times that word has been used in the series so far.
-    Yields (chapter, line number, match start, match end, token, n)."""
+    Yields (chapter, line number, match start, match end, token, n, due): due = print it without nekudos."""
     counts = {}
+    first_book = {}
     for c in chapters:
         if upto is not None and c.global_index > upto:
             break
@@ -657,7 +668,8 @@ def pointing_uses(chapters, lex, upto=None):
                     else:
                         key = "P:" + plain
                 counts[key] = counts.get(key, 0) + 1
-                yield c, ln, m.start(), m.end(), tok, counts[key]
+                fb = first_book.setdefault(key, c.book)
+                yield c, ln, m.start(), m.end(), tok, counts[key], unpointed_due(c.book, fb, counts[key])
 
 
 def english_name_hits(c, lex):
@@ -788,22 +800,22 @@ def check_chapter(path, lex, series):
         r.problem(f"line {ln}: '{eng}' ({n}x in this chapter) is a Hebrew name: write it in Hebrew letters, {heb}. "
                   f"`python3 tools/fix.py --book {book}` does it.")
 
-    # Nekudos: uses 1-7 in the series pointed, from use 8 on not (HoS 2026-12-03).
+    # Nekudos (HoS 2026-12-03): see unpointed_due.
     if ch.global_index is not None and series is not None:
         bad_on, bad_off = [], []
-        for c, ln, a, b, tok, n in pointing_uses(series.chapters, lex, upto=ch.global_index):
+        for c, ln, a, b, tok, n, due in pointing_uses(series.chapters, lex, upto=ch.global_index):
             if c.global_index != ch.global_index:
                 continue
             has = bool(NIKUD.search(tok))
-            if n <= POINTED_USES and not has:
-                bad_on.append(f"'{tok}' (line {ln}, use {n})")
-            elif n > POINTED_USES and has:
+            if not due and not has:
+                bad_on.append(f"'{tok}' (line {ln})")
+            elif due and has:
                 bad_off.append(f"'{tok}' (line {ln})")
         if bad_on:
-            r.problem(f"{len(bad_on)} Hebrew words are in their first {POINTED_USES} uses in the series and need full nekudos: "
+            r.problem(f"{len(bad_on)} Hebrew words need full nekudos (Books 1-2 always; later books until a word is well known): "
                       + ", ".join(bad_on[:8]) + (" ..." if len(bad_on) > 8 else ""))
         if bad_off:
-            r.problem(f"{len(bad_off)} Hebrew words are past use {POINTED_USES} in the series and must lose their nekudos: "
+            r.problem(f"{len(bad_off)} Hebrew words are well known by now (first used 2+ books ago, {UNPOINTED_AFTER}+ uses) and are printed without nekudos: "
                       + ", ".join(bad_off[:8]) + (" ..." if len(bad_off) > 8 else "")
                       + f". `python3 tools/fix.py --book {book}` does it.")
 

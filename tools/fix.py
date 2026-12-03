@@ -6,11 +6,11 @@
 
 1. Hebrew names in Hebrew letters: every English spelling in bible/NAMES.csv in the story text
    becomes the Hebrew name (Kivi -> קִיבִי, Kivi's -> קִיבִי's). Quote lines ("> ") are not touched.
-2. Nekudos: a word (or name) keeps its nekudos for its first 7 uses in the whole series and loses
-   them from use 8 on. Counted in series order, so fix Book 1 before Book 2, and so on.
+2. Nekudos: Books 1-2 keep them. From Book 3 on, a word (or name) loses them once it was first used
+   2 or more books earlier and has been used more than 20 times in the series (check.unpointed_due).
    The Keeper Notebook, Code corner and Pictures are not touched.
 
-It never adds nekudos (the checker lists words in their first 7 uses that need them).
+It never adds nekudos (the checker lists the words that still need them).
 Run the checker afterwards: python3 tools/check.py --book N
 """
 import argparse
@@ -52,8 +52,8 @@ def fix_nekudos(book, lex, dry):
     chapters = check.load_all_chapters()
     last = book * check.CHAPTERS_PER_BOOK
     edits = {}  # path -> {line number: [(start, end)]}
-    for c, ln, a, b, tok, n in check.pointing_uses(chapters, lex, upto=last):
-        if c.book != book or n <= check.POINTED_USES or not check.NIKUD.search(tok):
+    for c, ln, a, b, tok, n, due in check.pointing_uses(chapters, lex, upto=last):
+        if c.book != book or not due or not check.NIKUD.search(tok):
             continue
         edits.setdefault(c.path, {}).setdefault(ln, []).append((a, b))
     total = 0
@@ -68,14 +68,14 @@ def fix_nekudos(book, lex, dry):
                 k += 1
             lines[ln - 1] = s
         total += k
-        print(f"{os.path.relpath(p, check.ROOT)}: nekudos dropped from {k} words (use 8 on)")
+        print(f"{os.path.relpath(p, check.ROOT)}: nekudos dropped from {k} well-known words")
         if not dry:
             open(p, "w", encoding="utf-8").write("\n".join(lines))
     return total
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Write names in Hebrew and drop nekudos after use 7.")
+    ap = argparse.ArgumentParser(description="Write names in Hebrew; drop nekudos from well-known words (Book 3 on).")
     ap.add_argument("--book", type=int, required=True)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
