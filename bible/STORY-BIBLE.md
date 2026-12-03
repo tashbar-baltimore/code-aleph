@@ -196,7 +196,8 @@ The HoS read the first chapters: "not bad", but he wants "every line suspenseful
 
 - Tanach and Chazal are never changed. Nothing is made up about a real Gadol.
 - Emunah and tefillah are real: the boys daven, keep Shabbos, honor their parents, tell the truth, even when it costs them.
-- Warm frum family life, a wide mix of names, kosher food. Never the Divine Name: "Hashem" in English, ה׳ in Hebrew.
+- Warm frum family life, a wide mix of names, kosher food. Never the Divine Name itself.
+- **Hashem in the story (school, 2026-12-03: "talking about Hashem is going to be critical ... We want to promote the proper approaches to these things").** "Hashem" is not the Divine Name; write it. The books endorse emunah, bitachon and tefillah, so the characters talk to Hashem and about Hashem as frum people really do: a boy davens to Hashem by name when he is afraid, says "Baruch Hashem" when he is safe, and thanks Hashem when things work out. The right approach, always: tefillah is real talk to Hashem, never a formula that forces a result; bitachon goes together with hishtadlus (the boys still think, call for help and listen to grown-ups); things work out through Hashem's hashgacha, never because a tefillah or an object "worked". Grown-ups like Zeidy show it in a sentence, never a lecture.
 - Violence only against bad men, never cruel; real-life wounds only from Book 4, sparingly.
 - Flashback heroes are made up; real events, places and dates are checked.
 

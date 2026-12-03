@@ -44,7 +44,7 @@ review_words: []
 ```
 
 ## Never
-- Write the Divine Name, in any language or form. "Hashem" in English, ה׳ in Hebrew.
+- Write the Divine Name itself, in any language or form. "Hashem" is not the Divine Name: write it freely (school, 2026-12-03). The characters speak to and about Hashem, to build emunah, bitachon and tefillah the right way.
 - Change a word of Tanach or Chazal, or make up anything about a real Gadol.
 - Real student names or data.
 - Pictures that break the school picture rules: boys and men only, modest, kosher food, no words or letters inside the picture, no other religions' symbols.
