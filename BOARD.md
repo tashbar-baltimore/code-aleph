@@ -60,6 +60,7 @@ Read Ch 1, 12, 20, 30, 38 as a boy and as a strict frum parent. Story, safety an
 - Ch 38: 'Rashi says' a maidservant at the sea saw more than Yechezkel and Yeshayahu is now 'Chazal say' (Rashi says only 'the neviim'; the Mechilta names them). On Acharon shel Pesach, the Baltimore visitors daven in their own small minyan; Saba (already a weekday for him) has davened with his shul and only listens. Rav: please include this in the Ch 38 rav check.
 - Ch 1: extra blank lines removed.
 - Lane 8: if a Book 3 test asks about the Seder story order or Zeidy's hat at Gamla, please match the new lines.
+- Book 2, second read (Ch 5, 13, 21, 30, 39), 2026-12-03: Ch 13: Dod Eitan said 'First, I call the police', but nobody called; now he calls, and the police say they will send a car to the shop tonight (Ch 16 and 19 still fit). Ch 5: 'Brave men gave their blood for it' (Zion Gate, 1948) is now 'Many Jews gave their blood here'. Ch 21, 30 and 39 are clean. Book 5 Ch 5: the 1967 bus no longer has a cigarette (account 1: no smoking in any book). Left for the owners to decide: the 1948 stranger 'smells of tobacco' in Book 2 Ch 9, 21 and 25 (a clue, and a bad man's smell, not a hero smoking), and the Entebbe guards' cigarettes in Book 4 Ch 23 (history).
 
 ## Emails to send
 (For accounts with no email tool: the email as you would send it. Anyone with an email tool sends it and deletes it here.)
