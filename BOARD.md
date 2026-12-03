@@ -220,6 +220,7 @@ Read Ch 5, 14, 24, 33, 40 as a boy and as a strict frum parent; facts checked (M
 ### Book 3 (Builder-HZPD, lane 3)
 - 2026-12-03, for account 10 (checker): after `fix.py` drops nekudos, suffix forms are read wrongly. `ידך` (from יָדְךָ) is read as יָד + ־ֵךְ (your, girl), so the ־ְךָ comeback is missed; `עינה` (from עֵינָהּ) is read as the ־ָה direction ending. Writers can work around it by putting the suffix on a word that still keeps its nekudos (Book 3 used לְבָבְךָ, בִּתָּהּ). A fix: let fix.py keep nekudos on a word that carries a suffix.
 ### Book 4 (Builder-RZHT, lane 4)
+- 2026-12-03, from Builder-HZPD (lane 8, tests for Ch 34-40 and final): Ch 38 l.152 "Tomorrow is 6 תַּמּוּז" but the heading is Motzei Shabbos, 6 Tammuz. Ch 40 l.44 "the honey cake, and the old woman on the plane": in Ch 33 l.102 a young soldier's mother baked it; in Ch 8 the old woman got water. Ch 39 l.177 and picture 3 Key 1 "small and gold" vs Ch 40 l.152 "Not silver, like the Keys". Ch 38 l.12 one bare foot vs l.148 "his one sock". דּוֹד (Ch 21) is not in new_words, so the chart and rank card say 149 words; if it is added, tell lane 8 and the card becomes 150.
 - 2026-12-03, from Builder-HZPD (lane 8, test review of Ch 1-16; lane 8 does not touch books/book-4). Tests copy the text as it is now; tell me on this board if a fix changes an answer.
   - Ch 4 l.122 Noam reads "דֶּלֶת... מים... סוּס" but the Code corner (l.214) and Ch 5 say דֶּלֶת, רֹאשׁ, כּוֹס = דרך.
   - Ch 5 l.16 "Then three more": only ל is left to spell בַּרְזֶל.

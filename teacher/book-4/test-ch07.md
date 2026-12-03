@@ -19,7 +19,7 @@ Warm-up words: מַר, עָיֵף, כָּתֵף, רָעֵב, לָמַד, חֲצ�
 ---
 **Answer key**
 1. Saba Benny's big black umbrella, turned on its side like a dish and lined with kitchen foil, with his phone on a bent coat hanger in the middle. (The curved foil bounces the sound to the phone.)
-2. "The book is with them, but the secret is not with them." (הַסֵּפֶר אֶצְלָם. אֲבָל הַסּוֹד לֹא אֶצְלָם. He sang it to the Shalosh Seudos niggun, so the men on the ship did not understand.)
+2. "The book is with them, but the secret is not with them." (הספר אֶצְלָם. אֲבָל הסוד לא אֶצְלָם. He sang it to the Shalosh Seudos niggun, so the men on the ship did not understand.)
 3. help
 4. שָׁר  (careful: שׁוֹר is "ox", שָׁם is "there")
 5. מַקֵּל  (careful: מָקוֹם is "place", מֶלֶךְ is "king")

@@ -18,7 +18,7 @@ Warm-up words: שָׁר, עָזַר, הִסְתִּיר, נִצַּב, לָבָ�
 
 ---
 **Answer key**
-1. He gave it all to Benny. He did not drink one sip. (Then he got a cup of water from the stewards for an old woman across the aisle.)
+1. He gave it all to Benny. He did not drink one sip. (Then he got a cup of water from a steward for an old woman across the aisle.)
 2. On the empty pages at the very back, after the last page of Bamidbar, in Rashi letters. He never wrote one mark on the words of the Torah.
 3. thirsty
 4. חוֹל  (careful: חוֹף is "shore, beach", חוֹמָה is "wall of a city")
