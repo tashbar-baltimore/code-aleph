@@ -6,7 +6,7 @@ Every prompt is: Style + Picture rules + the cast lines for whoever is in the pi
 Cinematic middle-grade adventure illustration: a rich, detailed digital painting in the same painted style as the attached reference pictures, with the sense of wonder of a great adventure film, but every object real and possible. Dramatic lighting: deep shadows, cold moonlight and snow light, warm lamp and candle glow, light falling in shafts through dust or snow. Vivid color, expressive faces, dynamic camera angles. Real places at their most dramatic. Old Jewish craftsmanship: carved wood, old brass, stone, worn leather. Exciting and tense, never gory.
 
 ## Picture rules
-No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described; police officers, pilots, soldiers and other men in uniform may be clean-shaven, with a uniform cap and no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
+No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
 ## Cast (from the approved pictures in art/pics; attach the reference picture named)
 - **Kivi** (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
@@ -39,6 +39,12 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 - **Mori Zecharia** (Book 3 flashbacks, 1949; new): old teacher, long gray beard, dark robe, Yemenite head covering, a cane.
 - **The bald man** (Book 3, the Gray Coat's hired man; new): bald, heavy, black jacket, short dark beard.
 - **The driver** (Book 3, the Gray Coat's hired man; new): thin, short beard, sunglasses, cap.
+- **Tzuriel** (Book 5's new friend, 12; ref ca-cast-book5-tzuriel, from order 24): thin, red hair, freckles, white shirt, black kippah, a canvas bag with his own Tanach, white tzitzis strings.
+- **Binyamin** (Book 5, about 79, Zeidy's oldest friend; ref ca-cast-book5-binyamin, left, from order 24): big frame grown thin, white crew-cut hair, short white beard, big hands, knitted kippah; in hospital, a hospital gown, his faded red paratrooper beret on the bedside table.
+- **Young Binyamin** (Book 5 flashbacks, June 1967, 20; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
+- **Yonatan** (Book 5 flashbacks, 1967, 20; ref ca-cast-book5-1967, middle, from order 24): Binyamin's best friend, slim, dark curly hair, wire glasses, paratrooper uniform and red beret, a small Tehillim in his pocket.
+- **Nissim** (Book 5, about 80, the falafel man; ref ca-cast-book5-binyamin, right, from order 24): small and wiry, white mustache, white apron, a cap over his kippah, quick kind eyes.
+- **Young Nissim** (Book 5 flashbacks, 1967, about 20; ref ca-cast-book5-1967, right, from order 24): short and wiry, curly hair, big mustache, kippah, an apron, a big round copper pot.
 - **The Collector** (before Book 6): only a shadow, never a face.
 
 The boys age one year per book: Book N, Kivi is 7 + N.

@@ -28,7 +28,7 @@ for n in sys.argv[2:]:
         if have:
             parts.append('Attach these reference pictures: ' + ', '.join(f'{x}.jpg' for x in have) + '.')
         if later:
-            parts.append('Also use the reference pictures you made in order 3: ' + ', '.join(later) + ' (once they are made and approved).')
+            parts.append('Also use the reference pictures you made in orders 3 and 24: ' + ', '.join(later) + ' (once they are made and approved).')
         return ' '.join(parts)
 
     t = re.sub(r'Attach: (.*)', attach, t)

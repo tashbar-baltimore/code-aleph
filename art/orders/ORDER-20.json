@@ -1,0 +1,219 @@
+{
+ "number": "20",
+ "title": "Book 5, Chapters 1-10",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-5/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b5-ch1-1",
+   "line": "b5-ch1-1",
+   "where": "Ch 1 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "Binyamin"
+   ],
+   "desc": "Book 5: Kivi is 12. A dim hospital room at night, the big window full of the golden lights of Yerushalayim and the lit city wall far below; an old man with short white hair in the last bed, his big hand pressing a tiny green book with a round hole into Kivi's hand; Zeidy, white beard, stands behind Kivi; a faded soldier's beret on the small table. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch1-2",
+   "line": "b5-ch1-2",
+   "where": "Ch 1, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "In green screen-glow, a long thin hand with a white jagged scar rests on a door handle; the door is open a crack."
+  },
+  {
+   "file": "ca-b5-ch2-1",
+   "line": "b5-ch2-1",
+   "where": "Ch 2 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "The Gray Coat"
+   ],
+   "desc": "Book 5: Kivi is 12. A dark concrete hospital stairwell lit only by small green lamps over each door; Kivi, 12, red scarf bunched at his chest, swings around an iron rail on the turn of the stairs, mid-run; far above, on a landing, the long shadow of a tall man in a gray coat. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch2-2",
+   "line": "b5-ch2-2",
+   "where": "Ch 2, small",
+   "shape": "3:2",
+   "cast": [
+    "Zeidy"
+   ],
+   "desc": "Zeidy in a dark hospital room, his carved wooden cane swinging, a flashlight spinning away through the air and throwing streaks of light on the walls. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch3-1",
+   "line": "b5-ch3-1",
+   "where": "Ch 3 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A warm kitchen late at night in a Yerushalayim apartment, every light on. Shimmy, 12, glasses, gray hoodie, holds a tiny green book up to the hanging lamp with a watchmaker's magnifier at his eye; dozens of tiny points of light shine through the page. Kivi, Noam and Zeidy lean in around the table; a plate of schnitzel and a cup of tea are forgotten beside him. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch3-2",
+   "line": "b5-ch3-2",
+   "where": "Ch 3, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old book open at the spine, showing a straight, yellowed cut edge where one page has been sliced out long ago."
+  },
+  {
+   "file": "ca-b5-ch4-1",
+   "line": "b5-ch4-1",
+   "where": "Ch 4 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A small Old City apartment turned upside down, books everywhere; in the open back of a tall wooden closet, a wall of small blue-and-white tiles has swung open on a hidden pivot, showing a tiny stone room with a candle and a flat wooden box; a thin red-haired, freckled boy of 12 in a white shirt, canvas bag over his shoulder, is slipping through the gap; Kivi, Noam and Shimmy stare from the closet door. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch4-2",
+   "line": "b5-ch4-2",
+   "where": "Ch 4, small",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "From a high window, looking down into a sunny stone courtyard: a very tall man in a long gray coat stands still, looking up, while an old man in a cardigan and slippers points up at the window. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch5-1",
+   "line": "b5-ch5-1",
+   "where": "Ch 5 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "Dusk, a line of ordinary red-and-white city buses on a Yerushalayim street; young paratroopers with packs and rifles climbing down; far behind, white searchlight beams sweep out from the roof of a tall building into the dark sky; in the last bus window, the dim shape of a man with a camera."
+  },
+  {
+   "file": "ca-b5-ch5-2",
+   "line": "b5-ch5-2",
+   "where": "Ch 5, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "On a bus seat, a young soldier's big hands holding a tiny green Tanach open; a small gray cloth bundle tied with string shows at the edge of his shirt."
+  },
+  {
+   "file": "ca-b5-ch6-1",
+   "line": "b5-ch6-1",
+   "where": "Ch 6 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. The sunny flat rooftops of the Old City's Jewish Quarter, white domes, black water tanks on iron legs, tilted glass panels flashing in the sun; Tzuriel, red hair flying, runs ahead; Noam leaps a gap; Shimmy jumps with his eyes shut; Kivi, red scarf blowing, stands frozen at the edge of a roof; above them hangs a small black drone with four spinning blades. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch6-2",
+   "line": "b5-ch6-2",
+   "where": "Ch 6, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 5: Kivi is 12. Kivi's two hands gripping the dusty top of a stone wall, his sneakers dangling over a deep, narrow alley far below. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch7-1",
+   "line": "b5-ch7-1",
+   "where": "Ch 7 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Dod Eitan"
+   ],
+   "desc": "The great stone Lions' Gate of the Old City in bright sun, with the four carved spotted big cats high on the wall and small bullet marks scattered over the stones; crowds of tourists and yeshiva boys pass through; Dod Eitan, army-green jacket, stands at the entrance on his phone. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch7-2",
+   "line": "b5-ch7-2",
+   "where": "Ch 7, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12. Inside the gate's passage, Kivi sits on a stone bench, his thumb pressing a tiny scratched cub drawing on a wall stone, while the stone slides out like a drawer and an old dented brass tube glints behind it; Tzuriel kneels at the corner counting. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch8-1",
+   "line": "b5-ch8-1",
+   "where": "Ch 8 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Noam",
+    "Kivi",
+    "Shimmy",
+    "The Gray Coat",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. Inside the stone passage of the Lions' Gate, a crowd of tourists in matching blue caps flows past; Dod Eitan stands with his arms out in front of the boys; a long gloved hand reaches out of the crowd and plucks a small rolled paper from Shimmy's fingers; at the bright arch beyond, the tall Gray Coat walks away into the sunlight. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch8-2",
+   "line": "b5-ch8-2",
+   "where": "Ch 8, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of an old paper with a drawing of a city wall, its towers and gates, where every line is made of rows of tiny dots and marks too small to read (no real letters)."
+  },
+  {
+   "file": "ca-b5-ch9-1",
+   "line": "b5-ch9-1",
+   "where": "Ch 9 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Dod Eitan",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A narrow stone-lined trench on a pine-covered hill, deep and winding; Tzuriel, red hair, kneels and pours water from a bottle onto a flat gray stone on the ground; thin dark lines appear on the wet stone (only lines, no letters); Kivi, Noam and Shimmy bend over it; Dod Eitan, army-green jacket, stands at the bend of the trench looking both ways. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch9-2",
+   "line": "b5-ch9-2",
+   "where": "Ch 9, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "The top of the hill in bright sun, a crowd of school boys in white shirts streaming past; on the ground at the edge of the trench lies a water bottle on a string."
+  },
+  {
+   "file": "ca-b5-ch10-1",
+   "line": "b5-ch10-1",
+   "where": "Ch 10 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "Dawn over a stony hill, pale gold light; a deep, narrow stone-lined trench; a young soldier, Binyamin, kneels in the dust holding an empty gray cloth in both hands; behind him, soldiers sit very still on the stones with their helmets off; far up at the top of the hill, a small figure in a tan jacket holds a camera to his eye."
+  },
+  {
+   "file": "ca-b5-ch10-2",
+   "line": "b5-ch10-2",
+   "where": "Ch 10, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "A young soldier's hand holding a small green book with a round hole in its cover, the hole going deep into the pages."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "number": "24",
+ "title": "Cast references for Book 5",
+ "note": "Made by Builder-RZHT (lane 9), 2026-12-03, from books/book-5/OUTLINE.md and the chapters. Not printed: every Book 5 picture of these people uses them.",
+ "pictures": [
+  {"file": "ca-cast-book5-tzuriel", "where": "Cast reference (not printed)", "shape": "2:3", "cast": ["Tzuriel"],
+   "desc": "Character reference, full figure, standing, three-quarter view, on a sunny flat stone roof of the Jewish Quarter of the Old City, white domes and water tanks behind. Tzuriel, 12, quick and watchful, not quite smiling yet, his canvas bag over one shoulder. Clear face and clothes."},
+  {"file": "ca-cast-book5-binyamin", "where": "Cast reference (not printed)", "shape": "3:2", "cast": ["Binyamin", "Nissim"],
+   "desc": "Character reference: two old men today, side by side in a small sunny stone square of the Old City. Left: Binyamin, about 79, big and tall though thin now, sitting on a bench, a faded red paratrooper beret in his big hands. Right: Nissim, about 80, small and wiry, standing beside a big round copper falafel pot on a little cart, smiling. Full figures, clear faces."},
+  {"file": "ca-cast-book5-1967", "where": "Cast reference (not printed)", "shape": "3:2", "cast": ["Young Binyamin", "Yonatan", "Young Nissim"],
+   "desc": "Character reference, June 1967, golden evening light in an old stone alley of Yerushalayim: three young men side by side. Left: young Binyamin, a paratrooper, tall and strong. Middle: his best friend Yonatan, a paratrooper with wire glasses. Right: young Nissim, short and wiry with a big mustache and an apron, holding a big round copper pot. Dusty, tired, warm. No weapons in their hands. Full figures, clear faces."}
+ ]
+}

@@ -33,6 +33,12 @@ WHO_BOOK = {
     3: [(r'binoculars', 'Yechiel'), (r'Yemenite head covering|shash|striped robe|very old Yemenite man', 'Saba Saadia'),
         (r'\bMori\b|old teacher', 'Mori Zecharia'), (r'(?<!Saba )Saadia|boy of 14|thin boy of 14', 'Young Saadia'),
         (r'huge, one thin|bald man', 'The bald man')],
+    5: [(r'Tzuriel|red-haired boy|red hair|left arm resting on a pillow|arm cast', 'Tzuriel'),
+        (r'Nissim|falafel|white mustache|copper pot', 'Nissim'),
+        (r'old man with (a white face|short white hair)|Binyamin(?! kneels)|white crew-cut|in the last bed|old man in (the )?bed|thin old man in bed|one in the bed|old man in the bed', 'Binyamin'),
+        (r'Yonatan', 'Yonatan'), (r'old man with a cane|very old man with a cane|old man with a white beard|carved (wooden )?cane', 'Zeidy'),
+        (r'bearded man|man with a short beard|beside his father', 'Dod Eitan'), (r'on crutches|foot on a pillow', 'Noam'),
+        (r'neat white hair', 'Mr. Thorne'), (r'pale jagged scar|long pale scar|pale scar', 'The Gray Coat')],
     4: [(r'old man with a white beard|white-bearded', 'Zeidy'), (r'whistle|sunburned boy', 'Elisha'), (r'Saba Benny|gray-bearded fisherman|old fisherman|fisherman with', 'Saba Benny'),
         (r'\bAmos\b|big bald (man|policeman)', 'Amos'), (r'\bGadi\b|red beard|red-bearded', 'Gadi'),
         (r'\bMoti\b|short policeman|policeman at the wheel', 'Moti'),
@@ -43,7 +49,7 @@ WHO_BOOK = {
 }
 _ov = ROOT / 'art' / 'orders' / 'cast-overrides.json'
 OVERRIDES = json.loads(_ov.read_text()) if _ov.exists() else {}
-SEASON = {3: 'It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.', 4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
+SEASON = {5: 'It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.', 3: 'It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.', 4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
 FLASHBACK = re.compile(r'\b(19[0-9]{2})\b')
 
 
@@ -90,6 +96,8 @@ def picture(book, ch, k, text):
     desc = re.sub(r'^(two-page spread|big picture|small picture|small|close|last page|small, last page)\s*[:,]\s*', '', text, flags=re.I)
     desc = re.sub(r'\s*\(Ordered:.*?\)\.?', '', desc).strip()
     desc = desc[0].upper() + desc[1:]
+    old = FLASHBACK.search(text)
+    past = (old and int(old.group(1)) < 2000) or (book == 5 and (ch in (5, 10, 15, 20, 25, 33, 38) or re.match(r'flashback', text, re.I))) or (book == 3 and ch in (3, 9, 13, 17, 23, 27, 31, 37)) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
     cast = []
     for pat, name in WHO:
         if re.search(pat, text) and name not in cast:
@@ -99,12 +107,11 @@ def picture(book, ch, k, text):
     for pat, name in WHO_BOOK.get(book, []):
         if re.search(pat, text) and name not in cast:
             cast.append(name)
-    if re.search(r'\b(three|the|four) (small |wet |soaked )?boys\b', text):
-        for n in (('Kivi', 'Noam', 'Shimmy', 'Elisha') if book == 4 and 'four' in text else ('Kivi', 'Noam', 'Shimmy')):
+    if re.search(r'\b(three|the|four|two) (small |wet |soaked |dusty )?boys\b', text) and not past:
+        fourth = {4: 'Elisha', 5: 'Tzuriel', 3: 'Yechiel', 2: 'Yair'}.get(book)
+        for n in (('Kivi', 'Noam', 'Shimmy', fourth) if fourth and 'four' in text else ('Kivi', 'Noam', 'Shimmy')):
             if n not in cast:
                 cast.insert(0, n)
-    old = FLASHBACK.search(text)
-    past = (old and int(old.group(1)) < 2000) or (book == 3 and ch in (3, 9, 13, 17, 23, 27, 31, 37)) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
     if past and book == 2:
         if re.search(r'old man with a (long )?(gray|white) beard|old bookbinder', text):
             cast = [c for c in cast if c != 'Zeidy'] + (['Reb Shmuel'] if 'Reb Shmuel' not in cast else [])
@@ -117,6 +124,17 @@ def picture(book, ch, k, text):
             cast.append('Young Benny')
         if book == 3:
             cast = [c for c in cast if c not in ('Saba Saadia', 'Yechiel', 'Mr. Thorne')]
+        if book == 5:
+            cast = ['Young Binyamin' if c == 'Binyamin' else c for c in cast if c not in ('Tzuriel', 'Mr. Thorne')]
+            cast = [c for c in cast if c not in ('Zeidy', 'Dod Eitan', 'Noam', 'Nissim', 'The Gray Coat')]
+            if re.search(r'young soldier|young paratrooper|Binyamin|the soldier', text) and 'Young Binyamin' not in cast:
+                cast.append('Young Binyamin')
+            if re.search(r'small bent old man|the old man', text) and 'Reb Shmuel' not in cast:
+                cast.append('Reb Shmuel')
+            if re.search(r'young man with (curly hair|the copper pot)|big mustache|copper pot', text) and 'Young Nissim' not in cast:
+                cast.append('Young Nissim')
+            if re.search(r'old bookbinder|Reb Shmuel', text) and 'Reb Shmuel' not in cast:
+                cast.append('Reb Shmuel')
         if book == 2:
             cast = ['Young Yosef Chai' if c == 'Yosef Chai' else c for c in cast]
             if re.search(r'two (barefoot |dusty )?boys|boys watching|boys of 1948', text, re.I):
