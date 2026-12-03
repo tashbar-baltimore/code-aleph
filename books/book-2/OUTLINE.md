@@ -318,7 +318,7 @@ A standoff over the water. The Gray Coat offers Kivi a way out if he will say he
 ## Part 4: The Key under the Ruin (Chapters 31-40)
 
 ### 31. Flashback: Zion Gate (May 28, 1948)
-The Quarter's leaders go out with a white flag. The fighters, and Yosef Chai's father with them, are taken as prisoners to Jordan. Everyone else walks out through Zion Gate. A soldier grabs Mordechai's bag, where his half-map is, and Yosef Chai makes a scene to save it. Mordechai looks back at the smoke over the Quarter.
+The Quarter's leaders go out with a white flag. The fighters, and Yosef Chai's father with them, are taken as prisoners to Jordan. Everyone else walks out through Zion Gate. A soldier opens Mordechai's bag and unfolds his half-map; to him it is a child's drawing, and he gives back the bag and the bread: "Go to your mother." (No faked scream: no lying, bible.) Mordechai looks back at the smoke over the Quarter.
 - **Cliffhanger:** wounded Reb Shmuel, carried out beside him, whispers: "The box opens with the first Key. Never let the two be in one place."
 - **New:** שֵׁבֶט, ־כֶם, שָׁב, נַחֲלָה
 - **Review:** גּוֹי, אָדָם, אֲדָמָה, זֶרַע, מָוֶת, מֵת, נָשִׂיא, אָדוֹן, מַלְאָךְ, עֶשְׂרִים, זֹאת, אַהֲבָה, הִכָּה, שָׁמַר, ־ָם, אִם, שָׁמַע, עַכְשָׁו, ־וֹ, רֶגַע
