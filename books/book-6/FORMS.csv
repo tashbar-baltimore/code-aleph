@@ -59,15 +59,15 @@ form,word,gloss
 מִכֶּם,מִן,from you (pl)
 מֵהֶם,מִן,from them
 מֵהֶן,מִן,from them (f)
-שֶׁל,לְ־,of
-שֶׁלִּי,לְ־,my
-שֶׁלְּךָ,לְ־,your
-שֶׁלָּךְ,לְ־,your (f)
-שֶׁלּוֹ,לְ־,his
-שֶׁלָּהּ,לְ־,her
-שֶׁלָּנוּ,לְ־,our
-שֶׁלָּכֶם,לְ־,your (pl)
-שֶׁלָּהֶם,לְ־,their
+שֶׁל,שֶׁ־,of
+שֶׁלִּי,שֶׁ־,my
+שֶׁלְּךָ,שֶׁ־,your
+שֶׁלָּךְ,שֶׁ־,your (f)
+שֶׁלּוֹ,שֶׁ־,his
+שֶׁלָּהּ,שֶׁ־,her
+שֶׁלָּנוּ,שֶׁ־,our
+שֶׁלָּכֶם,שֶׁ־,your (pl)
+שֶׁלָּהֶם,שֶׁ־,their
 לְפָנַי,לִפְנֵי,before me
 לְפָנֶיךָ,לִפְנֵי,before you
 לְפָנָיו,לִפְנֵי,before him
@@ -237,6 +237,14 @@ form,word,gloss
 סָגְרָה,סָגַר,closed (f)
 שׁוֹעֵר,שֹׁעֵר,gatekeeper
 הַשּׁוֹעֵר,שֹׁעֵר,the gatekeeper
+לְכוּ,הָלַךְ,go! (pl)
+שׁוּבוּ,שָׁב,come back! (pl)
+מוֹכִיחַ,הוֹכִיחַ,rebukes; proves
+שֶׁמּוֹכִיחַ,הוֹכִיחַ,who rebukes
+אוֹכִיחַ,הוֹכִיחַ,I will prove
+לְהוֹכִיחַ,הוֹכִיחַ,to prove
+קוֹרֵאת,קָרָא,calls (f)
+תִּבְטְחוּ,בָּטַח,trust (pl)
 לי,לְ־,to me
 לך,לְ־,to you
 לו,לְ־,to him
@@ -291,14 +299,14 @@ form,word,gloss
 מכם,מִן,from you (pl)
 מהם,מִן,from them
 מהן,מִן,from them (f)
-של,לְ־,of
-שלי,לְ־,my
-שלך,לְ־,your
-שלו,לְ־,his
-שלה,לְ־,her
-שלנו,לְ־,our
-שלכם,לְ־,your (pl)
-שלהם,לְ־,their
+של,שֶׁ־,of
+שלי,שֶׁ־,my
+שלך,שֶׁ־,your
+שלו,שֶׁ־,his
+שלה,שֶׁ־,her
+שלנו,שֶׁ־,our
+שלכם,שֶׁ־,your (pl)
+שלהם,שֶׁ־,their
 לפניך,לִפְנֵי,before you
 לפניו,לִפְנֵי,before him
 לפנינו,לִפְנֵי,before us
@@ -457,3 +465,12 @@ form,word,gloss
 סגרה,סָגַר,closed (f)
 שוער,שֹׁעֵר,gatekeeper
 השוער,שֹׁעֵר,the gatekeeper
+לכו,הָלַךְ,go! (pl)
+שובו,שָׁב,come back! (pl)
+מוכיח,הוֹכִיחַ,rebukes; proves
+שמוכיח,הוֹכִיחַ,who rebukes
+אוכיח,הוֹכִיחַ,I will prove
+להוכיח,הוֹכִיחַ,to prove
+קוראת,קָרָא,calls (f)
+תבטחו,בָּטַח,trust (pl)
+שתים,שְׁנַיִם,two (f)
