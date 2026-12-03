@@ -156,6 +156,47 @@ form,word,gloss
 עָשִׂיתִי,עָשָׂה,I made
 עָשׂוּ,עָשָׂה,they did
 מִטּוֹת,מִטָּה,beds
+חֲצֹצְרוֹת,חֲצֹצְרָה,trumpets
+שְׂפוֹת,שָׂפָה,shores of
+יָשְׁבָה,יָשַׁב,sat (f)
+שֶׁכָּל,כֹּל,that all
+יָפִים,יָפֶה,beautiful (pl)
+יָפוֹת,יָפֶה,beautiful (f pl)
+קָנִים,קָנֶה,reeds
+הֵן,הֵם,they (f)
+עֲשׂוּיָה,עָשָׂה,made (f)
+עָשׂוּי,עָשָׂה,made
+בַּדֶּלֶת,דֶּלֶת,in the door
+לַדֶּלֶת,דֶּלֶת,to the door
+הַדֶּלֶת,דֶּלֶת,the door
+מַחֲשָׁבוֹת,מַחֲשָׁבָה,thoughts
+עָלְתָה,עָלָה,went up (f)
+יָרְדָה,יָרַד,went down (f)
+הָלְכָה,הָלַךְ,went (f)
+בָּאָה,בָּא,came (f)
+נָתְנָה,נָתַן,gave (f)
+אָמְרָה,אָמַר,said (f)
+קָרְאָה,קָרָא,called (f)
+עָמְדָה,עָמַד,stood (f)
+נָגְעָה,נָגַע,touched (f)
+הָלְכוּ,הָלַךְ,went (pl)
+יָשְׁבוּ,יָשַׁב,sat (pl)
+עָמְדוּ,עָמַד,stood (pl)
+יֵלֵךְ,הָלַךְ,will go
+עָמַדְתָּ,עָמַד,you stood
+קוֹרֵא,קָרָא,calls
+שָׂחֲקָה,שָׂחַק,laughed (f)
+הִבִּיטָה,הִבִּיט,looked (f)
+כָּתַבְתִּי,כָּתַב,I wrote
+בּוֹחֵר,בָּחַר,chooses
+אֲסַפֵּר,סִפֵּר,I will tell
+לְסַפֵּר,סִפֵּר,to tell
+אֲדֻמִּים,אָדֹם,red (pl)
+עוֹנֶה,עָנָה,answers
+לַעֲנוֹת,עָנָה,to answer
+שֶׁנָּתְנָה,נָתַן,that gave
+הֶרְאֵיתִי,הֶרְאָה,I showed
+אָמַרְתִּי,אָמַר,I said
 לי,לְ־,to me
 לך,לְ־,to you
 לו,לְ־,to him
@@ -298,3 +339,44 @@ form,word,gloss
 עשיתי,עָשָׂה,I made
 עשו,עָשָׂה,they did
 מטות,מִטָּה,beds
+חצצרות,חֲצֹצְרָה,trumpets
+שפות,שָׂפָה,shores of
+ישבה,יָשַׁב,sat (f)
+שכל,כֹּל,that all
+יפים,יָפֶה,beautiful (pl)
+יפות,יָפֶה,beautiful (f pl)
+קנים,קָנֶה,reeds
+הן,הֵם,they (f)
+עשויה,עָשָׂה,made (f)
+עשוי,עָשָׂה,made
+בדלת,דֶּלֶת,in the door
+לדלת,דֶּלֶת,to the door
+הדלת,דֶּלֶת,the door
+מחשבות,מַחֲשָׁבָה,thoughts
+עלתה,עָלָה,went up (f)
+ירדה,יָרַד,went down (f)
+הלכה,הָלַךְ,went (f)
+באה,בָּא,came (f)
+נתנה,נָתַן,gave (f)
+אמרה,אָמַר,said (f)
+קראה,קָרָא,called (f)
+עמדה,עָמַד,stood (f)
+נגעה,נָגַע,touched (f)
+הלכו,הָלַךְ,went (pl)
+ישבו,יָשַׁב,sat (pl)
+עמדו,עָמַד,stood (pl)
+ילך,הָלַךְ,will go
+עמדת,עָמַד,you stood
+קורא,קָרָא,calls
+שחקה,שָׂחַק,laughed (f)
+הביטה,הִבִּיט,looked (f)
+כתבתי,כָּתַב,I wrote
+בוחר,בָּחַר,chooses
+אספר,סִפֵּר,I will tell
+לספר,סִפֵּר,to tell
+אדמים,אָדֹם,red (pl)
+עונה,עָנָה,answers
+לענות,עָנָה,to answer
+שנתנה,נָתַן,that gave
+הראיתי,הֶרְאָה,I showed
+אמרתי,אָמַר,I said
