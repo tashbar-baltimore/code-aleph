@@ -15,7 +15,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 3 | Book 3: depth pass on the outline, then Ch 1-40 | books/book-3 | 4 | Builder-HZPD (claimed 2026-12-03T05:33Z) | 2026-12-03T05:59Z | Ch 1-8 done; writing Ch 9 |
 | 4 | Book 4: depth pass on the outline, then Ch 1-40 | books/book-4 | 5 | Builder-RZHT (claimed 2026-12-03T05:35Z) | 2026-12-03T05:48Z | Outline depth pass done (safety: police from Ch 2; Shabbos Chukas calendar; threads, false leads, re-read twist). Ch 1-5 checker clean. Writing Ch 6 |
 | 5 | Book 5: depth pass on the outline (yeshivish view of 1967, HoS decision 1), then Ch 1-40 | books/book-5 | 6 | Builder-ROCX (claimed 2026-12-03T05:33Z) | 2026-12-03T06:00Z | Outline depth pass done; Ch 1-8 done; Builder-ROCX writing Ch 9 |
-| 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | Builder-PPTD (claimed 2026-12-03T05:37Z) | 2026-12-03T05:55Z | Outline depth pass done; Ch 1-3 pass the checker; Builder-PPTD writing Ch 4 |
+| 6 | Book 6: depth pass on the outline, then Ch 1-40 | books/book-6 | 7 | Builder-PPTD (claimed 2026-12-03T05:37Z) | 2026-12-03T06:02Z | Outline depth pass done; Ch 1-4 pass the checker; Builder-PPTD writing Ch 5 |
 | 7 | Book 7: depth pass on the outline, then Ch 1-40 | books/book-7 | 8 | | | Outline |
 | 8 | Tests: a test per chapter, Mission Checks and the final check for every book as its chapters pass the checker (Book 2 Ch 9-10, 19-40 first) | teacher/ | 10 | | | Book 1 done; Book 2 Ch 1-8, 11-18 |
 | 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | | | Order 02 checked, not sent |
