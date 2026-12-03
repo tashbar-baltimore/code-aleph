@@ -54,7 +54,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - The Gray Coat, Mr. Grell (ref ca-cast-graycoat): very tall and thin, gaunt clean-shaven face, long charcoal-gray wool overcoat, gray wool scarf, gray hat pulled low, a jagged white scar across the back of his right hand. Cold and still, never running.
 - Zeidy (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 
-The picture: Book 2: Kivi is 9. The dark plane at night, rows of sleeping passengers under blue blankets, a big hand with a jagged white scar reaching into the overhead bin above an old man in a black hat; Kivi, red scarf, wide awake, watching from the window seat.
+The picture: Book 2: Kivi is 9. The dark plane at night, rows of sleeping passengers under blue blankets, a big hand with a jagged white scar reaching into the overhead bin above an old man with a black hat on his lap; Kivi, red scarf, wide awake, watching from the window seat.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -502,7 +502,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Young Yosef Chai (12, 1948; ref ca-cast-1948, right, from order 3): black curls under a kippah, big grin, bare feet, white tzitzis strings.
 - Young Mordechai (Zeidy at 11, 1948; ref ca-cast-1948, left, from order 3): thin boy, brown hair, flat cap over a kippah, short pants, scraped knees, white tzitzis strings.
 
-The picture: 1948: a crowded stone cellar at night lit by one small lamp, old men with sefarim, young fighters on the stairs, everyone singing; dust drifting down; Mordechai and Yosef Chai side by side.
+The picture: 1948: a crowded stone cellar at night lit by one small lamp, old men with sefarim, young fighters on the stairs, everyone saying a pasuk together; only men and boys shown; dust drifting down; Mordechai and Yosef Chai side by side.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

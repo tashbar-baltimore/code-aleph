@@ -407,7 +407,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Dod Eitan (Noam's father, from Book 2; ref ca-cast-dod-eitan, from order 3): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
 - Yair (Book 2's new friend, 10; ref ca-cast-book2-friends, left, from order 3): small and quick, olive skin, big black kippah, sandals, a coil of rope on his shoulder, white tzitzis strings.
 
-The picture: Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Deep in the tunnel beside the giant wet stones of the Kosel; old Zeidy, hat held to his chest, drawing a long straight line across the dusty floor with the tip of his cane; Kivi, Noam, Shimmy, Yair, Dod Eitan and the gray-mustached guard Avner standing still behind it.
+The picture: Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Deep in the tunnel beside the giant wet stones of the Kosel; old Zeidy, his hat on, standing straight, drawing a long straight line across the dusty floor with the tip of his cane; Kivi, Noam, Shimmy, Yair, Dod Eitan and the gray-mustached guard Avner standing still behind it.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
