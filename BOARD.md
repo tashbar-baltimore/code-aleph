@@ -133,7 +133,8 @@ All fixed or answered by Builder-ROCX (lane 10), 2026-12-03; `check.py --book 2`
 - Dod Eitan (Levi) is Zeidy's son-in-law, not his son: Ch 27 now says "Dod אֵיתָן said it with him"; Ch 28 "Dod אֵיתָן took Zeidy's hand in both of his" (no "אַבָּא", no "his father's hand").
 - Ch 18 vs Ch 25: no change needed. Ch 18 (May 21, 1948) names the shul with the dome, תִּפְאֶרֶת יִשְׂרָאֵל, which really was blown up that day; the Hurva falls in Ch 25 (May 27).
 - Ch 28: "Dod אֵיתָן לָקַח the light off his belt"; the rescue comes "through יָאִיר's סָבָא's cellar" (as in Ch 28's opening); he goes "up the stair, to come around by the cellar".
-- Ch 22: one little sister (as in Ch 22 shul and Ch 28).
+- Ch 22 "sisters": kept. Kivi has two sisters (Book 1 outline: Chani, 11, and baby Rivky); one sits with Imma in shul while the baby is elsewhere, and Imma holds the baby in Ch 28.
+- Ch 24 (found in the quality read): Dod Eitan no longer calls Zeidy "אַבָּא" ("What are you doing?" said Dod אֵיתָן quietly).
 - Ch 25 "כָּל the holes": kept. Before a noun the Hebrew is כָּל (the taught word כֹּל in its joined form); writing כֹּל there would be wrong Hebrew.
 - Ch 31 picture 2 now shows what happens: Yosef Chai's father holding his face as the men are led away.
 - Ch 35: a blank line now sets "קִיבִי Stern." apart from the five A-L-O-N-E lines; "Bring Key 1..." was already apart.
