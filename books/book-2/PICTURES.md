@@ -182,8 +182,8 @@ Collected from each chapter's Pictures section. Boys and men only, modest, no wo
 
 ## Chapter 38: The Dome
 1. Two-page spread: sunrise from the narrow walkway around the white dome of the Hurva, the whole Old City spread out below in gold light, roofs, little domes, alleys and the great wall with its towers; Kivi in a torn red scarf clutching the railing with one hand and a small key in his other fist.
-2. Small: on the walkway, a tall man in a long gray coat stepping calmly over the railing onto a flat roof below, holding his hat against the wind.
-3. Small: inside the shul's stairwell, three boys dragging a heavy wooden bench across the narrow stairs.
+2. Small: a tall man in a long gray coat, torn at the hem, running bent low across the flat roofs of the Old City, his hat rolling away behind him.
+3. Small: inside the shul's stairwell, two police officers running up the narrow stairs, three boys close behind them looking up.
 
 ## Chapter 39: Ari's Bar Mitzvah
 1. Two-page spread: a bar mitzvah seudah hall full of men and boys dancing in a big circle; in the middle, two very old men, one with a carved cane and one with a wooden stick, holding hands and dancing slowly, beards shining; Ari in his new black hat beside them.
