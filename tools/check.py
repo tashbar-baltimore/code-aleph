@@ -397,6 +397,9 @@ class Lexicon:
             if best and best[0] <= k:
                 break
         if best is None:
+            if not re.search("[\u05B0-\u05BC\u05C1\u05C2\u05C7]", t) and plain_key(t) in self.forms_plain:
+                # last try: a FORMS.csv form printed without nekudos (fix.py drops them once the word is well known)
+                return self.word_rows(self.forms_plain[plain_key(t)][0]), (), "FORMS.csv"
             return [], (), None
         tags = tuple(dict.fromkeys(x for x in best[2] if not x.endswith("?")))
         return best[1], tags, best[3]
