@@ -1,0 +1,311 @@
+{
+ "number": "06",
+ "title": "Book 1, Chapters 21-30",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-1/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b1-ch21-1",
+   "line": "b1-ch21-1",
+   "where": "Ch 21 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Noam",
+    "Kivi",
+    "Shimmy"
+   ],
+   "desc": "Under a big dining room table, the long tablecloth hanging down like tent walls; three boys with a flashlight, a notebook, a map, and Zeidy's lion-head cane across Kivi's knees; Shimmy holding up two walkie-talkies, one black and one yellow."
+  },
+  {
+   "file": "ca-b1-ch21-2",
+   "line": "b1-ch21-2",
+   "where": "Ch 21, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A snowy street at night lit up white by a flash of lightning, snow still falling."
+  },
+  {
+   "file": "ca-b1-ch22-1",
+   "line": "b1-ch22-1",
+   "where": "Ch 22 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "A dim bakery basement of flour sacks and old pans; at the end, a short thick wooden door with iron bands and a carved loaf of bread with three stones; Kivi sliding small brass squares in a slot under the carving (marks on them set in by the designer); Noam crouching, pointing at the door frame; Shimmy and big, floury Uncle Rafi with a flashlight."
+  },
+  {
+   "file": "ca-b1-ch22-2",
+   "line": "b1-ch22-2",
+   "where": "Ch 22, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A warm bakery full of golden challahs, a big oven open with orange fire inside, glass jars of golden oil on a shelf above."
+  },
+  {
+   "file": "ca-b1-ch22-3",
+   "line": "b1-ch22-3",
+   "where": "Ch 22, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A little oil lamp with a tiny steady flame in a steamy bakery window, behind a row of challahs."
+  },
+  {
+   "file": "ca-b1-ch23-1",
+   "line": "b1-ch23-1",
+   "where": "Ch 23 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Mr. Pike"
+   ],
+   "desc": "A warm brick passage under the bakery; three boys stand panting behind a heavy iron gate that has just slammed shut; on the other side, heavy-set Mr. Pike in his gray guard's coat grips the bars, his face hard and mean."
+  },
+  {
+   "file": "ca-b1-ch23-2",
+   "line": "b1-ch23-2",
+   "where": "Ch 23, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of a heavy hand holding out a paper bag of candy, a black ring on one finger with a small gold mark on its stone (set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch23-3",
+   "line": "b1-ch23-3",
+   "where": "Ch 23, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Shimmy's sneaker on a flat stone that tips like a seesaw, a chain rattling in a slot in the wall."
+  },
+  {
+   "file": "ca-b1-ch24-1",
+   "line": "b1-ch24-1",
+   "where": "Ch 24 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Inside a dark railroad tunnel, a roaring freight train rushes past; three boys press together inside a small round hollow cut in the rock wall, eyes shut, Kivi's red scarf whipping in the wind."
+  },
+  {
+   "file": "ca-b1-ch24-2",
+   "line": "b1-ch24-2",
+   "where": "Ch 24, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A black rock wall where a faint green arrow pointing down glows, beside a tiny glowing loaf with three stones."
+  },
+  {
+   "file": "ca-b1-ch24-3",
+   "line": "b1-ch24-3",
+   "where": "Ch 24, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A round iron hatch half buried in gravel, three small hands pulling up its ring handle."
+  },
+  {
+   "file": "ca-b1-ch25-1",
+   "line": "b1-ch25-1",
+   "where": "Ch 25 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "A dark flooded brick tunnel, water to the boys' chests; a faint round patch of gray light far ahead; Kivi holding Zeidy's cane above his head, Noam pulling Shimmy by the hood."
+  },
+  {
+   "file": "ca-b1-ch25-2",
+   "line": "b1-ch25-2",
+   "where": "Ch 25, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Inside a round stone well shaft: a square stone sliding upward beside Kivi's face, showing a row of old iron rungs behind it."
+  },
+  {
+   "file": "ca-b1-ch25-3",
+   "line": "b1-ch25-3",
+   "where": "Ch 25, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "A snowy old brick courtyard under heavy gray clouds; three soaked boys lying in the snow beside the stone rim of a well, with carved marks around its edge (set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch26-1",
+   "line": "b1-ch26-1",
+   "where": "Ch 26 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "A snowy old brick courtyard; three soaked boys kneel around the stone rim of a well, its carved letters packed white with snow (set in by the designer); Noam's finger on the first word, Kivi's face lit up as he reads."
+  },
+  {
+   "file": "ca-b1-ch26-2",
+   "line": "b1-ch26-2",
+   "where": "Ch 26, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Abba"
+   ],
+   "desc": "Abba wrapping a big blanket around soaked Kivi beside his car in the snow, Noam and Shimmy shivering behind them."
+  },
+  {
+   "file": "ca-b1-ch26-3",
+   "line": "b1-ch26-3",
+   "where": "Ch 26, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "From Kivi's bedroom window at night, a tall clock tower far away over the rooftops, its four round clock faces going dark one by one (no letters or numbers on the faces; set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch27-1",
+   "line": "b1-ch27-1",
+   "where": "Ch 27 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [],
+   "desc": "Inside the top of an old clock tower; giant iron gears bigger than a car, long chains with huge iron weights, pigeons fluttering up in a storm of gray wings; a round silver moon and one bright star seen through the back of a huge glass clock face (no letters on the face; set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch27-2",
+   "line": "b1-ch27-2",
+   "where": "Ch 27, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Kivi's cupped hands gently carrying a tiny brown sparrow to a broken pane, toward the moon."
+  },
+  {
+   "file": "ca-b1-ch27-3",
+   "line": "b1-ch27-3",
+   "where": "Ch 27, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "The Gray Coat"
+   ],
+   "desc": "A tall man in a long gray coat and low hat, standing in the shadows between the boys and the stairs."
+  },
+  {
+   "file": "ca-b1-ch28-1",
+   "line": "b1-ch28-1",
+   "where": "Ch 28 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "The Gray Coat"
+   ],
+   "desc": "The top of the clock tower in a storm of gray pigeon wings and feathers; Grell throwing up his arms; Kivi spinning to a small brass dial on the wall, Noam and Shimmy beside him; moonlight through the giant glass clock face (the face left blank for the designer)."
+  },
+  {
+   "file": "ca-b1-ch28-2",
+   "line": "b1-ch28-2",
+   "where": "Ch 28, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "The Gray Coat"
+   ],
+   "desc": "Kivi standing straight and small before tall Grell, who holds an envelope of money and a shining gold coin; Kivi's face shaking but firm."
+  },
+  {
+   "file": "ca-b1-ch28-3",
+   "line": "b1-ch28-3",
+   "where": "Ch 28, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Through a great round clock face at night, far away by the moonlit harbor, a long brick warehouse with a faded gold crown painted on its roof, and a gray car beside it."
+  },
+  {
+   "file": "ca-b1-ch29-1",
+   "line": "b1-ch29-1",
+   "where": "Ch 29 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Abba"
+   ],
+   "desc": "A huge dark warehouse lit by one flashlight beam; shelves glittering with stolen treasures: a long sword, a dented round shield, silver cups, a tall carved chair with lion arms; on a shelf, a small silver Torah crown hung with tiny bells, swinging in a draft; Abba and three boys staring."
+  },
+  {
+   "file": "ca-b1-ch29-2",
+   "line": "b1-ch29-2",
+   "where": "Ch 29, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "A tall glass case full of old torn and scorched sefarim, Kivi's hand pressed against the glass."
+  },
+  {
+   "file": "ca-b1-ch29-3",
+   "line": "b1-ch29-3",
+   "where": "Ch 29, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "A heavy metal door at the end of a narrow hall with a single gold mark painted in the middle (set in by the designer); Kivi's ear pressed to it."
+  },
+  {
+   "file": "ca-b1-ch30-1",
+   "line": "b1-ch30-1",
+   "where": "Ch 30 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Abba"
+   ],
+   "desc": "A small cold room of crates with one frosty window; Zeidy sitting on a crate, coat torn, white hair wild, smiling with tears; Kivi hugging his neck, Abba untying the ropes, Noam and Shimmy piling on."
+  },
+  {
+   "file": "ca-b1-ch30-2",
+   "line": "b1-ch30-2",
+   "where": "Ch 30, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Kivi on a crate breathing on a frosted window; a faint scratched mark appears in the fog (set in by the designer)."
+  },
+  {
+   "file": "ca-b1-ch30-3",
+   "line": "b1-ch30-3",
+   "where": "Ch 30, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A big wall map of a city (blank, no names) with one red pin, and beside it an old brown photo of a boy and an old man with a carved cane, a red circle drawn around the old man's face."
+  }
+ ]
+}

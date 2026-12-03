@@ -49,7 +49,7 @@ for i, p in enumerate(spec['pictures'], 1):
     out.append(STYLE + "\n\n" + RULES)
     if cast:
         out.append("\nWho is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):\n" + cast)
-    out.append(f"\nThe picture: {p['desc']}\n\nShape: {p['shape']}.")
+    out.append(f"\nThe picture: {p['desc']}\n\nOnly the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).\n\nShape: {p['shape']}.")
     out.append("```\n")
 dest = spec_file.with_suffix('.md')
 dest.write_text('\n'.join(out))

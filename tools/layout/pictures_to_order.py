@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # Who is in a line: words that name him -> cast name in art/STYLE.md.
 WHO = [
     (r'\bKivi\b|red scarf|yellow cap', 'Kivi'), (r'\bNoam\b', 'Noam'), (r'\bShimmy\b', 'Shimmy'),
-    (r'\bZeidy\b|carved cane|white beard', 'Zeidy'), (r'\bAbba\b', 'Abba'),
+    (r"\bZeidy\b(?!'s)|Zeidy's (warm |old )*hands|white beard", 'Zeidy'), (r"\bAbba\b(?!'s)|Abba's (hand|face)", 'Abba'),
     (r'Gray Coat|gray coat|\bGrell\b|jagged white scar|scarred hand', 'The Gray Coat'), (r'\bThorne\b|silver-haired', 'Mr. Thorne'),
     (r'\bPike\b', 'Mr. Pike'), (r'\bRebbe\b', 'Rebbe'), (r'Dod Eitan|bandaged (right )?hand', 'Dod Eitan'),
     (r'\bYair\b', 'Yair'), (r'Yosef Chai', 'Yosef Chai'), (r'Reb Shmuel|bookbinder', 'Reb Shmuel'),
@@ -66,6 +66,10 @@ def picture(book, ch, k, text):
     for pat, name in WHO:
         if re.search(pat, text) and name not in cast:
             cast.append(name)
+    if re.search(r'\b(three|the) boys\b|three soaked boys', text):
+        for n in ('Kivi', 'Noam', 'Shimmy'):
+            if n not in cast:
+                cast.insert(0, n)
     old = FLASHBACK.search(text)
     if old and int(old.group(1)) < 2000:  # a flashback: today's cast is not in it
         cast = [c for c in cast if c not in ('Kivi', 'Noam', 'Shimmy', 'Zeidy', 'Abba', 'Dod Eitan', 'Elisha')]

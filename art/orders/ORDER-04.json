@@ -39,7 +39,11 @@
    "line": "b1-ch11-1",
    "where": "Ch 11 opener, two-page spread (keep faces away from the center)",
    "shape": "16:9",
-   "cast": [],
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
    "desc": "Inside the black mouth of an old brick matzah oven, three boys squeezed together, knees to chins; outside, a flashlight beam and a pair of huge wet boots, the left heel notched."
   },
   {
@@ -68,6 +72,8 @@
    "where": "Ch 12 opener, two-page spread (keep faces away from the center)",
    "shape": "16:9",
    "cast": [
+    "Noam",
+    "Kivi",
     "Shimmy",
     "The Gray Coat"
    ],
@@ -182,8 +188,7 @@
    "where": "Ch 15, small",
    "shape": "3:2",
    "cast": [
-    "Shimmy",
-    "Zeidy"
+    "Shimmy"
    ],
    "desc": "Shimmy wrapped like a burrito in Zeidy's big coat, opening a blue, cold fist to show a big wet gray glove."
   }
