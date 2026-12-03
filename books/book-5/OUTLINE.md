@@ -1,6 +1,6 @@
 # Book 5: Paratroopers at the Gate (Grade 6): Outline
 
-Writer: account 6. Status: outline, ready for chapters.
+Writer: account 6. Depth pass and chapters: Builder-ROCX (lane 5, from 2026-12-03). Status: depth pass done (section "Depth pass" below wins where it differs from a chapter entry); writing chapters.
 
 ## Where we start, where we end
 
@@ -8,7 +8,7 @@ Writer: account 6. Status: outline, ready for chapters.
 
 **End (where Book 6 begins):** Key 5 has been found and then stolen on Shavuos morning at the Kosel, so the Collector holds Keys 3 and 5. The boys know that Key 6 lies "far north, in the mountains, with the king who chose", Kivi read the tiny words on Key 5 before it was taken: בְּהַר הַצָּפוֹן, אֵצֶל הַמֶּלֶךְ אֲשֶׁר בָּחַר (in the mountain of the north, with the king who chose), which Book 6 opens with. The book ends with the Collector's black card with a gold ו under Kivi's pillow (as in Books 1-2, the Collector's gold letter names the Key he hunts next).
 
-**Time:** ten days, from the night before Yom Yerushalayim (26 Iyar) to the night after Shavuos (6 Sivan), in Yerushalayim. One Shabbos falls in the middle (Ch 23). The year is not named.
+**Time:** ten days, from the night of 26 Iyar to the night after Shavuos (6 Sivan), in Yerushalayim. (Yeshivish families, HoS 2026-12-03: the book names the dates by the Hebrew calendar only, never "Yom Yerushalayim" as a holiday; 28 Iyar is "the day in 1967 when Jews came back to the Old City" and Binyamin's day to say Tehillim for Yonatan.) One Shabbos falls in the middle (Ch 23). The year is not named.
 
 **New friend:** **Tzuriel Sela**, 12, Binyamin's grandson, an orphan who lives with him in the Jewish Quarter. Knows half of Tanach by heart, knows every roof and alley of the Old City, trusts nobody at first. Looks: thin, red hair, freckles, white shirt, black kippah, a canvas bag with his own Tanach.
 
@@ -23,6 +23,82 @@ Writer: account 6. Status: outline, ready for chapters.
 **Wonder (HoS direction, `art/WONDER.md`):** every chapter has one real wonder, planted and explained within 5 chapters (listed per chapter). The big ones: the bullet-holed Tanach that shines with pinholes, the Keeper door in the corner stone, the giant stone in the Kosel tunnels (Ch 22), and the sun-slit: at sunrise in the weeks around the longest day, the first sun through a slit and a brass plate writes a line of light-letters on a wall (Ch 30), the lock word for Key 6, which stays in Kivi's head when the Key is stolen.
 
 **Theme:** Rashi on Bereishis 49:9: "בַּתְּחִלָּה גּוּר ... וּלְבַסּוֹף אַרְיֵה" (first a cub, and at the end a lion). Kivi, who is afraid of heights, climbs three times (Ch 6, 26, 27) and becomes the lion. The Keepers' motto is Yeshayahu 62:6, "עַל חוֹמֹתַיִךְ יְרוּשָׁלַ͏ִם הִפְקַדְתִּי שֹׁמְרִים".
+
+## Depth pass (Builder-ROCX, 2026-12-03; binding on the chapters)
+
+### The book
+- **The big mystery:** where did Binyamin hide Key 5, and who has stood by the seventh row of the Kosel every Shavuos since 1967?
+- **Three threads braided round it:** (1) Binyamin's pinhole trail through his bullet-holed Tanach; (2) 1948 and 1967: what Zeidy and Binyamin did as boys and young men (bible mystery 4, the middle part: the cane is named in Ch 14 and kept for Book 5's last chapters only as a hint: "the cane has a story too, Kivi, and it is not for this week"); (3) **the man inside**: somebody gives the Gray Coat things only Binyamin knows.
+- **False leads:** (a) Tzuriel: Noam suspects him (he hides, he knows too much, he vanishes in Ch 9); cleared in Ch 12. (b) Nissim the falafel man: his call "הֵם בָּאִים" (Ch 19) looks like a warning to the Gray Coat; it was a warning to the Keepers (Ch 36). (c) The bench stone: everybody, the Gray Coat too, thinks Key 5 is in the bench; it is in the head of the corner (Ch 26).
+- **The turn in the middle (Ch 20, then Ch 23):** the 1967 bundle held only a stone. Binyamin never carried the Key on the map's path. The hunt stops being "follow the clues" and becomes "think like Binyamin".
+- **The man inside:** the hospital orderly with the limp (Ch 1 pushes a cart past bed seven, Ch 16 again, Ch 34 is the limping man in a tallis behind them, Ch 36 he takes the Key). The courtyard photo (Ch 17) comes from the 1967 "journalist's" film: the Collector's people have kept his pictures for fifty-nine years (a seed for Book 6: the journalist worked for a rich man's family; never named here).
+- **The re-read twist:** Binyamin's five taps in Ch 1 meant two things: the 5th Key, **and a lock of five letters** (שֹׁמְרִים, Ch 28). The copper falafel pot rings the Tanach's note (Ch 19), so Nissim was a Keeper from the first time we met him. The limping orderly is in Ch 1.
+- **Torah heart:** Rashi on Bereishis 49:9, first a cub, then a lion: courage grows one honest step at a time. With it: **emes** (no fake Tanach, no trick, even against the Gray Coat: Ch 12, 21), **pikuach nefesh** (a boy's life before any sefer or Key, and police at once, Ch 9, 11, 29; "It is a Key, not a life", Ch 37), and **kibbud zekeinim** (Zeidy, Binyamin, Reb Shmuel Baruch, Nissim).
+- **1967 through frum eyes (HoS decision 1):** the flashbacks tell nissim, tefillah and mesiras nefesh, and the pain that the place of the Beis HaMikdash is still in ruins (Binyamin tears kriah at the Kosel, Ch 15). Soldiers are Jews who protect Jews. No flags, no anthem, no songs of the state, no generals' slogans quoted; no real person is quoted or given words. The word מְדִינָה (level 5) is taught as Megillas Esther's "province" (מְדִינָה וּמְדִינָה), never as a value.
+- **Safety and halacha:** every danger to a life gets a call for help at once (police, hospital security, Dod Eitan), on Shabbos and Yom Tov too. The boys never go into danger without a grown-up who knows: Dod Eitan is with them at the Lions' Gate (Ch 7), the hill (Ch 9), the trade (Ch 12), the square and the cistern (Ch 21-22), the building site (Ch 24-26) and the roof (Ch 27-29). Kivi's climbs are roped by Dod Eitan (Ch 26-27). Shimmy and Noam break a rule twice (Ch 19 mouth, Ch 21 Noam goes down alone); each costs them, they own it and make it right.
+
+### Every chapter (turn / new question / Keeper world / clue the reader can catch)
+| Ch | Turn | New question | Keeper world | Reader clue (paid off) |
+| --- | --- | --- | --- | --- |
+| 1 | Binyamin cannot speak, but he can tap | What do five taps mean? | The Keeper knock on a palm | The limping orderly with the cart (36) |
+| 2 | The Gray Coat is not after Binyamin but the Tanach | How does the voice know Kivi's name? | Keeper Tanach with a brass plate in the spine | The thin ring of the spine (28) |
+| 3 | The light shows letters, not a gate | Who cut Bereishis 49 out? | Writing with holes, not ink | One page has a pinhole under a word in the margin, not a letter (7: the number) |
+| 4 | The thief in the closet is a boy, and he is Binyamin's | Why "the boy with the red scarf"? | The ש tile on a pivot door | Tzuriel's canvas bag never leaves him (12: Noam's suspicion) |
+| 5 | The order changes: south becomes Yerushalayim | Who is the "journalist"? | Reb Shmuel Baruch, Keeper of Yerushalayim | The journalist's ring of keys clicking (20) |
+| 6 | The fearless one (Noam) freezes on one roof; Kivi goes first | Who told the Gray Coat where they live? | Keeper ש marks on roof doors | A water tank with a ש (21: the square below) |
+| 7 | The lions are not lions | Who is "the boy who reads"? | Binyamin's cub sign | The cub is at a sitting man's hand height (23, 27) |
+| 8 | The Gray Coat has the paper, but Kivi has the words | Why that pasuk? | Micrography | Kivi reads letters as numbers (13) |
+| 9 | The blank stone is not blank | Where is Tzuriel? | Letters cut for water | Tzuriel's water bottle |
+| 10 | The bullet hit the Tanach, not Binyamin | Who took the bundle? | "שְׁמֹר אֶת הַמַּפְתֵּחַ" | The medic's kind face (15) |
+| 11 | Zeidy, the gentle one, is the hardest: "A Keeper does not leave a boy" | Will they give up the Tanach? | Keepers' law: life before treasure | Tap, tap on the call (Book 6) |
+| 12 | They trade honestly, and it works better than a trick | Who is the man inside? | Copying a Keeper page with light | Tzuriel's whisper; Noam says sorry |
+| 13 | The shields are not on the tower; they are a count | What is on page and line? | A paratrooper's tag in a Keeper crack | The tag's number has one digit scratched twice (16) |
+| 14 | Gentle Zeidy carries a 1948 secret | Where is Binyamin? | Glow paint on Key letters | Peppermint and old leather (Book 6) |
+| 15 | Joy and kriah together at the Kosel | What does the journalist want with Binyamin? | Key 5 was in Yonatan's pocket | The Kosel alley width |
+| 16 | Binyamin's open hand holds nothing: the hand is the clue | Who is the fake doctor? | Blinking the alef-beis | The orderly again (36) |
+| 17 | The doctor is the Gray Coat | How does he have a pre-1948 photo? | The roof slit's shadow line | The dark line (30) |
+| 18 | The map's streets are pesukim | Which X is real? | Micrography map | New pencil on old paper |
+| 19 | Shimmy's chatter seems to ruin everything | Whom did Nissim call? | The copper pot's note | Same note as the spine (36) |
+| 20 | Binyamin let the thief win | Then where was the Key? | "Hide it where people sit every day" | Binyamin's smile |
+| 21 | Shimmy owns his mistake; no trick | Where did Noam go? | The two hollows in the bench | |
+| 22 | Under the square is a cistern, and beyond it the Kosel | Who shut the cover? | Old water channels | The giant stone |
+| 23 | Shabbos stops the hunt, and the stone is taken | Who took it? | The rejected stone | Tire marks |
+| 24 | The truck is "from the city", and it is not | What does the Gray Coat think is inside? | Old tombs cut from rock | |
+| 25 | The old man knew the journalist would come back | "Where people sit every day": which people? | Shavuos 1967 walk | (code) the riddle |
+| 26 | The stone is solid; Kivi sees the corner from above | Which corner? | לְרֹאשׁ פִּנָּה | The house's top corner, seen from the scaffold |
+| 27 | The cub again: first a cub, now the lion climbs | What opens five wheels? | Corner stone on a pivot; the east slit | Five taps (28) |
+| 28 | The lock word is the Keepers' own name | What is the plate with holes? | The motto Yeshayahu 62:6 | Twin of the spine plate |
+| 29 | The cane again, as in Book 1 | Why does the Gray Coat smile? | A Keeper's cane | "You will bring it to me yourself" (36) |
+| 30 | The helpful donor says מַפְתֵּחַ | What did the light write? | Sun-slit letters | Thorne's word (Book 6) |
+| 31 | The Keeper of Yerushalayim died long ago | Who comes to the seventh row? | Keepers' law for a found Key | |
+| 32 | Binyamin's first word: סַל | Who is נִסִּים in the photo? | Green branches for Shavuos | The photo |
+| 33 | The old man names a man we have met | Who? | The oath of the seventh row | |
+| 34 | The scarred hand learns Torah behind them | Who else is watching? | Swifts in the Kosel | The limping man in the tallis |
+| 35 | Kivi loses the grown-ups | Whose hand? | Walking to the Kosel at dawn | (code) a Keeper knock on the shoulder |
+| 36 | The falafel man is the Keeper | Who took the Key? | Sunrise, the seventh row | The limp |
+| 37 | Letting it go is the brave thing | What is on the stub? | Yom Tov's quiet | (code) Rashi letters on the stub |
+| 38 | "Not you, Binyamin. A boy." | Which king chose? | Mountain Jews | |
+| 39 | The Key is gone, but not its words | What do six taps mean? | The plate rings the Key's note | |
+| 40 | Kivi answers the Collector with a pasuk | What is in the north? | The light-words in his memory | The gold ו |
+
+**Codes (at least every 3 chapters):** 1, 3, 7, 8, 9, 12, 13, 16, 18, 19, 22, 25, 28, 31, 34, 37, 39.
+
+### Changes to chapter entries (these win over the entries below)
+- **Ch 2:** Zeidy presses the call button and shouts for security before he blocks the door; Kivi runs for help, not only away.
+- **Ch 4:** Dod Eitan drops the boys at the door and is parking; when they see the smashed door they phone him and the police at once.
+- **Ch 6:** they flee across the roofs while the police are on the way; Tzuriel phones as he runs.
+- **Ch 7:** Dod Eitan brings them to the gate and waits at the entrance; the Gray Coat takes the paper from Shimmy's hand in a crowd of tourists. Nobody chases him (Dod Eitan's rule).
+- **Ch 9:** 28 Iyar. No flags, no singing crowd: the hill is full of visitors and school groups; Binyamin comes every year to say Tehillim for Yonatan. Dod Eitan is with them. When Tzuriel is gone they call the police at once. Its title becomes "28 Iyar".
+- **Ch 11:** the police are already looking for Tzuriel. The Collector says "come alone"; the grown-ups decide: Kivi carries the Tanach, Dod Eitan walks behind him, and the police know.
+- **Ch 12:** **no fake Tanach** (it would be a lie, and Kivi does not lie, even to the Gray Coat: Book 1 Ch 28). Zeidy rules: a boy's life is worth more than any sefer. Shimmy photographs every pricked page against the lamp first, all night. The trade is honest; Tzuriel walks free; the Gray Coat now has the Tanach too, so it becomes a race. Code: the reader finds, in Shimmy's photos, the page the Gray Coat will go to first.
+- **Ch 15:** no general's radio words are quoted. Binyamin reaches the Kosel, cries, and tears his shirt (kriah), as a Jew does who sees the place of the Beis HaMikdash in ruins; joy at the nes and pain at the churban together. A shofar is blown (fact; nobody is named or quoted).
+- **Ch 21:** **no trap, no false hint.** Shimmy confesses; Dod Eitan says: "We tell the truth and we go carefully." Dod Eitan is with them.
+- **Ch 22:** Kivi does not go down alone: he calls Dod Eitan, who goes down the rope first. The cover slides shut on the three of them; Tzuriel, above, phones Zeidy and the police; Dod Eitan leads them out through the channel.
+- **Ch 26:** Kivi does not climb the crane. The police stop the crane; the Gray Coat splits the stone himself before he runs. Kivi's second climb is the building-site stair tower, with Dod Eitan one step behind him.
+- **Ch 27:** the corner stone is reached on a ladder, Kivi in a climbing harness roped to Dod Eitan, because the old ledge will hold a boy and not a man. Zeidy knows.
+- **Ch 29:** the police are called the moment the Gray Coat's men come into the courtyard.
+- **Ch 32:** no bikkurim party (HoS decision 1): the shuls fill with green branches for Shavuos, as the minhag is; Binyamin's old basket comes out for the Yom Tov fruit.
+- **Ch 35:** rav_check: carrying the Key on Yom Tov inside the eruv.
 
 ## The clue trail (all pesukim and Rashi quoted exactly, never changed; no pasuk with the Divine Name is quoted past the Name)
 
@@ -109,14 +185,14 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 
 **8. Thank You, Children**
 - What happens: The Gray Coat takes the paper and walks away. He does not know Kivi read it first and remembers it: a pasuk reference, שְׁמוּאֵל ב, א, כג. Tzuriel goes pale.
-- Cliffhanger: Tzuriel: "That is the pasuk סָבָא says every year on the hill where his friend Yonatan fell." Givat HaTachmoshet. Tomorrow is Yom Yerushalayim, and the hill will be full of people.
+- Cliffhanger: Tzuriel: "That is the pasuk סָבָא says every year on the hill where his friend Yonatan fell." Givat HaTachmoshet. Tomorrow is 28 Iyar, the day סָבָא goes there every year, and the hill will be full of people.
 - Wonder: The paper from the bullet case is covered in a drawing of the city wall. Under the magnifier the lines of the wall are made of tiny letters: micrography, a real Jewish art. Kivi read the pasuk reference hidden in the gate before the Gray Coat took it.
 - New words: הֶאֱמִין, חֵן, הוֹדָה, שָׁוְא
 - Review words: גִּבּוֹר, עֹז, שָׁכַן, קֵץ, מְדִינָה, בָּחוּר, גְּבוּרָה, מִשְׁמֶרֶת, מִשְׁכָּב, צֵל, הִתְפַּלֵּל, חַלָּשׁ
 - Code: a pasuk reference, written in letters as numbers (א=1, כג=23). The reader decodes it.
 
-**9. Yom Yerushalayim**
-- What happens: 28 Iyar. Flags, songs, a crowd of thousands. At Givat HaTachmoshet the boys find Shmuel II 1:23 in the Tanach: "מִנְּשָׁרִים קַלּוּ מֵאֲרָיוֹת גָּבֵרוּ". The pinholes there spell מִגְדָּל. In the old trench where Yonatan fell, a stone Binyamin leaves every year hides a second note.
+**9. 28 Iyar**
+- What happens: 28 Iyar, the day in 1967 when Jews came back to the Old City; Binyamin comes to this hill every year to say Tehillim for Yonatan. The hill is full of visitors and school groups; Dod Eitan is with the boys. At Givat HaTachmoshet the boys find Shmuel II 1:23 in the Tanach: "מִנְּשָׁרִים קַלּוּ מֵאֲרָיוֹת גָּבֵרוּ". The pinholes there spell מִגְדָּל. In the old trench where Yonatan fell, a stone Binyamin leaves every year hides a second note.
 - Cliffhanger: Two men from the crowd close in. When the boys look back, Tzuriel is gone.
 - Wonder: The stone in the trench is blank, until Tzuriel pours water from his bottle on it: letters cut too lightly to see fill with water and turn dark (explained in the same scene: water in a groove reflects light differently).
 - New words: שִׂמְחָה, שָׂמַח, הָמוֹן, שִׁיר
@@ -143,12 +219,12 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **12. The Second Tanach**
-- What happens: Shimmy, who can fix anything, makes a copy: the same old army Tanach bought in a shop in the shuk, aged with tea. Kivi pricks false pinholes into it, letter by letter, to send the Gray Coat the wrong way. The trade at night at the Tower of David: Tzuriel walks free.
+- What happens: Shimmy offers to fake a Tanach; Kivi says no: "We do not lie, not even to him." Zeidy: a boy's life is worth more than any sefer. All night Shimmy photographs every pricked page against the lamp. The trade at night at the Tower of David, with Dod Eitan behind Kivi and the police in the crowd: Tzuriel walks free, and the Gray Coat gets the real Tanach.
 - Cliffhanger: Tzuriel whispers as he passes: "He has a man inside the hospital."
 - Wonder: Real: at night, the Tower of David's ancient walls become a screen for a giant light show; 2,000-year-old stones turn into rivers and flames. The trade happens in its shifting light.
 - New words: עֵצָה, יָעַץ, מַחֲשָׁבָה, הָפַךְ
 - Review words: רָצוֹן, חָפֵץ, שִׁלֵּם, מַשָּׂא, שִׂמְחָה, שָׂמַח, הָמוֹן, שִׁיר, מְדִינָה, בָּחוּר, גְּבוּרָה, מִשְׁמֶרֶת
-- Code: the false pinholes spell a wrong word; the reader spots the trick.
+- Code: in Shimmy's photos, the reader finds the next pricked word before the Gray Coat can.
 
 **13. A Thousand Shields**
 - What happens: Inside the Tower of David at night (with Dod Eitan): Shir HaShirim 4:4, "כְּמִגְדַּל דָּוִיד ... אֶלֶף הַמָּגֵן תָּלוּי עָלָיו". Binyamin's second note says to count the shields. In the citadel's old stone, the boys find a paratrooper's metal tag left in 1967 with a line of numbers.
@@ -167,7 +243,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **15. Flashback: The Gate**
-- What happens: June 7, 1967. Augusta Victoria in the morning, then the paratroopers break into the Old City through the Lions' Gate, about 10 a.m. On the radio: "הַר הַבַּיִת בְּיָדֵינוּ". Binyamin runs down to the Kosel. Hard soldiers cry. A shofar. Binyamin finds the Key after all: Yonatan had it; it was in the dead boy's pocket, given to Binyamin by a medic.
+- What happens: June 7, 1967. Augusta Victoria in the morning, then the paratroopers break into the Old City through the Lions' Gate, about 10 a.m. Binyamin runs down to the Kosel. Hard soldiers cry. A shofar. Binyamin tears his shirt, as a Jew does who sees the place of the Beis HaMikdash in ruins. Binyamin finds the Key after all: Yonatan had it; it was in the dead boy's pocket, given to Binyamin by a medic.
 - Cliffhanger: In an alley above the Kosel, the "journalist" from the bus steps out in front of him.
 - Wonder: Real: in 1967 the Kosel stood in a narrow alley, about three and a half meters wide, between houses. The paratroopers came round a corner and saw the giant stones right in front of them.
 - New words: מַעֲלָה, נָגִיד, גָּאַל, יְשׁוּעָה
@@ -218,7 +294,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 ### Part 3: The Stone the Builders Rejected (21-30)
 
 **21. The Square of Old Men**
-- What happens: Present, night. The little square. Shimmy confesses what he said to the falafel man. Kivi turns it into a trap of their own: Shimmy "lets slip" a false place. The boys find the old men's bench.
+- What happens: Present, night. The little square. Shimmy confesses what he said to the falafel man. Dod Eitan: "We tell the truth, and we go carefully." With him, the boys find the old men's bench.
 - Cliffhanger: Noam, too impatient to wait, has gone alone down a stair under the square, and does not answer.
 - Wonder: The old men's bench is a single stone worn smooth, with two hollows where one man sat every day for fifty years.
 - New words: סִיר, אֹכֶל, שָׂבַע, מֶלַח
@@ -226,7 +302,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **22. The Cistern**
-- What happens: Kivi climbs down after him into an old water cistern under the courtyard. Noam is in the water, his ankle twisted. On the cistern wall, carved by Binyamin in 1967: Tehillim 118:22, "אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה".
+- What happens: Kivi calls Dod Eitan, who goes down the rope first, Kivi after him, into an old water cistern under the courtyard. Noam is in the water, his ankle twisted. On the cistern wall, carved by Binyamin in 1967: Tehillim 118:22, "אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָּה".
 - Cliffhanger: A light above. The cover of the cistern slides shut.
 - Wonder: Through a channel from the cistern the boys come out in the tunnels along the Kosel and stand beside the biggest stone in the wall: about 13.6 meters long, weighing hundreds of tons (real; Dod Eitan tells how it was set without machines).
 - New words: כַּד, בְּרִיחַ, פֶּשַׁע, חָמָס
@@ -258,15 +334,15 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **26. The Crane**
-- What happens: Present. Noam cannot climb on his twisted ankle, so Kivi, who hates heights, climbs the crane alone. They stop the crane. The Gray Coat splits the stone on the ground with a hammer: it is solid. Nothing inside. He is furious.
-- Cliffhanger: Kivi, hanging high on the crane, understands: לְרֹאשׁ פִּנָּה. Not the bench. The head of the corner: the top corner stone of Binyamin's house.
+- What happens: Present. The police stop the crane. Noam cannot climb on his twisted ankle, so Kivi, who hates heights, climbs the site's stair tower with Dod Eitan one step behind him, to see where the stone is. The Gray Coat splits the stone on the ground with a hammer: it is solid. Nothing inside. He is furious.
+- Cliffhanger: Kivi, high on the stair tower, understands: לְרֹאשׁ פִּנָּה. Not the bench. The head of the corner: the top corner stone of Binyamin's house.
 - Wonder: From the top of the crane, Kivi sees the whole Old City at night, and the dark line where the wall ran before 1967.
 - New words: גָּאוֹן, חָרָה, הֶבֶל, מוּסָר
 - Review words: קָצִיר, חָלָב, בְּרָכָה, נִחַם, מָאַס, אֶדֶן, רֵאשִׁית, הֵיטִיב, צָעִיר, טַף, רִיב, רָב, רָצוֹן, חָפֵץ, שִׁלֵּם, מַשָּׂא
 - No code this chapter.
 
 **27. Rosh Pinah**
-- What happens: They race back before the Gray Coat works it out. The corner stone is at the top of the house, three floors up. Kivi climbs; first a cub, then a lion. The stone has a carved cub, like the one at the gate.
+- What happens: They race back before the Gray Coat works it out. The corner stone is at the top of the house, three floors up. Kivi climbs a ladder in a harness roped to Dod Eitan, because the old ledge holds a boy and not a man; first a cub, then a lion. The stone has a carved cub, like the one at the gate.
 - Cliffhanger: Behind the stone: an iron box with a lock of five letter-wheels.
 - Wonder: The corner stone is a Keeper door: press the carved cub and the stone swings out on a hidden pivot. In its outer face, a thin slit pointing east.
 - New words: עָשָׂר, נִגַּשׁ, דָּרַשׁ, חָכָם
@@ -282,7 +358,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - Code: the five-letter lock. The reader finds the word first.
 
 **29. Siege on the Roof**
-- What happens: The Gray Coat and two men below; the boys on the roof. Tzuriel's arm is broken in a fall. Zeidy arrives with Dod Eitan, and Kivi slips the bundle into the one place the Gray Coat never looks twice: Zeidy's hollow cane, as in Book 1. Police sirens, Dod Eitan.
+- What happens: The Gray Coat and two men below; the boys on the roof. Tzuriel's arm is broken in a fall. Dod Eitan calls the police the moment the men come in; Zeidy arrives, and Kivi slips the bundle into the one place the Gray Coat never looks twice: Zeidy's hollow cane, as in Book 1. Police sirens, Dod Eitan.
 - Cliffhanger: The Gray Coat looks straight up at Kivi and smiles: "You will bring it to me yourself."
 - Wonder: Zeidy's cane is hollow, as in Book 1.
 - New words: שַׂק, קִבֵּץ, מָשַׁל, הוֹרָה
@@ -309,9 +385,9 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - Code: the Rashi-script letter.
 
 **32. Erev Shavuos**
-- What happens: Baskets of fruit for the children's bikkurim party, Yom Tov cooking. Binyamin speaks his first word: "סַל" (basket). In the bottom of his old bikkurim basket Kivi finds a 1967 photo: young Binyamin beside a young man with a falafel pot. On the back: נִסִּים.
+- What happens: Green branches in every shul for Shavuos, Yom Tov cooking, Binyamin's old fruit basket. Binyamin speaks his first word: "סַל" (basket). In the bottom of his old bikkurim basket Kivi finds a 1967 photo: young Binyamin beside a young man with a falafel pot. On the back: נִסִּים.
 - Cliffhanger: While they were at mincha, someone came into the apartment. Nothing is missing. On Kivi's pillow: a card, "בַּבֹּקֶר".
-- Wonder: Real: on Erev Shavuos the city fills with green branches and baskets of the first fruits for children's bikkurim parties.
+- Wonder: Real: on Erev Shavuos the shuls fill with green branches, as the minhag is.
 - New words: עֵנָב, רִמּוֹן, סַל, תִּירוֹשׁ
 - Review words: מַלְכוּת, מֶרְכָּבָה, אֱנוֹשׁ, דֶּבֶר, שַׂק, קִבֵּץ, מָשַׁל, הוֹרָה, קָצִיר, חָלָב, בְּרָכָה, נִחַם, רָפָא, הֵרַע, חֶרְפָּה, בּוֹשׁ, מָהִיר, צָרָה, כִּיס, רְחוֹב
 - No code this chapter.
@@ -333,7 +409,7 @@ All 150 level-5 words, 3-4 per chapter (2-3 in the last chapters, which bring ba
 - No code this chapter.
 
 **35. The Walk**
-- What happens: Tens of thousands walking in the dark through the streets to the Kosel. Cat and mouse in the crowd. The Key is sewn into Kivi's tzitzis bag (Yerushalayim has an eruv; carrying is allowed on Yom Tov in any case).
+- What happens: Tens of thousands walking in the dark through the streets to the Kosel. Cat and mouse in the crowd. The Key is sewn into Kivi's tzitzis bag (Yerushalayim has an eruv). rav_check on that scene.
 - Cliffhanger: At Shaar Yaffo, in the crush, Kivi loses Zeidy and Dod Eitan. A hand on his shoulder.
 - Wonder: Real: before dawn on Shavuos, tens of thousands walk to the Kosel; the sound of their feet in the stone streets is like the sea.
 - New words: קָשֶׁה, עֵבֶר, לָן
