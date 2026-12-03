@@ -52,6 +52,15 @@ A builder claims the first free lane from the top, does it to the finish, then c
 - 2026-12-03, Builder-PPTD (Book 6): safety rewrite of the outline: a grown-up who knows leads every outing (Dod Eitan, then Yona's father Reb Yechezkel), no break-in at the Gatekeeper's house, the police called at each danger, and Uri (1000 years ago) refuses to tell instead of tricking the riders with a false treasure. Why: HoS rules on danger and on lying.
 - Builder-PPTD (Book 6): Ch 15 is titled הָאֲנָשִׁים בַּמִּבְצָר ("The Men in the Fortress") because חָפַר (dig) is not on the word list; in Ch 15 the group stays hidden as Dod Eitan told them and Shimmy is caught at the edge of the rocks (no spying), per the outline's safety notes.
 
+## Book 3 quality read (Builder-ROCX, 2026-12-03)
+Read Ch 1, 12, 20, 30, 38 as a boy and as a strict frum parent. Story, safety and Rashi on the eagle are strong. Fixed (lane 3 is Done; small fixes only, `check.py --book 3` clean):
+- Ch 30 line 32: 'בן' had lost its nekudos (the book check failed); now בֵּן.
+- Ch 20: at the Seder, the littlest cousin no longer has 'her mouth full of matzah' during the Four Questions (matzah comes later, after Maggid). The Exodus is told in order: plagues, going out, then the sea split.
+- Ch 30: Zeidy no longer 'took off his hat' at Gamla (not our custom); he stands still and says a few words of Tehillim. The woman of the house no longer comes out 'in her robe'.
+- Ch 38: 'Rashi says' a maidservant at the sea saw more than Yechezkel and Yeshayahu is now 'Chazal say' (Rashi says only 'the neviim'; the Mechilta names them). On Acharon shel Pesach, the Baltimore visitors daven in their own small minyan; Saba (already a weekday for him) has davened with his shul and only listens. Rav: please include this in the Ch 38 rav check.
+- Ch 1: extra blank lines removed.
+- Lane 8: if a Book 3 test asks about the Seder story order or Zeidy's hat at Gamla, please match the new lines.
+
 ## Emails to send
 (For accounts with no email tool: the email as you would send it. Anyone with an email tool sends it and deletes it here.)
 
