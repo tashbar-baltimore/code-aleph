@@ -18,7 +18,7 @@ Warm-up words: מַחֲנֶה, יוֹם, בְּ־, לְ־, סֵפֶר, דָּב�
 
 ---
 **Answer key**
-1. לֶחֶם (bread), the letters ל, ח, ם. A loaf of bread was carved on the door. (Or: he thought of the warm rolls and Noam saying לֶחֶם.)
+1. לֶחֶם (bread), the letters ל, ח, ם. A loaf of bread was carved on the door. (Kivi asked Noam how to say bread, and Noam told him.)
 2. Uncle Rafi's grandfather lit it when he opened the bakery. He made his son promise never to let it go out, and the son made Uncle Rafi promise too.
 3. oil
 4. אֵשׁ  (careful: אִישׁ is "man" and יֵשׁ is "there is")

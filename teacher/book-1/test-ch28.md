@@ -19,7 +19,7 @@ Warm-up words: יָרֵחַ, כּוֹכָב, יוֹנָה, צִפּוֹר, יִ�
 ---
 **Answer key**
 1. Money (an envelope of bills), a gold coin, and Zeidy home safe tonight. Kivi had to turn the dial and tell Grell what it said. (One thing offered and the dial is enough.)
-2. Because lying is wrong. A Keeper tells the truth, even when it is hard (Zeidy's words).
+2. Because lying is wrong. A Keeper tells the truth, even when it is hard (Zeidy's words). (Also good: Hashem hears every word, even this one.)
 3. took (or take)
 4. נָתַן  (careful: לָקַח is "take," the opposite)
 5. זָהָב

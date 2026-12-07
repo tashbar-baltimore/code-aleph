@@ -7,7 +7,7 @@ Warm-up words: חֶרֶב, מָגֵן, עֲטָרָה, מֶלֶךְ, יָרֵח�
 1. The bad men brought Zeidy sandwiches and hamburgers. Why didn't he eat them?
    ______________________________________________
 
-2. Zeidy left Kivi a note on the frosty window. How did Kivi make it show? What word was it?
+2. Zeidy left Kivi a note on the cold window. How did Kivi make it show? What word was it?
    ______________________________________________
 
 3. What does this word mean?  אָכַל = ______________
