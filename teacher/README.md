@@ -11,4 +11,6 @@ Books 2, 3, 4 and 5: all 40 chapter tests, Mission Checks 1-8, the final Mission
 Book 1 is the pilot (Mrs. Tendler's class, from 2026-12-15). All 40 chapter tests, Mission Checks 1-8 and the final Mission Check (`mission-check-final.md`, earns the Aleph rank card) are written.
 
 
-Book 6 and Book 7: tests for Ch 1-20 and Mission Checks 1-4 so far.
+Book 6: tests for Ch 1-20 and Mission Checks 1-4 so far.
+
+Book 7: all 40 chapter tests, Mission Checks 1-8, the final Mission Check (`mission-check-final.md`, earns the Zayin rank card: a full Keeper, at bar mitzvah), `RANK-CARD.md` and `WORD-CHART.md` are written.
