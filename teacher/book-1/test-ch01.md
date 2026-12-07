@@ -17,7 +17,7 @@ Name: ______________________
 ---
 **Answer key**
 1. (b) in Zeidy's shul
-2. A long white scar, shaped like lightning
+2. A white scar, jagged like lightning
 3. light
 4. שֶׁלֶג
 5. אוֹר
