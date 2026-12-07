@@ -18,7 +18,7 @@ Warm-up words: פָּתַח, פֶּתַח, ־נוּ, הִנֵּה, כֹּל, ח�
 
 ---
 **Answer key**
-1. He was too big to fit. He went the other way, walking loudly on purpose, to lead the flashlight away from the boys. (He said he would meet them at the house.)
+1. He was too big to fit. He went the other way, walking loudly on purpose, to lead the flashlight away from the boys. (He told them the police were coming.)
 2. Zeidy. He was eleven.
 3. amah (from the elbow to the tip of the finger)
 4. שֵׁנִי  (careful: שְׁנַיִם is "two", שֵׁם is "name")

@@ -19,7 +19,7 @@ Name: ______________________
 
 **Part C. The mission.** (3 points)
 
-8. Where did the boys find the eye in the stone? What did it do at noon?
+8. Where did the boys find the eye in the stone? What did it do early in the morning?
    ______________________________________________
 
 9. In the dry pit, three tunnels had numbers. Which one did Kivi take? What helped him remember?
@@ -42,6 +42,6 @@ Name: ______________________
 5. eight
 6. find
 7. middle
-8. On the old doorpost of a little grocery, under a canvas awning like a tent (once the bookbinder's shop). At noon the sun shone through the tiny hole in the eye, and a thin gold line landed on the bricked-up cellar door.
+8. On the old doorpost of a little grocery, under a canvas awning like a tent (once the bookbinder's shop). Early in the morning (at seven), the low sun shone through the tiny hole in the eye, and a thin gold line landed on the bricked-up cellar door.
 9. The middle one, חֲמִשָּׁה (five). He davened for help, calmed down, and remembered the number by the steps on the map.
 10. "There is hope! Here is the doorway!" (or "Here is the opening!")
