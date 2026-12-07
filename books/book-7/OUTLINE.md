@@ -60,7 +60,7 @@ Where this outline and the depth pass differ, the depth pass wins. Start state c
 | Ch | Turn | New question | World detail | Reader clue (paid off) |
 | --- | --- | --- | --- | --- |
 | 1 | The phone that has not rung in five years rings at 9:14, the minute of Book 1 | Why steal a boy's notebook, not the Keys? | Keeper notebook: every word a boy learns, in his own hand | The page in the sleeve is sealed upside down (Ch 17, 37) |
-| 2 | The thief is not Thorne but a man in a long gray coat | How did Grell get into the shul? | The sheimos box floor on a counterweight; Keys ring like tuning forks | The box sinks only for the weight of a sefer (Ch 31) |
+| 2 | The thief is not Thorne but a man in a long gray coat | How did Grell get into the shul? | The sheimos box floor on a counterweight; Keys ring like tuning forks | The box sinks only for the weight of tzedakah (Ch 31: the maaser weight) |
 | 3 | Zeidy's family did not begin in Europe: it began in Cairo | Who in Cairo knew they were coming? | The letter-wheel lock that opens to a word | Zeidy's grandfather's name is Yosef, like the Yosef who said "carry my bones up" (Ch 39) |
 | 4 | Ezra, a stranger, knows Kivi's name before he is told | Who is reading Kivi's notebook? | Nilometer: the old cubit marked in stone | The circled word is copied, not read: the letters are traced over (Ch 37) |
 | 5 | The old shamash's "page that must never leave" is not the whole page: it holds a Key | What did the dealer see? | The geniza: a room with no door, kept by dry air | The pen code (each letter the one before it) (Ch 6) |
@@ -89,7 +89,7 @@ Where this outline and the depth pass differ, the depth pass wins. Start state c
 | 28 | On Shabbos the hunt stops, and that is when Kivi understands | Why does Grell come alone? | The Purim of Cairo, 1524 | Zeidy's grandfather was humble: he never signed his name (Ch 38) |
 | 29 | Grell, the thief, once saved a sefer from a fire | Will Grell stand against Thorne? | Ink and page burn differently | "Tomorrow night" (Ch 31) |
 | 30 | The box is hidden in water on purpose, at low water | Who will come back for it? | Yirmiyahu's clay jar: so it lasts many days | The dealer's words (Ch 31-37) |
-| 31 | The stone sinks only for the weight of a sefer (Ch 2), and Thorne was inside all along | How did he get in? | The dams keep the water low | Thorne paid a guard (Ch 37) |
+| 31 | The stone sinks only for the weight of tzedakah (Ch 2; maaser weight in Ch 30-31; a sefer is never used as a weight), and Thorne was inside all along | How did he get in? | The dams keep the water low | Thorne paid a guard (Ch 37) |
 | 32 | Kivi holds all seven Keys and still cannot win alone | Will he open the door? | Each Key rings in its place, in the order of the tune | The last word, לַעֲשֹׂתוֹ, is not a Key (Ch 33) |
 | 33 | The door opens for the words, not for the metal | What is inside? | Salt bricks, wind shaft, mirrors | Thorne's match (Ch 34) |
 | 34 | The Gray Coat puts out the fire | Where is Thorne going? | Sand from the ceiling smothers fire | Grell's burnt hands (Ch 39) |
@@ -162,7 +162,7 @@ Flashbacks (Fustat, 1896): Chapters 5, 10, 15, 20, 25, 30, 35. A code, password,
 
 ### 2. הַמַּחְבֶּרֶת בַּמָּטוֹס / The Notebook Is Flying
 - **What happens:** Shimmy sewed a tiny tracker into the notebook's cover after Book 6. On his phone the dot races down the highway: a car to the airport. The boys and Dod Eitan's friend give chase in Abba's car; they reach the airport as the dot passes the gates. A man in a long gray coat boards a night plane to Cairo.
-- **Wonder:** Zeidy's hiding place for the Keys: the bottom of the shul's old sheimos box is a floor on a counterweight that sinks only under the weight of a sefer. Each Key, tapped on the table, rings its own clear note (Keeper metalwork, like a tuning fork; explained here).
+- **Wonder:** Zeidy's hiding place for the Keys: the bottom of the shul's old sheimos box is a floor on a counterweight that sinks only under the weight of tzedakah (a sefer is never used as a weight or put on the floor). Each Key, tapped on the table, rings its own clear note (Keeper metalwork, like a tuning fork; explained here).
 - **Cliffhanger:** The dot rises into the sky, and Zeidy, white as paper, says: "Cairo. Then it is time you knew where our family began."
 - **New words:** מָטוֹס (airplane), מְכוֹנִית (car)
 - **Review words:** טֶלֶפוֹן, שָׁעוֹן, תִּיק | from Books 1-6: מִכְתָּב, רָדַף, נָס, מַפָּה, פַּנָּס
