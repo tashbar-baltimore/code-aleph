@@ -4,7 +4,7 @@
 
 ## The series at a glance
 
-**Code Aleph** is one saga in 7 books. Kivi Stern is 8 in Book 1 (Grade 2) and 14 in Book 7 (Grade 8), so a boy grows up with him. A secret band of Jews called **the Keepers** has guarded the treasures of our people for hundreds of years. They talk and write in Lashon HaKodesh, and the man called **the Collector** wants every treasure they guard. Seven hidden **Keys** lead to the greatest treasure of all, and Kivi must find them before the Collector does.
+**Code Aleph** is one saga in 7 books. Kivi Stern is 8 in Book 1 (Grade 2) and 13, bar mitzvah, in Book 7 (Grade 8), so a boy grows up with him. A secret band of Jews called **the Keepers** has guarded the treasures of our people for hundreds of years. They talk and write in Lashon HaKodesh, and the man called **the Collector** wants every treasure they guard. Seven hidden **Keys** lead to the greatest treasure of all, and Kivi must find them before the Collector does.
 
 **Why the Hebrew is in the story, not on top of it.** Every Keeper message is written in Lashon HaKodesh. To read the next clue, Kivi has to know the words, and so does the boy reading. The more he learns, the more of the story he can read; by Book 7, the story is the code.
 
