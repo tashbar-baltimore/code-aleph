@@ -18,7 +18,7 @@ Warm-up words: מִשְׁפָּט, לֵבָב, שָׂפָה, חָנָה, רָכ�
 
 ---
 **Answer key**
-1. His carved cane, with an eagle, a horse, a camel, a donkey, and a lion for the head. He made him promise never to lose it.
+1. His carved cane, with an eagle, a horse, a camel, a donkey, and a lion for the head. He made him promise never to lose it. (He also made him promise: "Whatever you forget, remember the word.")
 2. A word lock: four small rings with all the letters on them. It opens when the right four letters, the Keepers' password, are on top. (A Keeper opens it in four clicks.)
 3. ram
 4. מִטָּה  (careful: מַטֶּה is "staff", מֵת is "die")

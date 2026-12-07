@@ -18,7 +18,7 @@ Warm-up words: חָנָה, רָכַב, בְּהֵמָה, שָׂעִיר, שֵׁ�
 
 ---
 **Answer key**
-1. A girl standing in the back door of a bakery with a tray. She pointed with her chin and said "Down."
+1. A girl standing in the back door of a bakery with a tray. She pointed with her chin and said "Down." (Then she picked up her phone, and later the police came.)
 2. Nothing. The seam was empty: no Key with an א. (Benny asked, "Where is it?" and Kivi did not know.)
 3. girl
 4. גָּדַל  (careful: גָּדוֹל is "big", גָּמָל is "camel")

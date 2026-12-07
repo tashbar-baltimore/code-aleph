@@ -19,7 +19,7 @@ Warm-up words: עָשָׂה, מַעֲשֶׂה, בְּסֵדֶר, הַרְבֵּ�
 ---
 **Answer key**
 1. He stayed calm. He did not jump or turn around. He slowly turned a page of his Tehillim, as if the hand were only a fly.
-2. Benny, the friendly tour guide. Key 1 was sewn into the seam of that scarf (Kivi thought). (Benny ran up the steps into the Jewish Quarter.)
+2. Benny, the friendly tour guide. Key 1 was sewn into the seam of that scarf (Kivi thought). (Benny's white sneakers were gray with tunnel mud; he ran up the steps into the Jewish Quarter.)
 3. goat (a male goat)
 4. רָכַב  (careful: רֶכֶב is "chariots", רֶגֶל is "foot")
 5. סוּס  (careful: סוֹד is "secret", כּוֹס is "cup")
