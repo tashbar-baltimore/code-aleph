@@ -36,7 +36,10 @@ def main():
             back = []
             for gap in check.COMEBACKS:
                 n = c.chapter + gap
-                back.append(str(n) if n <= check.CHAPTERS_PER_BOOK else f"Book {book + 1} Ch {n - check.CHAPTERS_PER_BOOK}")
+                if n <= check.CHAPTERS_PER_BOOK:
+                    back.append(str(n))
+                elif book < 7:
+                    back.append(f"Book {book + 1} Ch {n - check.CHAPTERS_PER_BOOK}")
             lines.append(f"| {c.chapter} | {w} | {meaning} | {', '.join(back)} |")
             total += 1
     lines += ["", f"{total} words in {len(chapters)} chapters so far."]
