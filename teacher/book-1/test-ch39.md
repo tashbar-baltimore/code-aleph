@@ -18,7 +18,7 @@ Warm-up words: שָׁמַיִם, נָהָר, דָּם, גַּן, נֶשֶׁר, �
 
 ---
 **Answer key**
-1. He set them outside on the step, in the snow, and closed the door. He said, "I do not like roses. They have thorns."
+1. He set them outside on the step, in the snow, and closed the door. He said, "I do not like flowers from strangers."
 2. A small brass magnifying glass (a jeweler's glass), a glass pen, and a little brass bell. (His Keeper tools from 1948. Two of the three is enough.)
 3. prophet
 4. מִזְבֵּחַ  (careful: מִדְבָּר is "desert," מַפְתֵּחַ is "key")

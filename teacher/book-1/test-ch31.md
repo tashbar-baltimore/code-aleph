@@ -19,7 +19,7 @@ Warm-up words: יָשַׁב, אָכַל, כּוֹס, בָּא, נָתַן, לָ�
 ---
 **Answer key**
 1. A tiny rolled-up note. It said: the night of the big snow, the shul, bring the child (Kivi). (Any part of the message is enough.)
-2. A tiny tracker with a blinking light. Mr. Pike, the guard at the museum (he straightened Kivi's scarf when he gave out candy).
+2. A tiny tracker with a blinking light. Mr. Pike, the guard at the museum (he patted Kivi's shoulder and tugged his scarf when he gave out candy on the class trip).
 3. wolf
 4. נָחָשׁ  (careful: נַחַל is "stream," and נָתַן is "gave")
 5. כֶּלֶב

@@ -4,7 +4,7 @@ Name: ______________________
 
 Warm-up words: נָבִיא, מִזְבֵּחַ, צֹאן, בָּקָר, חוֹמָה, כְּלִי, אֹהֶל, מָלַךְ, כֹּהֵן, תּוֹרָה, אָרוֹן, עֵץ, יִשְׂרָאֵל, בְּאֵר, מָטָר, עָנָן, עַיִן, יָד, אֹזֶן, לֵב
 
-1. What did Zeidy sew inside Kivi's red scarf? Why did he hide them there?
+1. Where did Zeidy hide the half map and the gold key? Why not in Kivi's red scarf?
    ______________________________________________
 
 2. What did Kivi find under his pillow? What did Zeidy say when he saw it?
@@ -18,8 +18,8 @@ Warm-up words: נָבִיא, מִזְבֵּחַ, צֹאן, בָּקָר, חוֹ�
 
 ---
 **Answer key**
-1. The half map and the gold key. "Nobody looks twice at a boy's scarf." (Reb Shmuel taught him that.)
-2. A black card with a gold ב that glowed green in the dark. Zeidy said, "That card is not from the Keepers."
+1. Behind the secret back of his closet (with the little brown scrap). Grell saw the scarf, so "the scarf will carry nothing." Kivi carries only a paper copy of the half map in his notebook. (Where or why is enough.)
+2. A black card with a gold ב that glowed green in the dark. Zeidy said, "This glow is Keeper paint. Someone who knows our work made this card. And he was inside this house." (Any part is enough.)
 3. mother
 4. פְּרִי  (careful: פֶּה is "mouth," פָּנִים is "face")
 5. בָּשָׂר  (careful: בָּקָר is "cattle," the live animals)
