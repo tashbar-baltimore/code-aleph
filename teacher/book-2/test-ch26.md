@@ -19,7 +19,7 @@ Warm-up words: קֹדֶשׁ, עֹלָה, זֶבַח, לִפְנֵי, מוֹפֵ�
 ---
 **Answer key**
 1. אוֹר and בַּחֹשֶׁךְ: "Light. In the darkness." (An army password. Then Avner opened the door.)
-2. The lock was open and the gate stood open a little. (Avner locked it himself on Friday, so somebody had already been there tonight.)
+2. The lock was open and the gate stood open a little. (Avner locked it himself on Friday, and a long shoe print was in the mud, so somebody had already been there tonight.)
 3. border
 4. דָּרַךְ  (careful: דֶּרֶךְ is "road, way", דָּבָר is "word, thing")
 5. יָד  (careful: יוֹם is "day", יָם is "sea")

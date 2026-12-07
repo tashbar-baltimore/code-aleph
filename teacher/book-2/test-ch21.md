@@ -4,7 +4,7 @@ Name: ______________________
 
 Warm-up words: מָלֵא, שָׂם, אֲשֶׁר, נֶפֶשׁ, עֵת, ־ְךָ, חַיִל, נִלְחַם, גַּם, רַחֲמִים, תִּקְוָה, אַתָּה, כֵּן, אַיִן
 
-1. Somebody was breathing in the dark, next to Mordechai in the pit. Who was it?
+1. Deep under the stones, someone called Mordechai's name in the dark. Who was it?
    ______________________________________________
 
 2. Mordechai put the real key in a copper box. Where did he hide the box?
@@ -19,7 +19,7 @@ Warm-up words: מָלֵא, שָׂם, אֲשֶׁר, נֶפֶשׁ, עֵת, ־ְך�
 ---
 **Answer key**
 1. Yosef Chai, his friend. (He followed Mordechai after the big blast, to find him.)
-2. In a gap in the rock, under a ledge, deep under the water of the spring under the Hurva. (He made a counting song to remember the way.)
+2. In a gap in the rock, under a ledge, deep under the water of the spring under the Hurva. (They went with no light, and he made a counting song to remember the way.)
 3. sister
 4. בַּת  (careful: בַּיִת is "house", בֵּן is "son")
 5. יֶלֶד  (careful: יָם is "sea", יוֹם is "day")

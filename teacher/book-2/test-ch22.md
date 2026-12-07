@@ -4,7 +4,7 @@ Name: ______________________
 
 Warm-up words: אִשָּׁה, בַּת, אָחוֹת, קָרָא, אֶלֶף, תִּשְׁעָה, עֲשָׂרָה, קְצָת, בּוֹר, מִן, עַד, כַּף, מַהֵר, נָפַל, עָלָה, יָרַד
 
-1. Ari was scared to read from the Torah. What did Shimmy tell him to imagine?
+1. Ari was scared to read from the Torah. What did Shimmy tell him to picture?
    ______________________________________________
 
 2. What was on Benny's white sneakers? Where did it come from?
@@ -19,7 +19,7 @@ Warm-up words: אִשָּׁה, בַּת, אָחוֹת, קָרָא, אֶלֶף, �
 ---
 **Answer key**
 1. Everybody in the shul in pajamas. (It made Ari smile a little.)
-2. Soft white dust. It came from the giant cave (an old quarry) under the Old City. (Yair rubbed some off with his fingers.)
+2. Soft white dust. It came from the giant cave (an old quarry) under the Old City. (Yair dropped his siddur by Benny's feet and rubbed some off with his fingers.)
 3. stand
 4. הֵם  (careful: הוּא is "he", הַר is "mountain")
 5. אִישׁ  (careful: אֵשׁ is "fire", אִשָּׁה is "woman")

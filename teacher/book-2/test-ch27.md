@@ -14,7 +14,7 @@ Warm-up words: עָבַר, גְּבוּל, נָטָה, דָּרַךְ, מַלְ�
 
 4. Circle the Hebrew word for **nose**:    אַף    ·    אַל    ·    אָב
 
-5. Picture: *an old man holding his hat to his chest, drawing a long line across a dusty floor with the tip of his cane.* Circle the word for the cane (stick):    מַקֵּל    ·    מָקוֹם    ·    מֶלֶךְ
+5. Picture: *an old man in a black hat, drawing a long line across a dusty floor with the tip of his cane.* Circle the word for the cane (stick):    מַקֵּל    ·    מָקוֹם    ·    מֶלֶךְ
 
 ---
 **Answer key**

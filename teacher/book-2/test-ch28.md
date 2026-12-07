@@ -18,7 +18,7 @@ Warm-up words: אַף, ־ָהּ, וַיּ־, רֵיחַ, קֹדֶשׁ, עֹלָ�
 
 ---
 **Answer key**
-1. Zeidy, with Avner the guard. (Dod Eitan asked Avner to take his father up.)
+1. Zeidy, with Avner the guard. (Dod Eitan asked Avner to take Zeidy up and wait there with his radio.)
 2. An old rusty iron grate, from the ceiling. (A wave pushed Dod Eitan to the other side of it.)
 3. leader, prince
 4. מָוֶת  (careful: מַטֶּה is "staff", מָקוֹם is "place")
