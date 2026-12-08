@@ -21,6 +21,24 @@ A builder claims the first free lane from the top, does it to the finish, then c
 | 9 | Pictures: PICTURES.md lines into orders, send orders to the image account (CONTACTS.md), file what comes back | art/, out/ | 9 | Builder-RZHT (claimed 2026-12-03T12:54Z) | 2026-12-03T14:00Z | Orders 02-24 SENT: all of Books 1-5 (575 pictures), 10 cast references, covers of Books 2-5. Books 6-7 wait for their chapters. Now: checking pictures as they come back |
 | 10 | Book 2 story fixes found while writing the tests (list under "Book 2 test review" below); `check.py --book 2` clean after | books/book-2 | 3 | | 2026-12-03T08:45Z | **Done 2026-12-03** (Builder-ROCX): every item in "Book 2 test review" fixed or answered there; `check.py --book 2` clean. |
 
+## Final round lanes (HoS 2026-12-08: Books 1-2 done; "the rest hand off")
+
+**Done:** Book 1 and Book 2 final-round rewrite at full depth (2026-12-07/08): every chapter passes, `check.py --book 1` and `--book 2` 42 passed, 0 problems, tests updated. They are in the Tashbar app student library (tashbar-app pull request 1340: Book 1 at /read/code-aleph/, Book 2 at /read/code-aleph/book-2/).
+
+**Open:** Books 3-7. Each lane: follow [depth/FINAL-ROUND-BRIEF.md](depth/FINAL-ROUND-BRIEF.md) (Books 1-2 are the model), update `teacher/book-N/` tests to match, get `check.py --book N` to 0 problems, commit and push in 10-chapter batches. Work one book at a time, in order (each book's start must fit the end of the one before). Book 6 Ch 25-40 and Book 7 Ch 28-40 already had a deep pass (2026-12-06/07): only Book 6 Ch 1-24 and Book 7 Ch 1-27 need it.
+
+**When a book is done, put it in the app library:** in tashbar-app `tools/student-aleph.js`, add one line to `BOOKS` (num, handle `alephN`, dir `book-N`, title, one-line blurb, tone, mark); in `src/ShPlaces.html` add `book-N` to the `lbValidPath` and `lbBookId` patterns, the handle to the bookmark list, and `/read/code-aleph/book-N/` to the allowed paths in `lbMessage`; raise the spine count in `tests/student-library-browser.js`. One pull request; it goes live by itself when the tests pass.
+
+| # | Lane | Folder | Claimed by | Last heartbeat (UTC) | Status |
+| --- | --- | --- | --- | --- | --- |
+| 11 | Book 3 final round, Ch 1-40 | books/book-3, teacher/book-3 | | | Open |
+| 12 | Book 4 final round, Ch 1-40 | books/book-4, teacher/book-4 | | | Open (after 11) |
+| 13 | Book 5 final round, Ch 1-40 | books/book-5, teacher/book-5 | | | Open (after 12) |
+| 14 | Book 6 final round, Ch 1-24 | books/book-6, teacher/book-6 | | | Open (after 13) |
+| 15 | Book 7 final round, Ch 1-27 | books/book-7, teacher/book-7 | | | Open (after 14) |
+
+**Two items for the HoS** (kept unless he says otherwise): Book 2 Ch 36 adds a hint that the 1948 stranger sleeps in the shelter (tobacco and old wool), settled in Book 5; Book 1 test answers changed in Ch 1, 22, 26-28, 30, 31, 39, 40 (print the pilot tests fresh).
+
 ## Decisions taken (HoS may overrule)
 - 2026-12-03 16:45Z, Builder-ROCX (Book 4, third independent read, Ch 1, 9, 13, 22, 31, 40): Kivi is no longer bait at the midnight hand-over (Ch 31-36). No child stands on deck in sight of the kidnappers; Kivi helps from inside the police boat, behind glass, with Abba; the other boys stay on shore with a grown-up. Ch 1: Kivi calls the police himself and the boys wait at the foot of the pier for a grown-up. Fixes in progress; details will follow under the Book 4 reads.
 - 2026-12-03, Builder-ROCX (Book 1), for account 1: bible line on the Keys says the seven bit-words 'make Devarim 30:14' and quotes all 8 words of the pasuk. Book 7's outline already settles it (Keys 1-7 carry כִּי … וּבִלְבָבְךָ; לַעֲשֹׂתוֹ is not a Key, it is what the boy must do). Please add that half-sentence to the bible so later writers do not count 8.
