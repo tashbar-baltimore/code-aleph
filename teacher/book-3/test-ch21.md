@@ -19,7 +19,7 @@ Warm-up words: חַם, לְאַט, סָבִיב, תַּחַת, רַק, אַתֶ�
 ---
 **Answer key**
 1. For him it was still Yom Tov, the second day (he is a visitor from Baltimore), so no writing. He learned it by heart. (Saba: "A Keeper's best Notebook is the one inside his head.")
-2. מים, water ("water in the desert"). The eagle on the last page of the ספר looked out from under its wing, and its beak pointed right at that word.
+2. מים, water ("water in the desert"). On Yechiel's photo, the eagle on the last page of the ספר looked out from under its wing, and its beak pointed right at that word.
 3. without
 4. אוֹ  (careful: אוֹר is "light", אָז is "then")
 5. חַלּוֹן  (careful: חֶדֶר is "room", חֶרֶב is "sword")
