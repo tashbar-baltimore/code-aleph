@@ -18,7 +18,7 @@ Warm-up words: זָכַר, אָבַד, אֱמֶת, דּוֹר, סֶלַע, סֻ�
 
 ---
 **Answer key**
-1. "I am writing to my son. Notes, in my Chumash. A father's notes." Yes, every word was true. (The man said "Prayers" and threw the book back into Benny's lap.)
+1. "I am writing to my son. Notes, in my Chumash. A father's notes." Yes, every word was true. (The man said "Prayers" and tossed the book into Benny's lap.)
 2. They stayed. The captain said these were his passengers and he would not leave them, and not one of his crew left either. ("Not every stranger is an enemy.")
 3. number
 4. בָּחַר  (careful: בָּרַח is "run away", בָּכָה is "cry")
