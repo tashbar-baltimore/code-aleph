@@ -7,8 +7,8 @@ Orders 02-24 came back into the Drive folder (Tashbar Art Inbox) on 2026-12-02 t
 
 | # | File | Where | Shape | Status |
 | --- | --- | --- | --- | --- |
-| 1 | ca-b1-ch15-1 | Ch 15 opener, two-page spread (keep faces away from the center) | 16:9 | ordered |
-| 2 | ca-b1-ch9-3 | Ch 9, small | 3:2 | ordered |
+| 1 | ca-b1-ch15-1 | Ch 15 opener, two-page spread (keep faces away from the center) | 16:9 | received 2026-12-09 (in art/pics) |
+| 2 | ca-b1-ch9-3 | Ch 9, small | 3:2 | received 2026-12-09 (in art/pics) |
 
 ## Full prompts
 
