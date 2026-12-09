@@ -14,7 +14,7 @@ Warm-up words: שֹׁרֶשׁ, עֵשֶׂב, יָצַק, צִפָּה, פָּר�
 
 4. Circle the Hebrew word for **stand firm**:    הִתְפַּלֵּל    ·    הִתְיַצֵּב    ·    הִתְחִיל
 
-5. Picture: *on a moonlit path, a man leads three boys tied together on one rope past a frozen waterfall; a tall man walks alone at the end, not tied.* Each one put the rope around his belly. Circle the word for **put on (a belt)**:    חָזַר    ·    חָפַר    ·    חָגַר
+5. Picture: *on a moonlit path, a man leads three boys tied together on one rope past a frozen waterfall; a tall man walks alone at the end, not tied.* Each one put the rope around his waist. Circle the word for **put on (a belt)**:    חָזַר    ·    חָפַר    ·    חָגַר
 
 ---
 **Answer key**
