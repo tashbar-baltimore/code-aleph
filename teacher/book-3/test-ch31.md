@@ -19,7 +19,7 @@ Warm-up words: כָּנָף, גָּבֹהַּ, זָקֵן, שָׁלוֹם, שָ�
 ---
 **Answer key**
 1. The plane had four engines, and it can fly on three. (The man in the cap said, "We go on. We are almost there.")
-2. The kitchen (the cooking pot), the shul (the shofar on the tent pole), and the heichal (the sefer, on top of the bundle). (His father said, "Now, how do we make it a home? Like this.")
+2. The kitchen (the cooking pot), the shul (the shofar on the tent pole), and the heichal (the sefer, on top of the bundle). (His father said, "How do we make a home? Like this. A pot, a shofar and a sefer.")
 3. stranger (also: convert)
 4. עִבְרִית  (careful: עִבְרִי is "a Hebrew person," עָבַר is "pass, cross")
 5. אֹהֶל  (careful: אָהַב is "love," אֹזֶן is "ear")
