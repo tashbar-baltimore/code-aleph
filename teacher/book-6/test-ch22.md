@@ -18,8 +18,8 @@ Warm-up words: מַאֲכָל, טַבָּח, זִמֵּר, חַת, אָרַב, �
 
 ---
 **Answer key**
-1. The Keys open a stone that closes a small channel. The water comes and fills a small pot. The pot rises and lifts the heavy iron bar, and only then the door opens. (If the stream is dry, or someone blocks the channel: no water, no door.)
-2. Fox fur (from a dead fox the cook found in the old pit). Uri said: every Gatekeeper after Tuvi needs a hat like this. (The fox will guard the door.)
+1. The Keys open a stone that closes a small channel. The water comes and fills a small pot. The pot rises and lifts the heavy iron bar, and only then the door opens. (No water, no door.)
+2. Fox fur (from a dead fox the cook found in the old pit). Uri said: every Gatekeeper after Tuvi needs a hat like this. (Someone who comes in a hundred or a thousand years will not know the Gatekeeper's name, but everyone knows a fox: "Follow the fox.")
 3. root
 4. יָצַק  (careful: צָעַק is "shout", יָצָא is "go out")
 5. צִפָּה  (careful: צִפּוֹר is "bird", צָפוֹן is "north")
