@@ -31,7 +31,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 
 | # | Lane | Folder | Claimed by | Last heartbeat (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
-| 11 | Book 3 final round, Ch 1-40 | books/book-3, teacher/book-3 | Claude (final round, Ch 1-10 batch) | 2026-12-09T04:18Z | Ch 1-10 final round done (2026-12-09; `check.py --book 3` 42 passed, 0 problems; tests 1-10 and mission checks 1-2 still match the new text); Ch 11-40 next |
+| 11 | Book 3 final round, Ch 1-40 | books/book-3, teacher/book-3 | Claude (final round, Ch 11-20) | 2026-12-09T04:18Z | Ch 1-10 final round done (2026-12-09; `check.py --book 3` 42 passed, 0 problems; tests 1-10 and mission checks 1-2 still match the new text); Ch 11-40 next |
 | 12 | Book 4 final round, Ch 1-40 | books/book-4, teacher/book-4 | | | Open (after 11) |
 | 13 | Book 5 final round, Ch 1-40 | books/book-5, teacher/book-5 | | | Open (after 12) |
 | 14 | Book 6 final round, Ch 1-24 | books/book-6, teacher/book-6 | | | Open (after 13) |
