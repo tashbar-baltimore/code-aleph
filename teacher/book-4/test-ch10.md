@@ -19,7 +19,7 @@ Warm-up words: מָכַר, קָנָה, אַחֵר, חֵמָה, שָׁר, עָז�
 ---
 **Answer key**
 1. An old railway tunnel inside the cliff, with two long rusted iron rails. (The British built it more than eighty years ago, from Haifa to Beirut.)
-2. The waves. The sea comes into the caves and pushes air into small holes in the rock, and it slams: boom. When the wave goes out, the air rushes back: hhhaaa. ("No ghosts. Only water and stone.")
+2. The waves. The sea comes into the caves and pushes air into small holes in the rock, and it slams: boom. When the wave goes out, the air rushes back: hhhaaa. ("Only water and stone.")
 3. trip, stumble
 4. סֶלַע  (careful: סֻלָּם is "ladder", שֶׁלֶג is "snow")
 5. מְעָרָה  (careful: סְעָרָה is "storm", מִגְדָּל is "tower")
