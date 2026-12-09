@@ -19,7 +19,7 @@ Warm-up words: קָדוֹשׁ, בָּרָא, תָּמִים, חָזָה, חָר�
 ---
 **Answer key**
 1. A big golden eagle (נֶשֶׁר) from the broken tower. It dropped on the machine like a stone, and the machine fell. (Rabbi Yechezkel said the eagle has young ones in the tower, and guards its home.)
-2. An old key with the letter ה on its head, glowing softly. It was Key 5. (Grell said: "There are four more keys, and one boy from Baltimore knows where they are.")
+2. A small silver key with the letter ה on its head; in the dark its letter glowed a soft green for a moment. It was Key 5, the key taken at the Kosel. (Grell said: "There are three more keys, and one boy from Baltimore knows where they are.")
 3. fool
 4. גָּנַב  (careful: גֶּבֶר is "man, strong man", גַּן is "garden")
 5. נַעַל  (careful: נַעַר is "boy", נַחַל is "stream")
