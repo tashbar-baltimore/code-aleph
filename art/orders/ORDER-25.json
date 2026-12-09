@@ -1,0 +1,112 @@
+{
+ "number": "25",
+ "title": "Cast references for Books 6 and 7, and the covers of Books 6 and 7",
+ "note": "Made by lane 9, 2026-12-09, from books/book-6 and book-7 OUTLINE.md, the chapters' Pictures lines and the Book 1-5 covers (see ORDER-03). Cast references come first so every Book 6-7 chapter picture can attach them. Each cover follows the approved Book 1 cover: Kivi in front holding up the book's Key (a blank shape on its head; the designer sets the letter), the book's real place behind him, the Gray Coat small and far behind, and the top third kept as plain sky for the title.",
+ "pictures": [
+  {
+   "file": "ca-cast-book6-yona",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Yona",
+    "Reb Yechezkel"
+   ],
+   "desc": "Character reference: a stony mountain meadow above a small village of stone houses in the Caucasus mountains, late autumn, a first light dusting of snow on the far peaks, a few white goats and one stubborn old gray donkey with a white head behind them. Left: Yona, 12, quick and proud, holding his donkey's rope, a half smile. Right: his father Reb Yechezkel, about 40, a quiet strong shepherd leaning on his staff, a little lamb on his shoulders. Full figures, clear faces."
+  },
+  {
+   "file": "ca-cast-book6-gatekeeper",
+   "where": "Cast reference (not printed)",
+   "shape": "2:3",
+   "cast": [
+    "The Gatekeeper"
+   ],
+   "desc": "Character reference, full figure, standing, three-quarter view, in the open stone gateway of an old mountain fortress in morning mist. The Gatekeeper, about 85: very old, tall and stern at first sight, with a kind face once you look at his eyes; tall fox-fur hat, long white beard, long brown wool garment, a long wooden staff with small notches cut along it, a black raven perched on his shoulder. Clear face and clothes."
+  },
+  {
+   "file": "ca-cast-book6-uri",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Uri",
+    "Tuvi"
+   ],
+   "desc": "Character reference, about the year 960, a stone courtyard of a Khazar king's palace on a wide river, golden evening light, felt tents and a wooden wall behind. Left: Uri, 12, the scribe's son, ink on his fingers, a rolled leather scroll under his arm, serious and curious. Right: Tuvi, the old palace gatekeeper, tall and broad, a long curved horn hanging on a cord at his side, a hand resting on Uri's shoulder. Clothes of the period, modest and long. Full figures, clear faces."
+  },
+  {
+   "file": "ca-cast-book6-uri-ages",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Grown Uri",
+    "Old Uri"
+   ],
+   "desc": "Character reference, two moments of the same man, one picture. Left: Grown Uri, about 25, standing on the deck of a small wooden sailing ship at dawn, a salt-stained cloak, a rolled letter in a leather tube held against his chest, calm and tired. Right: Old Uri, about 70, standing in a sunny whitewashed courtyard in Mitzrayim long ago, a tree behind him, a striped robe and turban-style head covering, kind smiling eyes. Clothes of the period, modest. Full figures, clear faces, the same face at two ages."
+  },
+  {
+   "file": "ca-cast-book7-ezra",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Ezra",
+    "Nouri"
+   ],
+   "desc": "Character reference: a narrow sunny alley in old Cairo, a flat roof with a square wind-tower far behind, warm light, no mosque, minaret or crescent anywhere in view. Left: Ezra, 13, thin, alert and a little guarded, the leather bag across his chest, one hand on its strap. Right: his uncle Nouri, a round-bellied guide with a gray mustache, straw hat and light blue shirt, an anxious smile, holding a closed folding umbrella. Full figures, clear faces."
+  },
+  {
+   "file": "ca-cast-book7-adel",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Captain Adel",
+    "Mr. Levi"
+   ],
+   "desc": "Character reference: the stone courtyard of an old shul in Cairo, a palm tree and white walls behind, late afternoon light, no mosque, minaret or crescent in view. Left: Captain Adel, a tired, kind police captain with a gray-flecked black mustache, dark uniform, cap held under his arm. Right: Mr. Levi, the old caretaker of the shul, thin, short white beard, black hat, dark suit, a big ring of iron keys on a cord in his hand, a dignified half smile. Full figures, clear faces."
+  },
+  {
+   "file": "ca-cast-book7-1896",
+   "where": "Cast reference (not printed)",
+   "shape": "3:2",
+   "cast": [
+    "Yosef (1896)",
+    "Nissim (1896)",
+    "Rabbi Aharon"
+   ],
+   "desc": "Character reference, Cairo, December 1896: the stone courtyard of an old shul in Old Cairo in warm morning light, a wooden ladder leaning on a high wall behind. Left: Yosef, 12, thin, in a long striped robe and a little cap, a rope coiled on his shoulder, serious. Middle: Rabbi Aharon, his grandfather, about 75, small, white beard, child-like eyes, turban-style hat, dark robe, leaning on a carved cane. Right: Nissim, 13, taller, barefoot, in a torn shirt, grinning. Clothes of the period, modest. Full figures, clear faces."
+  },
+  {
+   "file": "ca-cast-book7-dealer",
+   "where": "Cast reference (not printed)",
+   "shape": "2:3",
+   "cast": [
+    "The dealer"
+   ],
+   "desc": "Character reference, December 1896, full figure, standing, three-quarter view, in a sunny gateway of old Cairo. The dealer: a tall, clean-shaven European gentleman in a spotless white suit and white hat, a gold watch chain across his vest, a heavy silver ring with a dark stone on his hand, polite and cold, looking down his nose at the viewer. Clothes of the period. Clear face and clothes."
+  },
+  {
+   "file": "ca-b6-cover",
+   "where": "Book 6 cover (front)",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Yona"
+   ],
+   "desc": "Book cover, same layout as the Book 1 cover. Dawn in the high snowy Caucasus mountains, the first snow of the year. Kivi, now 12, red scarf around his neck, heavy navy wool coat, navy kippah, stands on a rocky path in front of an old stone mountain fortress on a cliff, and holds up a small old key with a tiny crown on its round head (a blank shape on it; the designer sets the letter) that glows faint green. Beside him Yona, 12, in his sheepskin vest and flat wool cap, a black raven on a fortress wall above them. Far behind on the path, small, a tall thin man in a long gray coat and hat. The top third of the picture is clear pale dawn sky over the peaks, plain enough for the title.",
+   "extra_refs": [
+    "ca-b1-cover"
+   ]
+  },
+  {
+   "file": "ca-b7-cover",
+   "where": "Book 7 cover (front)",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Ezra"
+   ],
+   "desc": "Book cover, same layout as the Book 1 cover. Sunrise over old Cairo in winter. Kivi, now 13, red scarf loose around his neck, white shirt, light jacket, navy kippah, stands in the stone courtyard of an ancient low shul and holds up a small old silver key (a blank shape on its round head; the designer sets the letter) toward the sun. Beside him Ezra, 13, in his white shirt and leather bag. Behind them over the courtyard wall: flat roofs with square wind-towers, a tall palm, and the wide golden Nile with one white triangular sail of a felucca. No mosque, minaret or crescent anywhere in view. Far behind at the courtyard gate, small, a tall thin man in a long gray coat and hat. The top third of the picture is clear pale sky, plain enough for the title.",
+   "extra_refs": [
+    "ca-b1-cover"
+   ]
+  }
+ ]
+}

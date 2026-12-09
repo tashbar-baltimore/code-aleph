@@ -46,10 +46,20 @@ WHO_BOOK = {
         (r'dark curly-haired boy', 'Noam'), (r'boy with glasses', 'Shimmy'),
         (r'tired man with a bandaged hand|tired man sitting|tired man.s wrists|man sitting on the floor of a bare room', 'Dod Eitan'),
         (r'round glasses|\bShaul\b', 'Shaul'), (r'Benny, 12|thin boy holding a small book|thin boy beside him|thin boy on the floor|\bBenny\b(?! Peretz)', 'Young Benny')],
+    6: [(r'bearded shepherd|\bshepherd\b', 'Reb Yechezkel'), (r'fox-fur hat', 'The Gatekeeper'), (r'sheepskin vest|\bYona\b', 'Yona'),
+        (r'well-dressed (older |old )?man|older man in a (long |dark )*coat|man on a gray horse|tall rider|silver ring', 'Mr. Thorne'),
+        (r'(big|tall|very tall) (gaunt )?man in a long gray coat', 'The Gray Coat'),
+        (r'old man with (a |a long )?white beard', 'Zeidy'), (r'cast on (his|the) leg|leg up on a chair', 'Dod Eitan')],
+    7: [(r'dark-haired boy|\bEzra\b', 'Ezra'), (r'man in a (white|dark) suit and hat|man in a white suit', 'The dealer'),
+        (r'very tall (pale )?man in a (dusty )?gray suit|tall man in a gray suit', 'Mr. Thorne'),
+        (r'big man (in a long gray coat )?with (red hands|white cloth)|man in a long gray coat', 'The Gray Coat'),
+        (r'man with a short (dark )?beard|\bfather with a short beard', 'Dod Eitan'), (r'police officer|police captain', 'Captain Adel'),
+        (r'old man with (a )?(ring of )?keys', 'Mr. Levi'), (r'old man with a white beard', 'Zeidy'),
+        (r'taller barefoot boy|tall barefoot boy', 'Nissim (1896)'), (r'\bYosef\b', 'Yosef (1896)')],
 }
 _ov = ROOT / 'art' / 'orders' / 'cast-overrides.json'
 OVERRIDES = json.loads(_ov.read_text()) if _ov.exists() else {}
-SEASON = {5: 'It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.', 3: 'It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.', 4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
+SEASON = {5: 'It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.', 3: 'It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.', 6: 'It is late autumn in the high snowy mountains of Azerbaijan: cold wet air, first snow, heavy wool coats, flat wool caps.', 7: 'It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion\'s building or symbol anywhere in view.', 4: 'It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.'}
 FLASHBACK = re.compile(r'\b(19[0-9]{2})\b')
 
 
@@ -97,7 +107,7 @@ def picture(book, ch, k, text):
     desc = re.sub(r'\s*\(Ordered:.*?\)\.?', '', desc).strip()
     desc = desc[0].upper() + desc[1:]
     old = FLASHBACK.search(text)
-    past = (old and int(old.group(1)) < 2000) or (book == 5 and (ch in (5, 10, 15, 20, 25, 33, 38) or re.match(r'flashback', text, re.I))) or (book == 3 and ch in (3, 9, 13, 17, 23, 27, 31, 37)) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
+    past = (book == 6 and ch in (27, 33, 38)) or (book == 7 and (ch in (30, 35) or (ch == 29 and k == 2))) or (old and int(old.group(1)) < 2000) or (book == 5 and (ch in (5, 10, 15, 20, 25, 33, 38) or re.match(r'flashback', text, re.I))) or (book == 3 and ch in (3, 9, 13, 17, 23, 27, 31, 37)) or (book == 4 and ch in (3, 8, 13, 18, 23, 28, 33, 37) and k > 0) or (book == 2 and re.search(r'Mordechai|boy of eleven', text))
     cast = []
     for pat, name in WHO:
         if re.search(pat, text) and name not in cast:
@@ -108,7 +118,7 @@ def picture(book, ch, k, text):
         if re.search(pat, text) and name not in cast:
             cast.append(name)
     if re.search(r'\b(three|the|four|two) (small |wet |soaked |dusty )?boys\b', text) and not past:
-        fourth = {4: 'Elisha', 5: 'Tzuriel', 3: 'Yechiel', 2: 'Yair'}.get(book)
+        fourth = {4: 'Elisha', 5: 'Tzuriel', 3: 'Yechiel', 2: 'Yair', 6: 'Yona', 7: 'Ezra'}.get(book)
         for n in (('Kivi', 'Noam', 'Shimmy', fourth) if fourth and 'four' in text else ('Kivi', 'Noam', 'Shimmy')):
             if n not in cast:
                 cast.insert(0, n)
@@ -145,9 +155,10 @@ def picture(book, ch, k, text):
     if over is not None:
         cast = over
     ages = []
-    if 'Kivi' in cast: ages.append(f'Kivi is {7 + book}')
-    if 'Noam' in cast: ages.append(f'Noam is {8 + book}')
-    if 'Shimmy' in cast: ages.append(f'Shimmy is {7 + book}')
+    kn, nn, sn = {6: (12, 13, 12), 7: (13, 14, 13)}.get(book, (7 + book, 8 + book, 7 + book))  # Books 6-7: ages as in their outlines
+    if 'Kivi' in cast: ages.append(f'Kivi is {kn}')
+    if 'Noam' in cast: ages.append(f'Noam is {nn}')
+    if 'Shimmy' in cast: ages.append(f'Shimmy is {sn}')
     if ages and book > 1:
         desc = f'Book {book}: {", ".join(ages)}. ' + desc
     if book in SEASON and not past and cast:

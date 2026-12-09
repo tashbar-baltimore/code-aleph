@@ -17,13 +17,15 @@ def section(name):
     return m.group(1).strip()
 
 STYLE, RULES = section('Style'), section('Picture rules')
-CAST = {}
+CAST, ALIAS = {}, {}
 for line in section('Cast.*?').splitlines():
     m = re.match(r'- \*\*(.+?)\*\*(.*)', line)
     if m:
         name = m.group(1).split(',')[0].strip()
         CAST[name] = (m.group(1) + m.group(2)).replace('**', '').strip()
-        CAST[name.split()[-1]] = CAST[name]  # "Mr. Thorne" -> also "Thorne"
+        ALIAS[name.split()[-1]] = CAST[name]  # "Mr. Thorne" -> also "Thorne"
+for k, v in ALIAS.items():
+    CAST.setdefault(k, v)  # a full name always wins over another person's last word
 CAST['Mr. Thorne'] = next(v for k, v in CAST.items() if 'Thorne' in k)
 CAST['Mr. Pike'] = next(v for k, v in CAST.items() if 'Pike' in k)
 
