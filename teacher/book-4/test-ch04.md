@@ -14,7 +14,7 @@ Warm-up words: זָעַק, תְּפִלָּה, הִבִּיט, חוּץ, סְע�
 
 4. Circle the Hebrew word for **understood**:    בֵּין    ·    הֵבִין    ·    בֵּן
 
-5. Picture: *a thin boy crouching at the water's edge at dawn, letting sea water run through his fingers.* Circle the word for his hand:    דָּג    ·    יָד    ·    דַּי
+5. Picture: *a thin boy crouching at the water's edge in bright midday sun, letting sea water run through his fingers.* Circle the word for his hand:    דָּג    ·    יָד    ·    דַּי
 
 ---
 **Answer key**

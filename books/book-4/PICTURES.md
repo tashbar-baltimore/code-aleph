@@ -20,7 +20,7 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 
 ## Chapter 4: Letters like Waves
 1. Saba Benny's sunny kitchen: Kivi bent over two old yellow pages with a big magnifying glass, Noam, Shimmy (glasses, gray hoodie) and a thin sunburned boy with a silver whistle leaning close; Zeidy and a gray-bearded fisherman watching from the table. The pages show only wavy shapes, no real letters.
-2. Small: a thin boy crouching at the water's edge at dawn, letting sea water run through his fingers.
+2. Small: a thin boy crouching at the water's edge in bright midday sun, letting sea water run through his fingers.
 
 ## Chapter 5: The White Head
 1. Sunset on the beach at Nahariya: Shimmy holding a drone controller, Kivi leaning over his shoulder, a big bald policeman in a knitted kippah beside them, Elisha pointing far out to sea where a long black ship sits on the gray water; Saba Benny standing apart with his hands in his vest pockets.
