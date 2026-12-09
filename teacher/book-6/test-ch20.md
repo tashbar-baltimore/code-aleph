@@ -19,7 +19,7 @@ Warm-up words: קִרְיָה, נָוֶה, צָעַק, עֵדֶר, גְּדוּ�
 ---
 **Answer key**
 1. Kivi got a long thin strip of leather with letters on it. Rabbi Yechezkel got the Gatekeeper's big staff. (The Gatekeeper said: "The staff goes with the strip. One without the other says nothing.")
-2. The sheep broke out and ran all over the roof, and he fell. Then all the village men came out with sticks and shouted together, and walked toward him, step by step. So he ran away up to the forest. (Yona's grandfather, the old kohen, stood in front.)
+2. The sheep broke out and ran all over the roof, and he fell. Then all the village men came out with sticks and shouted together, and walked toward him, step by step. So he ran away up to the forest. (Reb Eliezer, the village elder, stood in front. They hit no one.)
 3. drive away
 4. הֵרִיעַ  (careful: רָעָה is "evil, trouble", רֵעַ is "friend")
 5. עֵדֶר  (careful: עֶרֶב is "evening", עֶבֶד is "servant")
