@@ -321,7 +321,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Zeidy (about 80; ref ca-cast-zeidy): tall old man, long full white beard, kind blue eyes, wide-brimmed black hat, long dark charcoal coat, and always the same tall carved honey-brown wooden cane from the reference picture.
 - Saba Benny (62, fisherman of Nahariya; ref ca-cast-book4-friends, right, from order 3): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
 
-The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11. Night on the beach at Achziv: three boys lying behind a low rock, a big black umbrella lined with foil turned on its side like a dish, a phone on a bent wire in its middle; behind them on the sand, Zeidy with his cane and Saba Benny; far out on the black sea, a faint dark shape near a buoy. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11, Noam is 12, Shimmy is 11, Elisha is 11. Night on the beach at Achziv: four boys lying behind a low rock, a big black umbrella lined with foil turned on its side like a dish, a phone on a bent wire in its middle; behind them on the sand, Zeidy with his cane and Saba Benny; far out on the black sea, a faint dark shape near a buoy. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

@@ -31,7 +31,7 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 2. Small: an old iron bell on a sea buoy among dark rocks at night, a wave just touching it.
 
 ## Chapter 7: The Bell in the Dark
-1. Night on the beach at Achziv: three boys lying behind a low rock, a big black umbrella lined with foil turned on its side like a dish, a phone on a bent wire in its middle; behind them on the sand, Zeidy with his cane and Saba Benny; far out on the black sea, a faint dark shape near a buoy.
+1. Night on the beach at Achziv: four boys lying behind a low rock, a big black umbrella lined with foil turned on its side like a dish, a phone on a bent wire in its middle; behind them on the sand, Zeidy with his cane and Saba Benny; far out on the black sea, a faint dark shape near a buoy.
 2. A huge searchlight beam sweeping across black waves; a wave breaking with a glowing blue edge; a boy's arm thrown up against the light.
 
 ## Chapter 8: Sand and Heat
