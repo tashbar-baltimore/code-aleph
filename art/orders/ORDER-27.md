@@ -1,4 +1,4 @@
-# Order 27 · READY TO SEND
+# Order 27 · READY TO SEND (SENT 2026-12-09)
 
 Book 7, Chapters 28-40. 55 pictures.
 

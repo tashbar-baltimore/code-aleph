@@ -31,7 +31,7 @@ A builder claims the first free lane from the top, does it to the finish, then c
 
 **Plan to the finish (HoS 2026-12-09: "keep going until all the books are done, and request all the artwork"; run by the sole Claude session, one helper at a time):**
 1. Lanes 11-15 in order, one 10-chapter batch at a time (Book 3 31-40, then Book 4 1-40, Book 5 1-40, Book 6 1-24, Book 7 1-27).
-2. Pictures: orders 02-24 (Books 1-5) were sent 2026-12-03 and never came back; the image account was asked again on 2026-12-09 to put them in the Drive folder "Tashbar Art Inbox". Next: order 25 = cast references for Books 6-7 + covers 6-7; order 26-27 = Book 6 Ch 25-40 and Book 7 Ch 28-40 (final text); orders 28-29 = Book 6 Ch 1-24 and Book 7 Ch 1-27 after their rewrite.
+2. Pictures: orders 02-24 (Books 1-5) were sent 2026-12-03 and never came back; the image account was asked again on 2026-12-09 to put them in the Drive folder "Tashbar Art Inbox". Orders 25-27 SENT 2026-12-09 (cast references and covers for Books 6-7; Book 6 Ch 25-40; Book 7 Ch 28-40; 116 pictures). Still to send: orders 28-29 = Book 6 Ch 1-24 and Book 7 Ch 1-27 after their rewrite.
 3. Each finished book goes into the app library (tashbar-app tools/student-aleph.js BOOKS, src/ShPlaces.html, tests/student-library-browser.js), one pull request.
 4. The app reader shows a picture as soon as its file is in art/pics (run tools/layout/web_pics.py for the small web copy).
 
