@@ -19,7 +19,7 @@ Warm-up words: עֲגָלָה, אוֹפָן, תָּעָה, מְסִלָּה, ק�
 ---
 **Answer key**
 1. A small red fox ran past them and went into a little opening in the rock. Rabbi Yechezkel went in first and found a big cave. (Kivi laughed: he remembered Rabbi Akiva and the fox. A fox does not run into a wall, so there is a way.)
-2. A tiny burned stick, smaller than a child's finger. It was still warm. (Someone had made a fire there not long before.)
+2. A tiny burned stick (a match), smaller than a child's finger, from a little pocket box, not the kind shepherds use. It was still warm. (Someone had lit it there just before. Kivi found it by following where the mouse ran.)
 3. neck
 4. עַכְבָּר  (careful: עָבַר is "pass, cross", עַכְשָׁו is "now")
 5. שׁוּעָל  (careful: שַׁעַר is "gate", שָׁלוֹם is "peace, hello")
