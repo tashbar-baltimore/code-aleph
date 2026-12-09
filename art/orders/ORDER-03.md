@@ -8,13 +8,13 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 
 | # | File | Where | Shape | Status |
 | --- | --- | --- | --- | --- |
-| 1 | ca-cast-abba | Cast reference (not printed) | 2:3 | ordered |
-| 2 | ca-cast-dod-eitan | Cast reference (not printed) | 2:3 | ordered |
-| 3 | ca-cast-thorne | Cast reference (not printed) | 2:3 | ordered |
-| 4 | ca-cast-book2-friends | Cast reference (not printed) | 3:2 | ordered |
-| 5 | ca-cast-1948 | Cast reference (not printed) | 3:2 | ordered |
-| 6 | ca-cast-book3-friends | Cast reference (not printed) | 3:2 | ordered |
-| 7 | ca-cast-book4-friends | Cast reference (not printed) | 3:2 | ordered |
+| 1 | ca-cast-abba | Cast reference (not printed) | 2:3 | received 2026-12-09 (in art/pics) |
+| 2 | ca-cast-dod-eitan | Cast reference (not printed) | 2:3 | received 2026-12-09 (in art/pics) |
+| 3 | ca-cast-thorne | Cast reference (not printed) | 2:3 | received 2026-12-09 (in art/pics) |
+| 4 | ca-cast-book2-friends | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
+| 5 | ca-cast-1948 | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
+| 6 | ca-cast-book3-friends | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
+| 7 | ca-cast-book4-friends | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
 | 8 | ca-b2-cover | Book 2 cover (front) | 2:3 | ordered |
 | 9 | ca-b3-cover | Book 3 cover (front) | 2:3 | ordered |
 | 10 | ca-b4-cover | Book 4 cover (front) | 2:3 | ordered |

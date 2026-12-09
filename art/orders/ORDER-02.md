@@ -29,7 +29,7 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 | 19 | ca-b1-ch9-thorne | Ch 9, small | 3:2 | ordered |
 | 20 | ca-b1-ch10-locked-in | Ch 10 opener, two-page spread (keep faces away from the center) | 16:9 | ordered |
 | 21 | ca-b1-ch10-beam | Ch 10, small | 3:2 | ordered |
-| 22 | ca-map-hidden-library | Endpapers, all 7 books (cut into 7 pieces by the designer; one piece per book) | 3:2 | ordered |
+| 22 | ca-map-hidden-library | Endpapers, all 7 books (cut into 7 pieces by the designer; one piece per book) | 3:2 | received 2026-12-09 (in art/pics) |
 
 ## Full prompts
 

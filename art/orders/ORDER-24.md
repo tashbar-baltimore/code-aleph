@@ -8,9 +8,9 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 
 | # | File | Where | Shape | Status |
 | --- | --- | --- | --- | --- |
-| 1 | ca-cast-book5-tzuriel | Cast reference (not printed) | 2:3 | ordered |
-| 2 | ca-cast-book5-binyamin | Cast reference (not printed) | 3:2 | ordered |
-| 3 | ca-cast-book5-1967 | Cast reference (not printed) | 3:2 | ordered |
+| 1 | ca-cast-book5-tzuriel | Cast reference (not printed) | 2:3 | received 2026-12-09 (in art/pics) |
+| 2 | ca-cast-book5-binyamin | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
+| 3 | ca-cast-book5-1967 | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
 
 ## Full prompts
 
