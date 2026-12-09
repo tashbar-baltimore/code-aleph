@@ -18,7 +18,7 @@ Warm-up words: כֶּרֶם, שָׁתָה, אֵצֶל, כְּמוֹ, כָּבו�
 
 ---
 **Answer key**
-1. A green and white paper wrapper. (A policeman gathered it into a little bag. The man who rented the room drove a gray car with a long scratch.)
+1. A green and white paper wrapper. (A policeman gathered it into a little bag. The man who rented the room drove a gray car with a scratch on the front, on the left side.)
 2. With a goral (a lot) of four sticks; the two longest sticks go. Noam and Yechiel went. (Shimmy groaned, "I never win a goral.")
 3. gathered (or gather)
 4. כַּמָּה  (careful: כְּמוֹ is "like," כֹּה is "so, like this")
