@@ -18,7 +18,7 @@ Warm-up words: מַפְתֵּחַ, סוֹד, אוֹצָר, סֵפֶר, אוֹר,
 
 ---
 **Answer key**
-1. An old pocket Chumash, wrapped in plastic. (Saba Benny kept it there for fifty years.)
+1. An old pocket Chumash, wrapped in plastic. (Saba Benny kept it safe for fifty years, forty of them in the boat.)
 2. It was cut in one clean, straight line, with a very sharp knife. (It was not torn.)
 3. storm
 4. חֶבֶל  (careful: חֶדֶר is "room", חֶרֶב is "sword")
