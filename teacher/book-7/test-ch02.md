@@ -19,7 +19,7 @@ Warm-up words: טֶלֶפוֹן, שָׁעוֹן, תִּיק, מִכְתָּב, �
 ---
 **Answer key**
 1. Inside Kivi's own notebook, in the leather at the corner. (Shimmy put it there when they came back from the mountains, without asking Kivi.)
-2. He put Kivi's Chumash on the bottom board; the board dropped a little and a dark slot opened. Inside was a leather pouch with the four Keys. (Only the weight of a book opens it.)
+2. He set the small cloth tzedakah pouch (the one from every Erev Shabbos) on the bottom board; the board dropped a finger's width and a dark slot opened. Inside was a leather pouch with the four Keys. (Only the weight of tzedakah opens it: a thief does not give, he takes.)
 3. car
 4. מָטוֹס  (careful: מַטֶּה is "staff", מִטָּה is "bed")
 5. אוֹר  (careful: עוֹר is "skin, leather", אוֹת is "sign")
