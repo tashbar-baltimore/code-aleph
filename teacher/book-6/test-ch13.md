@@ -19,7 +19,7 @@ Warm-up words: שׁוּעָל, הוֹכִיחַ, נָכְרִי, יָשָׁר, �
 ---
 **Answer key**
 1. On every mountain a man watched a pile of wood. When he saw a fire, he lit his own fire, one after another. (Uri counted seven mountains and seven lights. Uri remembered the same thing from the Mishnah: fires for the new month, all the way to Bavel.)
-2. So one hand cannot take them all. If one chest is taken, the other two still "live." (One chest went west, one to the sea, and one to the fortress in the mountains, with Tuvi and Uri.)
+2. So that no one can take them all at once ("one bird can eat everything in one place"). He opened a hand full of seeds and let them fall all over: if one chest is taken, the other two still "live." (One chest went west, one to the sea, and one to the fortress in the mountains, with Tuvi and Uri.)
 3. bosom (the place inside the coat, over the heart)
 4. גְּדוּד  (careful: גְּדִי is "young goat", גָּדוֹל is "big")
 5. יָתֵד  (careful: יָד is "hand", יָתוֹם is "orphan")
