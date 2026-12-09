@@ -19,7 +19,7 @@ Warm-up words: עָשִׁיר, בָּגַד, הֶחֱרִישׁ, מַעְיָן,
 ---
 **Answer key**
 1. A page of Ben Sira (בן סִירָא) in Hebrew. (Everyone said its Hebrew was lost forever; it was in the Geniza all the time.)
-2. Gold. He wanted one letter: the one where the gold thing "sleeps", the letter of Yosef's family hidden by the stone. (He said the gold was a year of bread and a doctor for Nissim's sick father.)
+2. Gold. He wanted one letter: the one where the gold thing "sleeps", the letter of Yosef's family hidden by the stone. (He called the gold "the weight of a year": bread, and a doctor for Nissim's sick father. He let Nissim keep it, "even if you do not come.")
 3. weight
 4. בָּזַז  (careful: בַּרְזֶל is "iron", בָּרַח is "run away")
 5. שַׂק  (careful: שָׂדֶה is "field", שָׂפָה is "lip, language")
