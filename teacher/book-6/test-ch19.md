@@ -7,7 +7,7 @@ Warm-up words: עֲגָלָה, אוֹפָן, תָּעָה, מְסִלָּה, ח�
 1. The raven came to the window with something in its mouth. What was it, and how did Kivi know whose it was?
    ______________________________________________
 
-2. Yona called the Gatekeeper "Grandpa of the mountain." Who is the Gatekeeper to Yona?
+2. Yona called the Gatekeeper "סַבָּא" (Grandpa). Who is the Gatekeeper to Yona?
    ______________________________________________
 
 3. What does this word mean?  שֵׂעָר = ______________
@@ -18,7 +18,7 @@ Warm-up words: עֲגָלָה, אוֹפָן, תָּעָה, מְסִלָּה, ח�
 
 ---
 **Answer key**
-1. A small piece of blue cloth with a little white letter י in the corner. It was from Yona's clothes, the ones he wore that night. (Then the raven led them up to the Gatekeeper's house, and Yona was there, safe.)
+1. A small piece of blue cloth with a little white letter י in the corner. It was from Yona's clothes, the ones he wore that night: Kivi had seen it on Yona's shoulder in the evening. (Then the raven led them up to the Gatekeeper's house, and Yona was there, safe.)
 2. His grandfather: his mother's father. (The Gatekeeper told Yona not to talk about him, so Yona said nothing, but he did not lie.)
 3. hair
 4. בֶּשֶׂם  (careful: בָּשָׂר is "meat", שֵׁם is "name")
