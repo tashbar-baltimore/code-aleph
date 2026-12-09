@@ -18,7 +18,7 @@ Warm-up words: לְאֹם, רָצָה, זָר, שָׂחַק, עֲגָלָה, א�
 
 ---
 **Answer key**
-1. He took the jeep's little iron key and put it in his pocket. (Then he said "Now!" and the boys ran out to the big rocks with Zeidy.)
+1. He took the jeep's little iron key and put it in his pocket, so the jeep could not go anywhere. (First he said "Now!", and the boys ran out to the big rocks with Zeidy.)
 2. A map: a blue road like a river, green shapes like mountains, one small red thing like a tower, and small signs all around the edge. (It belonged to Yona's grandfather. Zeidy said: we do not touch it until he says yes.)
 3. town
 4. צָעַק  (careful: צֶדֶק is "justice", צֵל is "shadow")
