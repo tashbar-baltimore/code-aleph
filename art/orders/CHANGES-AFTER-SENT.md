@@ -6,3 +6,4 @@ The image account must be told about these (send in one email, then mark SENT he
 - b4-ch11-3, b4-ch19-2, b4-ch20-1, b4-ch20-3 (ORDER-13): changed in the Book 4 Ch 11-20 final round; see ORDER-13.md.
 - b4-ch40-3 (ORDER-15): Night: a boy with wavy brown hair (no glasses) sitting up in bed in the moonlight, holding up a small black card with a shining gold shape in its middle (no letter shown; the designer adds it).
 - b5-ch15-2 (ORDER-21): Small: two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small knot of white cloth into the other's open palm.
+- b5-ch22-2 (ORDER-22): Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with two small letters and the number 1967 under them; below them, long fresh pale scratches in the plaster.

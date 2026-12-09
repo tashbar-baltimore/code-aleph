@@ -137,7 +137,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat, Mr. Thorne and Nissim excepted, as described; police officers (also in ordinary clothes), pilots, soldiers and other men in uniform may be clean-shaven or with a mustache, with no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-The picture: Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with two small letters and the number 1967 under them.
+The picture: Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with two small letters and the number 1967 under them; below them, long fresh pale scratches in the plaster.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

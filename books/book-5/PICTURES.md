@@ -96,7 +96,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, koshe
 
 ## Chapter 22: The Cistern
 1. Two-page spread: inside a great round underground cistern cut in rock, its walls curving up like a dome, covered in old gray-white plaster; dark still water to a man's waist; Dod Eitan in the water, tying a rope around Noam, who sits pale and wet on a stone ledge holding his leg; Kivi holds up a small light; above them, far up, a small round hole of daylight with a rope hanging down.
-2. Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with two small letters and the number 1967 under them.
+2. Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with two small letters and the number 1967 under them; below them, long fresh pale scratches in the plaster.
 3. Small, last page: from below, the small round hole of daylight high above, with the dark shape of a head and shoulders leaning over it.
 
 ## Chapter 23: The Stone the Builders Rejected
