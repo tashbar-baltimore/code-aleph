@@ -130,7 +130,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, koshe
 4. Last page: close-up: the dark corner stone swung half open like a door; in the hollow behind it, an old black iron box with five small letter-wheels in a row on its front (letters blank, for the designer).
 
 ## Chapter 28: The Lock of Words
-1. A flat roof at night under stars; a lamp on the roof; four boys (one with his foot on a pillow), a bearded man and an old man in a long robe sit in a circle around an old black iron box with five small wheels (blank shapes on them for the designer); a tray with a small pot, bread and cups of milk beside them.
+1. A flat roof at night under stars; a lamp on the roof; three boys (one with his foot on a pillow), a bearded man and an old man in a long robe sit in a circle around an old black iron box with five small wheels (blank shapes on them for the designer); a tray with a small pot, bread and cups of milk beside them.
 2. Close-up: a boy's hands turning the fifth letter-wheel on the iron box (letters blank, for the designer).
 3. The open box: inside, a bundle in old gray cloth tied with string, a folded yellow letter with lines of small curly script (blank, for the designer), and a thin brass plate full of tiny holes in rows.
 4. Last page: from the roof's edge, looking down three floors: a small dark square; a policeman's big yellow lamp standing still by a pale empty patch; and on the other side, a small white flashlight beam sweeping across the stones toward the house's door.

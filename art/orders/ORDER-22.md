@@ -547,7 +547,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Dod Eitan (Noam's father, from Book 2; ref ca-cast-dod-eitan, from order 3): about 45, fit, short dark beard, knitted kippah, army-green jacket, calm eyes. In Book 4 from Ch 19, a white bandage on his right hand.
 - Noam (9; ref ca-cast-boys, middle): tanned boy, dark curly hair with peyos tucked behind his ears, black kippah, olive-green quilted jacket, dark cargo pants, black boots, white tzitzis strings, confident grin.
 
-The picture: Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A flat roof at night under stars; a lamp on the roof; four boys (one with his foot on a pillow), a bearded man and an old man in a long robe sit in a circle around an old black iron box with five small wheels (blank shapes on them for the designer); a tray with a small pot, bread and cups of milk beside them. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.
+The picture: Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A flat roof at night under stars; a lamp on the roof; three boys (one with his foot on a pillow), a bearded man and an old man in a long robe sit in a circle around an old black iron box with five small wheels (blank shapes on them for the designer); a tray with a small pot, bread and cups of milk beside them. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
