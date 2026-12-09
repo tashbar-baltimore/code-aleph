@@ -214,7 +214,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Elisha (Book 4's new friend, 11; ref ca-cast-book4-friends, left, from order 3): thin, sunburned, short black hair, black knitted kippah clipped tight, silver whistle on a cord, blue swim shirt, white tzitzis strings.
 
-The picture: A thin boy crouching at the water's edge at dawn, letting sea water run through his fingers. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: A thin boy crouching at the water's edge in bright midday sun, letting sea water run through his fingers. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
