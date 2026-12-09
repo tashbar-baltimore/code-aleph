@@ -18,7 +18,7 @@ Warm-up words: מַמְלָכָה, כִּפֶּר, אָמָה, תּוֹעֵבָ�
 
 ---
 **Answer key**
-1. Kivi heard the crackle and shut his eyes before the flash. The Gray Coat was looking straight at him, so the white light made him blind. Kivi twisted free and dropped flat on the deck. ("Shut your eyes before the flash," Amos had said.)
+1. Kivi heard the crackle and shut his eyes before the flash. The Gray Coat was looking straight at him, so the white light made him blind. Kivi twisted free and dropped flat on the deck. ("Shut your eyes before the flash," Zeidy had said on the beach.)
 2. "איש בים! Man in the sea!" They threw a ring and searched with lights, but they found only his gray hat, floating on the waves. They did not find the man.
 3. widow, a woman whose husband has died
 4. אֶרֶז  (careful: אֶרֶץ is "land, earth", אָרוֹן is "ark, chest")
