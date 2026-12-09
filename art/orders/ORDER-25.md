@@ -1,4 +1,4 @@
-# Order 25 · READY TO SEND (SENT 2026-12-09)
+# Order 25 · SENT 2026-12-09
 
 Cast references for Books 6 and 7, and the covers of Books 6 and 7. 10 pictures.
 

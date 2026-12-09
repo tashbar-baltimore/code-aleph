@@ -1,4 +1,4 @@
-# Order 26 · READY TO SEND (SENT 2026-12-09)
+# Order 26 · SENT 2026-12-09
 
 Book 6, Chapters 25-40. 51 pictures.
 
