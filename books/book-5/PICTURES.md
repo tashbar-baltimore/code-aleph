@@ -61,7 +61,7 @@ Collected from each chapter's Pictures section. Boys and men only, modest, koshe
 
 ## Chapter 15: Flashback: The Gate
 1. Two-page spread: June 1967, a very narrow alley between old houses ending at the huge golden stones of the Kosel, close enough to touch, small green plants in the cracks; dusty young soldiers stand and sit along the wall, some with foreheads on the stones, some davening; in front, a young soldier, Binyamin, sits on the ground with his torn shirt collar in his hands.
-2. Small: two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small square of gray cloth tied with string into the other's open palm.
+2. Small: two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small knot of white cloth into the other's open palm.
 3. Small, last page: narrow stone steps in an empty alley; a smiling man in a tan jacket with many pockets, a camera around his neck and a ring of keys on his belt, steps out of a doorway.
 
 ## Chapter 16: Blink

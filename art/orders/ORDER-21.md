@@ -254,7 +254,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Young Binyamin (Book 5 flashbacks, June 1967, 28, already a man; ref ca-cast-book5-1967, left, from order 24): tall, strong, big hands, short dark hair, light stubble, paratrooper uniform and a red beret, a small knitted kippah under it; dusty.
 
-The picture: Two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small square of gray cloth tied with string into the other's open palm.
+The picture: Two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small knot of white cloth into the other's open palm.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

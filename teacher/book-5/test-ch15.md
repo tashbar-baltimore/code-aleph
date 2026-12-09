@@ -19,7 +19,7 @@ Warm-up words: שְׁאֵרִית, נִשְׁאַר, יֶתֶר, נוֹתַר, �
 ---
 **Answer key**
 1. He tore it. When a Jew sees the place of the Beis HaMikdash in ruins, he tears his shirt, like for someone who has died. (Reb Shmuel taught him this.)
-2. The small gray cloth bundle tied with string, with Key 5 inside (a ה on its head). (Yonasan had taken it, so that if Binyamin fell, the Key would not fall with him.)
+2. Key 5 (a ה on its head), tied up in Yonasan's handkerchief from his shirt pocket. (It fell out when Binyamin fell in the trench; Yonasan picked it up in the dark to keep it safe, and then went first. "Then a friend will carry it.")
 3. leader
 4. גָּאַל  (careful: גָּדַל is "grow up", גָּמָל is "camel")
 5. מַעֲלָה  (careful: מַעַל is "above", מַעֲשֶׂה is "deed")
