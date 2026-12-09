@@ -19,7 +19,7 @@ Warm-up words: מַפְתֵּחַ, סוֹד, אוֹצָר, מִכְתָּב, ש�
 ---
 **Answer key**
 1. A tiny letter (מִכְתָּב), rolled up, with a string around it. (It was old yellow leather. It said to come to the fortress before the winter.)
-2. Grell (גְּרֶל), a very tall man in a long coat and a hat. Kivi saw the white scar on his hand. (He was watching the raven fly north. Then he looked up at Kivi.)
+2. Grell (גְּרֶל), a very tall man in a long coat and a hat. Kivi saw the white scar on his hand, the same hand he saw by the Kosel on Shavuos. (He followed the raven north with a little red light. Then he looked up at Kivi and touched his hat.)
 3. winter
 4. מִבְצָר  (careful: מִכְתָּב is "letter", מִשְׁפָּט is "judgment, law")
 5. עוֹרֵב  (careful: עֶרֶב is "evening", עוֹר is "skin, leather")
