@@ -18,7 +18,7 @@ Warm-up words: נָגַף, רָפָה, בֶּרֶךְ, פַּחַד, אַרְג�
 
 ---
 **Answer key**
-1. The little leather bag (with the letter) and the gold. (He said, "I rebelled." Rabbi Aharon said he was clean in his eyes, but the gold must go back to the man.)
+1. The little black leather bag (with the letter) and the gold. (At the corner the night before, he had turned right, home, not to the white house. He said, "I rebelled." Rabbi Aharon said he was clean in his eyes, but the gold must go back to the man, and not by Nissim alone.)
 2. He tore it in two. He put one half in his shoe and threw the other half to Yosef. (He shouted: "Half a letter is nothing! No one can read half!")
 3. clean (innocent)
 4. מָרָה  (careful: מוֹרֶה is "teacher", מַר is "bitter")
