@@ -89,13 +89,13 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 
 ## Chapter 19: Dod Eitan Is Hurt
 1. A kitchen in the morning: a boy with his head down on his arms on the table, crying; a thin boy standing behind him with a hand on his back; an old man with a white beard taking off his glasses; plates of cold eggs.
-2. Night: a boy at a little desk holding a page of a small open book up to a lamp; tiny points of light shine through the margin of the page like stars.
+2. A dim room, curtains drawn against bright daylight: a boy at a little desk holding a page of a small open book up to a lamp; tiny points of light shine through the margin of the page like stars.
 3. Small: a hand wrapped in a white bandage, the fingertips just showing.
 
 ## Chapter 20: Pinholes of Light
-1. A kitchen table in the morning: a lamp pulled low on its chain; one boy holding up a page of a small book in front of the lamp, another boy looking through it, a third turning pages by the corner, a boy with glasses writing on a long strip of paper; an old fisherman pointing with his finger.
+1. A kitchen table in the afternoon: a lamp pulled low on its chain; one boy holding up a page of a small book in front of the lamp, another boy looking through it, a third turning pages by the corner, a boy with glasses writing on a long strip of paper; an old fisherman pointing with his finger.
 2. Close: a page held to a lamp, the print showing through backwards, and a few tiny points of light in the white margin.
-3. Small: an empty bedroom with a neatly made bed, an open window, and a folded paper on the pillow.
+3. Small: an empty bedroom with a neatly made bed, an open window with a curtain blowing, and a folded paper on the pillow.
 
 ## Chapter 21: Saba Benny's Choice
 1. Dusk on an empty beach: a thin boy at the edge of the water, holding a flashlight high over his head; far out on the dark water, a small rowing boat with one old man in it, the oars still.

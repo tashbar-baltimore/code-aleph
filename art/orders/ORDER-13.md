@@ -530,7 +530,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 
-The picture: Book 4: Kivi is 11. Night: a boy at a little desk holding a page of a small open book up to a lamp; tiny points of light shine through the margin of the page like stars. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11. A dim room, curtains drawn against bright daylight: a boy at a little desk holding a page of a small open book up to a lamp; tiny points of light shine through the margin of the page like stars. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -566,7 +566,7 @@ Who is in it (keep their faces and looks exactly; where the picture below gives 
 - Saba Benny (62, fisherman of Nahariya; ref ca-cast-book4-friends, right, from order 3): big, gray beard, deep-tanned face, white kippah, old fisherman's cap over it when at sea, fisherman's vest, rope-scarred hands.
 - Shimmy (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
 
-The picture: Book 4: Shimmy is 11. A kitchen table in the morning: a lamp pulled low on its chain; one boy holding up a page of a small book in front of the lamp, another boy looking through it, a third turning pages by the corner, a boy with glasses writing on a long strip of paper; an old fisherman pointing with his finger. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Shimmy is 11. A kitchen table in the afternoon: a lamp pulled low on its chain; one boy holding up a page of a small book in front of the lamp, another boy looking through it, a third turning pages by the corner, a boy with glasses writing on a long strip of paper; an old fisherman pointing with his finger. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 
@@ -598,7 +598,7 @@ Cinematic middle-grade adventure illustration: a rich, detailed digital painting
 
 No words, letters or numbers anywhere, not on signs, books, screens, clocks, license plates or wrappers: where writing would be, leave a plain blank shape, and the designer sets the real letters. Boys and men only, also in the background. Boys wear a kippah and white tzitzis strings, with neat hair and modest clothes. Men have a beard, with a kippah or black hat (the Gray Coat and Mr. Thorne excepted, as described; police officers, pilots, soldiers and other men in uniform may be clean-shaven, with a uniform cap and no badge text). No magic symbols, no glowing spells, no church spires or steeples, no other religions' symbols, no Divine Name, no brands or logos. Largest size the tool gives.
 
-The picture: An empty bedroom with a neatly made bed, an open window, and a folded paper on the pillow.
+The picture: An empty bedroom with a neatly made bed, an open window with a curtain blowing, and a folded paper on the pillow.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

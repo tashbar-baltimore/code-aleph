@@ -14,7 +14,7 @@ Warm-up words: חָלָה, הוֹשִׁיעַ, כֹּחַ, נִשְׁבַּע, �
 
 4. Circle the Hebrew word for **one time (once)**:    פֶּתַח    ·    פַּעַם    ·    פַּר
 
-5. Picture: *an empty bedroom with a neatly made bed, an open window, and a folded paper on the pillow.* Circle the word for the bed:    מַטֶּה    ·    מַפָּה    ·    מִטָּה
+5. Picture: *an empty bedroom with a neatly made bed, an open window with a curtain blowing, and a folded paper on the pillow.* Circle the word for the bed:    מַטֶּה    ·    מַפָּה    ·    מִטָּה
 
 ---
 **Answer key**
