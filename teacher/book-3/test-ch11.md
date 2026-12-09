@@ -18,7 +18,7 @@ Warm-up words: מוֹרֶה, תַּלְמִיד, כָּתַב, לָשׁוֹן, �
 
 ---
 **Answer key**
-1. The sea at night is not a swimming pool. Strong men have gone in and not come out. (The police have a boat. Our job is to stay alive and out of the way.)
+1. The sea at night is not a swimming pool. Strong men have gone in and not come out. (The police have a boat, lights and radios: that is their job. Ours is to stay alive. Nobody can chase a boat by swimming.)
 2. תַּחַת הָעוֹר, "under the leather." He held the binoculars backward on Shimmy's photo of the case. (Each flower was a letter.)
 3. cold
 4. בַּרְזֶל  (careful: בְּרִית is "covenant", בָּשָׂר is "meat")
