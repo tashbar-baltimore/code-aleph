@@ -19,7 +19,7 @@ Warm-up words: בֶּרֶךְ, פַּחַד, מִשְׁקָל, בָּזַז, פ�
 ---
 **Answer key**
 1. A big white and yellow bird with a face like a heart. (Ezra said it is the guard of the Geniza: it eats mice, and mice eat books. People who heard its voice in the dark thought it was a snake.)
-2. Someone below untied it and pulled it away from the wall. It fell with a crash, and a man ran down the stairs. (Now four of them stood high up in the wall, in the dark, with no ladder.)
+2. Someone below pulled its feet away from the wall until the little rope at its top tore. It fell with a crash like thunder, and a man ran down the stairs. (Now four of them stood high up in the wall, in the dark, with no ladder.)
 3. saying, word
 4. שָׁפָל  (careful: שָׁלָל is "loot", שָׁפַךְ is "pour, spill")
 5. צִפּוֹר  (careful: צָפוֹן is "north", צִפָּה is "overlay, coat")
