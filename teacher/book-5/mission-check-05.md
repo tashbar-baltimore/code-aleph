@@ -43,5 +43,5 @@ Name: ______________________
 6. blessing
 7. brave
 8. A pasuk: "The stone that the builders rejected has become the head of the corner." Binyamin Sela carved it in 1967 (ב.ס. 1967).
-9. Three men with a truck and a little crane, sent by the man in the gray cap. They wore orange vests like city workers, so people thought the city came to fix something. (The city said no city truck worked there that night.)
+9. Three men with a truck and a little crane, with a fourth man in a gray cap who only pointed (a tall man in a gray coat paid them). They wore orange vests like city workers and had a paper from the city, so people thought the city came to fix something. (The city said no city truck worked there that night.)
 10. "Every Jew has a share in Yerushalayim." (The old man on the hill, Shavuos 1967, Chapter 25.)
