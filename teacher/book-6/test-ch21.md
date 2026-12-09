@@ -4,7 +4,7 @@ Name: ______________________
 
 Warm-up words: שׁוּעָל, הוֹכִיחַ, נָכְרִי, יָשָׁר, גַּל, טַל, נָע, מָעוֹז, נָצַר, אוּלָם, סַף, שְׁבִיעִי, פָּרַץ, אָבָה, הֵרִיעַ, הִדִּיחַ, מַלְכוּת, מֶרְכָּבָה, אֱנוֹשׁ, דֶּבֶר
 
-1. Before davening, Kivi told Zeidy something that frightened him, without being asked. What was it, and what did Zeidy call it?
+1. Before davening, Kivi told Zeidy two things that frightened him, without being asked. What was the second one, and what did Zeidy call it?
    ______________________________________________
 
 2. Line ג of the strip says: go to the place where the sky gives water and the enemy is thirsty. What place is that, and who figured it out?
@@ -18,7 +18,7 @@ Warm-up words: שׁוּעָל, הוֹכִיחַ, נָכְרִי, יָשָׁר, �
 
 ---
 **Answer key**
-1. Kivi was afraid of the last line: "Only one the Collector knows will open the door." He thought it meant him. Zeidy called telling it a small victory (נִצָּחוֹן קָטָן): a boy who says what he is afraid of is already less afraid. (And a true thing is something to know, not something to fear.)
+1. Kivi was afraid of the last line: "Only one the Collector knows will open the door." He was afraid it meant Zeidy. (The first thing: the weak glow of the ד key, which turned out to be nothing.) Zeidy called telling it a small victory (נִצָּחוֹן קָטָן): a boy who says what he is afraid of is already less afraid. (And a true thing is something to know, not something to fear.)
 2. A cistern (בּוֹר), a big pit cut in the rock where the rain water is kept. Dod Eitan said it, from his bed. (Old fortresses on mountains had no river.)
 3. fourth
 4. שְׁלִישִׁי  (careful: שָׁלוֹשׁ is "three", שָׁלוֹם is "peace")
