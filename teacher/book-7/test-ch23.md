@@ -18,7 +18,7 @@ Warm-up words: רִחַם, חָמַל, עִוֵּר, דִּמְעָה, שָׁב�
 
 ---
 **Answer key**
-1. A key is for finding something hidden. Doing is not hidden from anyone, so there is no key for doing. (Zeidy: Mr. Thorne is like a blind man with a candle in his hand.)
+1. A key is for finding something hidden. Doing is not hidden from anyone, so there is no key for doing. (Zeidy: Mr. Thorne is like a blind man with a candle in his hand. Later, when Noam lifts his hands off the stone without pulling it, Zeidy says that was the eighth word: no Key, only doing.)
 2. From the ninth, last high window, the one closest to the east. It fell on one floor stone in front of the place where the Torah is read: the heart of the shul, over the room with no door. (It comes only in winter, at that hour of the morning.)
 3. eighth
 4. תְּשִׁיעִי  (careful: תֵּשַׁע is "nine", שְׁבִיעִי is "seventh")
