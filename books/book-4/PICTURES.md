@@ -195,4 +195,4 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 ## Chapter 40: Six Tammuz
 1. A long table from a kitchen out onto a porch at sunset, full of food and people: an old gray-bearded fisherman standing and speaking; an old man with a white beard; men and boys listening.
 2. A thin boy with a black knitted kippah opening a small dark blue notebook, smiling, a silver whistle on a cord around his neck; an old fisherman beside him.
-3. Night: a boy with wavy brown hair (no glasses) sitting up in bed in the moonlight, holding up a small shining gold shape between his fingers (no letter shown; the designer adds it).
+3. Night: a boy with wavy brown hair (no glasses) sitting up in bed in the moonlight, holding up a small black card with a shining gold shape in its middle (no letter shown; the designer adds it).

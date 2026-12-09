@@ -620,7 +620,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Kivi (8 in Book 1; ref ca-cast-boys, left): slim boy, wavy brown hair, big brown eyes, small navy kippah, long red knitted scarf, dark navy wool peacoat, dark pants, brown lace-up boots, white tzitzis strings at his hips.
 
-The picture: Book 4: Kivi is 11. Night: a boy with wavy brown hair (no glasses) sitting up in bed in the moonlight, holding up a small shining gold shape between his fingers (no letter shown; the designer adds it). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Kivi is 11. Night: a boy with wavy brown hair (no glasses) sitting up in bed in the moonlight, holding up a small black card with a shining gold shape in its middle (no letter shown; the designer adds it). It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

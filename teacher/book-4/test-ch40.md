@@ -19,7 +19,7 @@ Warm-up words: יְרִיעָה, כְּרוּב, תְּרוּמָה, נֶסֶך�
 ---
 **Answer key**
 1. A little stain of old honey from the plane. In it were four small letters his finger made: ת ק ו ה, תקוה (hope). ("It was with me always.")
-2. A gold letter ה, cut out of metal, the size of his thumb. (It was not there in the morning. Nobody knows yet who put it there.)
+2. A black card, the size of his hand, with one gold letter ה set into the middle. (It was not there in the morning. Nobody knows yet who put it there.)
 3. fine flour
 4. זָבַח  (careful: זָהָב is "gold", זָכַר is "remember")
 5. שֻׁלְחָן  (careful: שֶׁלֶג is "snow", שָׁלַח is "send")
