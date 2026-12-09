@@ -93,7 +93,7 @@ No words, letters or numbers anywhere, not on signs, books, screens, clocks, lic
 Who is in it (keep their faces and looks exactly; where the picture below gives other clothes or an older age, follow the picture):
 - Shimmy (8; ref ca-cast-boys, right): round face, round wire glasses, curly reddish-brown hair, big grin, gray hoodie, black kippah, dark pants, white tzitzis strings.
 
-The picture: Book 4: Shimmy is 11. A thin boy on a dark beach wiping his glasses on a wet shirt, smiling. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
+The picture: Book 4: Shimmy is 11. A round-faced boy in a dripping life vest on a dark beach, wiping his glasses on a wet shirt, smiling. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.
 
 Only the people this picture names are in it; add nobody else (a person whose things are named, like his coat or kitchen, is not there unless the picture says so).
 

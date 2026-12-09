@@ -50,7 +50,7 @@ Running looks: Kivi has no glasses (only Shimmy wears them); from Ch 24 Kivi wea
 ## Chapter 11: Into the Sea
 1. Night: five heads in life vests in a narrow channel of black water between two rocks, a rope running between them; all around their arms the water glows with soft blue sparks; above, the white cliff and stars.
 2. Inside a dark railway tunnel: a red-bearded man in a diver's watch standing in front of four boys with his arms out, a flashlight beam on him from a tall man in a long gray coat.
-3. Small: a thin boy on a dark beach wiping his glasses on a wet shirt, smiling.
+3. Small: a round-faced boy in a dripping life vest on a dark beach, wiping his glasses on a wet shirt, smiling.
 
 ## Chapter 12: Saba Benny's Silence
 1. Dawn on a porch above the sea: an old gray-bearded fisherman and a boy sitting side by side on the top step, shoulders touching; far up the coast, a thin old lighthouse on a dark point.

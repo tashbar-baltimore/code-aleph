@@ -18,7 +18,7 @@ Warm-up words: סֶלַע, סֻלָּם, רָם, כָּשַׁל, חוֹל, צָ�
 
 ---
 **Answer key**
-1. Shimmy's bag. It had pictures of every page (the two yellow pages with the secret message). (Gadi said: "A bag is a bag. Give it.")
+1. Shimmy's bag. It had pictures of every page (the two yellow pages with the secret message). (Gadi said: "Give it to him." "A bag is a bag.")
 2. Through the sea. They put on life vests, jumped into a pool in the rock, and held a rope through a narrow channel between two rocks, out to a little beach. (The water glowed blue around them.)
 3. dawn
 4. בָּרַח  (careful: בָּרָק is "lightning", בֵּרַךְ is "bless")
