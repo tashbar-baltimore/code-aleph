@@ -14,7 +14,7 @@ Warm-up words: רַכֶּבֶת, שְׁמֹנִים, שָׁבָה, שְׁבִי,
 
 4. Circle the Hebrew word for **huge**:    עֶצֶם    ·    עָצַר    ·    עָצוּם
 
-5. Picture: *a small rich room on a train; a boy with glasses holds a small blue notebook to his chest; across the table a man taps a row of six old keys with a silver ring.* Circle the word for a key:    מַפְתֵּחַ    ·    מַפָּה    ·    מִזְבֵּחַ
+5. Picture: *a small rich room on a train; a boy holds a small blue notebook to his chest; across the table a man taps a row of six old keys with a silver ring.* Circle the word for a key:    מַפְתֵּחַ    ·    מַפָּה    ·    מִזְבֵּחַ
 
 ---
 **Answer key**
