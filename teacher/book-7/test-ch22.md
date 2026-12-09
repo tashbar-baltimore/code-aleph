@@ -18,7 +18,7 @@ Warm-up words: מֵאֵן, חָפְשִׁי, פִּסֵּחַ, עָצוּם, ב�
 
 ---
 **Answer key**
-1. The listening device (the אֹזֶן). He put it inside the cloth of Ezra's bag at night while Ezra slept, and let everyone think Ezra was Mr. Thorne's man.
+1. The listening device (the אֹזֶן). He put it inside Ezra's bag at night while Ezra slept and closed it in with a small piece of purple cloth (he held that cloth up in the light), and let everyone think Ezra was Mr. Thorne's man.
 2. His little son Rafael was sick in his heart. The doctors could heal him only in a far land, and Nouri had no money. Mr. Thorne paid. (Rafael is well now. Nouri told the truth only after Mr. Thorne said: "What I cannot buy, I can burn.")
 3. pity, spare
 4. רִחַם  (careful: רָחַץ is "wash", רָחוֹק is "far")
