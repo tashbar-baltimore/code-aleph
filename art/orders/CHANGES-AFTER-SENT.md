@@ -1,0 +1,6 @@
+# Picture lines changed after their order was sent
+
+The image account must be told about these (send in one email, then mark SENT here).
+
+- b4-ch4-1, b4-ch7 picture (ORDER-12): changed in the Book 4 Ch 1-10 final round (Ch 4 at midday, not dawn; Ch 7 shows four boys); see ORDER-12.md.
+- b4-ch11-3, b4-ch19-2, b4-ch20-1, b4-ch20-3 (ORDER-13): changed in the Book 4 Ch 11-20 final round; see ORDER-13.md.
