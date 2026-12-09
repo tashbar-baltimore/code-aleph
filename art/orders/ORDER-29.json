@@ -1,0 +1,615 @@
+{
+ "number": "29",
+ "title": "Book 7, Chapters 1-27",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-7/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b7-ch1-1",
+   "line": "b7-ch1-1",
+   "where": "Ch 1 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Book 7: Kivi is 13, Shimmy is 13. The most exciting moment: inside a small old shul at night, an old black telephone on the wall with a big round clock above it; an old man with a white beard and a cane (Zeidy) holds the phone to his ear; at the long table a boy of 12 (Kivi, navy kippah) and a round-faced boy with glasses (Shimmy) stare at a yellow torn page in a white pouch lying beside a spilled cup of milk; a menorah with all its lights burning in the window behind them, snow falling outside; a long heavy coat hangs on a peg by the door. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch1-2",
+   "line": "b7-ch1-2",
+   "where": "Ch 1, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "From above, fresh deep footprints in the snow climbing the steps of the shul and turning left toward a small back door into a courtyard; none coming down."
+  },
+  {
+   "file": "ca-b7-ch2-1",
+   "line": "b7-ch2-1",
+   "where": "Ch 2 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Shimmy",
+    "Zeidy",
+    "Captain Adel"
+   ],
+   "desc": "Book 7: Kivi is 13, Shimmy is 13. The most exciting moment: an old man with a white beard (Zeidy) kneels by an old black wooden box in the corner of a small shul; he has just set a small cloth tzedakah pouch on its floor and the floor has dropped a finger's width, showing a dark slot; four old iron keys lie in a leather pouch in his hand; a boy of 12 (Kivi, navy kippah) and a round-faced boy with glasses (Shimmy) lean in; a tall young police officer with a big flashlight stands behind them. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch2-2",
+   "line": "b7-ch2-2",
+   "where": "Ch 2, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. Through a car's back window at night, in falling snow, a big white airplane climbing above rows of yellow lights; two boys' heads in the back seat look up at it. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch3-1",
+   "line": "b7-ch3-1",
+   "where": "Ch 3 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Book 7: Kivi is 13, Shimmy is 13. The most exciting moment: a kitchen at night lit by one candle; an old man with a white beard (Zeidy) watches as a boy of 12 (Kivi, navy kippah) turns three small brass letter-wheels on the front of a small red wooden box with brass corners; a round-faced boy with glasses (Shimmy) leans in from the other side; a father stands at the window in the dark. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch3-2",
+   "line": "b7-ch3-2",
+   "where": "Ch 3, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Inside the open box, a very old small round boy's cap with a few faded gold threads, a small siddur with cracked black leather corners, and a folded yellow letter."
+  },
+  {
+   "file": "ca-b7-ch4-1",
+   "line": "b7-ch4-1",
+   "where": "Ch 4 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: a hotel hall of white stone with copper lamps hanging from the ceiling; a boy of 12 (Kivi, navy kippah) has just turned around and stares at a very tall man in a long coat and hat climbing the stairs with his back to us, one big hand on the rail with a white lightning-shaped scar on its back; behind Kivi, an old man with a white beard and a cane (Zeidy) and a man with a short dark beard (Dod Eitan) at the front desk. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch4-2",
+   "line": "b7-ch4-2",
+   "where": "Ch 4, small",
+   "shape": "3:2",
+   "cast": [
+    "Ezra",
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. Inside a small stone building with a round roof, a deep square stone well with steps winding down around its sides, and in its middle a tall stone pillar marked with even lines like a measuring stick; four boys lean over the rail looking down. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch5-1",
+   "line": "b7-ch5-1",
+   "where": "Ch 5 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Zeidy",
+    "Yosef (1896)"
+   ],
+   "desc": "The most exciting moment: inside an old stone shul in 1896 Cairo, seen from below; high in a white wall is a square opening with no door, and a boy of 12 (Yosef, black kippah, long white shirt) stands at the top of a wooden ladder with a rope tied around him, a small candle on the edge of the opening, holding an open leather pouch from which a tiny gold key catches the light; at the foot of the ladder a small old man with a white beard (Rabbi Aharon) holds the rope with both hands; at the top of the stairs, a tall man dressed all in white with a white hat looks up at the opening. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch5-2",
+   "line": "b7-ch5-2",
+   "where": "Ch 5, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A dark small room seen by candlelight, piled from floor to ceiling with old torn pages, scrolls and broken books, Hebrew letters faintly visible on them."
+  },
+  {
+   "file": "ca-b7-ch6-1",
+   "line": "b7-ch6-1",
+   "where": "Ch 6 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Dod Eitan",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: the upper gallery of an old white synagogue with tall windows; a beam of low evening sun crosses a white wall, and on a stone under a sealed square opening tiny scratched Hebrew letters show as small shadows; a boy of 12 (Kivi, navy kippah) copies them with an old black pen onto the palm of his hand; beside him a thin older boy with very black eyes and a black kippah (Ezra) watches, and a man with a short dark beard (Dod Eitan) bends close. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch6-2",
+   "line": "b7-ch6-2",
+   "where": "Ch 6, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. From the boys' prayer below, looking up at the far side of the upper gallery, a very tall man in a long coat with one big hand on the wooden rail, the white lightning-shaped scar on the back of his hand, looking straight down. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch7-1",
+   "line": "b7-ch7-1",
+   "where": "Ch 7 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: a small dusty yellow courtyard behind an old white synagogue, one tall tree, a low round stone well with an old black iron rail around it; an old man with a white beard and a cane (Zeidy), a man with a short dark beard (Dod Eitan), two boys of 12 and 14 and a thin dark-eyed boy all lean over the rail looking down at a phone light shining on a thin stream of water coming out between two lower stones; behind them, in the iron of the back wall, a small gap, and a broken watch lying in the yellow dust where a boy stood a moment ago. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch7-2",
+   "line": "b7-ch7-2",
+   "where": "Ch 7, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An open small Chumash in an old man's hand, his finger under one line, and a boy's hand beside it with Hebrew letters written in pen on the palm."
+  },
+  {
+   "file": "ca-b7-ch8-1",
+   "line": "b7-ch8-1",
+   "where": "Ch 8 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan",
+    "Captain Adel"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: night in an old Cairo lane; through a narrow street hung with long cloths, a boy of 12 with a navy kippah a little crooked (Shimmy) walks out between two Egyptian police officers, both his hands and arms dyed deep purple; at a white police car by an old synagogue gate, a boy of 12 (Kivi) is already running toward him, while a boy of 14 (Noam), a man with a short dark beard (Dod Eitan) and an old man with a white beard (Zeidy) watch; a kind tired police captain with white hair over his ears and a star on his shoulder stands to one side. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch8-2",
+   "line": "b7-ch8-2",
+   "where": "Ch 8, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "From far away, a high old wall over the rooftops with one small closed window, and a tiny white light flashing between its wooden slats."
+  },
+  {
+   "file": "ca-b7-ch9-1",
+   "line": "b7-ch9-1",
+   "where": "Ch 9 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: at night, seen from a dark car across the road, the big lit window of a white stone mansion on the Nile; inside, a room of wood and old leather books; a heavy smiling-faced man in a blue shirt (Uncle Nouri), not smiling now, slips a thick white envelope inside his shirt; facing him, seen from behind in a tall leather chair, a man whose right hand rests on the desk with a silver ring with a black stone; in the dark car in the foreground, a boy of 12 (Kivi, navy kippah) lowers big binoculars, and a thin dark-eyed boy (Ezra) sits curled in the corner looking at his hands. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch9-2",
+   "line": "b7-ch9-2",
+   "where": "Ch 9, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "The Nile at night, wide and black, with small white-sailed boats with lanterns going upstream."
+  },
+  {
+   "file": "ca-b7-ch10-1",
+   "line": "b7-ch10-1",
+   "where": "Ch 10 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Yosef (1896)"
+   ],
+   "desc": "The most exciting moment: December 1896, night, an old Cairo lane lit only by the moon; a boy of 12 (Nissim, taller and stronger, black kippah) walks slowly out of a small side door of an old stone synagogue, holding a small black leather pouch close to his chest; in the shadow of the wall, an old small man with a white beard, a cane and a coat (Rabbi Aharon) holds back a boy of 12 (Yosef) with one hand on his shoulder. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch10-2",
+   "line": "b7-ch10-2",
+   "where": "Ch 10, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Daytime in the same synagogue's upper gallery; a big man with a wide red beard (the scholar from England) holds up a torn yellow page to the light with shaking hands, while men pass sacks of pages down a tall new ladder."
+  },
+  {
+   "file": "ca-b7-ch11-1",
+   "line": "b7-ch11-1",
+   "where": "Ch 11 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: night, a plain hotel room in Cairo lit by one lamp; three boys of 12 (Kivi, brown hair, navy kippah, red scarf; Noam with curly hair and a green jacket; Shimmy, round face, glasses, his hands and arms stained purple) and a thin boy of 12 (Ezra, very dark eyes, black kippah, white shirt) sit around a small table; Kivi slowly lays two torn yellow halves of an old page side by side so the jagged tear fits; a small, old black child's shoe lies on the table; an old man with a white beard (Zeidy) leans on the table to stand. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch11-2",
+   "line": "b7-ch11-2",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy"
+   ],
+   "desc": "Book 7: Shimmy is 13. Shimmy, wide-eyed and pale, holds up a tiny black round device between two fingers, with a tiny red light on it, next to an open brown leather bag with a purple thread hanging from its lining, one finger of his other hand on his lips; the other boys stare. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch12-1",
+   "line": "b7-ch12-1",
+   "where": "Ch 12 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14. The most exciting moment: evening, inside an old stone synagogue, upper gallery; a very tall light metal ladder leans against a high wall up to a small dark opening near the roof; a boy of 12 (Kivi, brown hair, navy kippah, red scarf) near the top, a rope tied around his waist, knees bent and shaking; a tall boy of 12 (Noam, curly hair, green jacket, a small head lamp) at the opening shines his light on a new white stone set in the hole with wet white mortar around it; far below, a strong man with a short dark beard (Dod Eitan) holds the rope with both hands and looks up; an old man with a white beard (Zeidy) and a small, very old man with a white beard and a string of keys around his neck (Mr. Levi) stand near him. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch12-2",
+   "line": "b7-ch12-2",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. In a courtyard at sunset, a tall wooden wind-catcher hood on the roof of an old house next to the synagogue, open toward the north; a thin boy (Ezra, dark hair, white shirt) points up at it while three boys look, their hair blown by a cool wind. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch13-1",
+   "line": "b7-ch13-1",
+   "where": "Ch 13 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shimmy",
+    "Kivi",
+    "Noam",
+    "Dod Eitan",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: night, inside a narrow, empty attic space between two old stone walls, lit by one head lamp; a big pale barn owl with a white heart-shaped face sits on an old wooden beam and hisses; a strong man with a short dark beard (Dod Eitan, ropes over his shoulder) holds the light; three boys of 12 (Kivi, brown hair, red scarf; Noam, curly hair, green jacket; Ezra, very dark eyes, white shirt), ropes around their waists, crouch in thick dust and stare up at it. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch13-2",
+   "line": "b7-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13. A thin yellow street cat leaps out of a small dark opening high in an old stone wall, over the shoulder of a boy with a red scarf (Kivi) on a tall metal ladder, while a strong man with a short dark beard just below him laughs. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch14-1",
+   "line": "b7-ch14-1",
+   "where": "Ch 14 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "The Gray Coat",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14. The most exciting moment: night, inside an old stone synagogue's upper gallery lit by one beam of light from high above; a tall boy of 12 (Noam, curly hair, green jacket, a loose rope at his waist) pulls against a hand on his arm beside a fallen metal ladder and an empty hanging rope; a very tall man in a long gray coat and a hat pulled low (Mr. Grell; a jagged white scar across the back of his right hand) holds Noam's arm with that hand and looks up into the light; far above, in a small opening in the wall, a strong man with a short dark beard (Dod Eitan) and a boy with a red scarf (Kivi) look down. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch14-2",
+   "line": "b7-ch14-2",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Ezra"
+   ],
+   "desc": "Book 7: Kivi is 13. A boy with a red scarf (Kivi) kneels in thick dust in a narrow attic and lays a phone flat on the floor, its light shining along a low stone wall covered in tiny scratched marks that cast long shadows (no readable letters), while a thin boy with very dark eyes (Ezra) leans close. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch15-1",
+   "line": "b7-ch15-1",
+   "where": "Ch 15 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "The dealer",
+    "Zeidy",
+    "Yosef (1896)"
+   ],
+   "desc": "The most exciting moment: 1896, morning, the stone courtyard of an old synagogue in Old Cairo; a boy of 13 (Nissim, tall, bare feet, torn shirt, a red mark on his cheek) sits on the stones and tears an old yellow page in two, holding one half low by his shoe; a boy of 12 (Yosef, thin, brown hair, little cap, long striped robe) turns to run; a man in a white suit with a purple cloth at his neck reaches for Yosef; an old man with a white beard, a dark robe and a cane (Rabbi Aharon) raises his cane and calls out; guards run in. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch15-2",
+   "line": "b7-ch15-2",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Night, a boy (Nissim) sits on the top step of a dark stone stairway going down under a poor house, knees under his chin, a small leather bag in his hand, looking at charcoal marks on the wall, one for each year's flood."
+  },
+  {
+   "file": "ca-b7-ch16-1",
+   "line": "b7-ch16-1",
+   "where": "Ch 16 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Noam"
+   ],
+   "desc": "Book 7: Noam is 14. The most exciting moment: morning, a small wooden room on a houseboat on the Nile; a tall boy of 12 (Noam, curly hair, green jacket) stands at a low barred window with one hand on his chest, watching tall Egyptian sailboats with one white sail glide past on a wide green river, the sun behind him casting the shadow of the bars on the water; behind him on a chair, bread, a cup of water and salt. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch16-2",
+   "line": "b7-ch16-2",
+   "where": "Ch 16, small",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "A very tall man in a long gray coat (Mr. Grell) stands bent in a low doorway and looks for a long time at the jagged white scar across the back of his right hand; a tiny purple thread shows at the bottom of his coat pocket. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch17-1",
+   "line": "b7-ch17-1",
+   "where": "Ch 17 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy",
+    "Mr. Thorne",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14. The most exciting moment: noon on a crowded bridge over the wide green Nile, cars and people everywhere, no shadows; a boy of 12 (Kivi, brown hair, navy kippah, red scarf), an old man with a white beard and a cane (Zeidy) and a strong man with a short dark beard (Dod Eitan) stand in the middle; a tall man with silver hair in a light linen suit (Mr. Thorne) holds a small bag in one hand, the stone in his heavy silver ring shining green in the sun; far down the bridge a tall boy (Noam, curly hair, green jacket) runs toward them; below on the river, a tall Egyptian sailboat with one white sail flies a small yellow flag on its mast. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch17-2",
+   "line": "b7-ch17-2",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Mr. Thorne"
+   ],
+   "desc": "Book 7: Kivi is 13. Mr. Thorne holds up a phone showing a photo of an old handwritten page close to Kivi's face, upside down (no readable marks), his finger on it as if reading. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch18-1",
+   "line": "b7-ch18-1",
+   "where": "Ch 18 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: a crowded, lamp-lit train dining car at dawn; a boy of 12 (Kivi, brown hair, navy kippah, red scarf) stands holding a seat, looking down at a black bag with a white stripe under the seat; behind him a soft hand with a silver ring and a deep red stone rests on his shoulder; a man in plain dark clothes and a hat is half hidden in the crowd; a strong man with a short dark beard (Dod Eitan) reaches toward Kivi through the people, three people away. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch18-2",
+   "line": "b7-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "From a train window at sunrise, green fields and palm trees end in one perfectly straight line, and on the other side, yellow desert to the sky."
+  },
+  {
+   "file": "ca-b7-ch19-1",
+   "line": "b7-ch19-1",
+   "where": "Ch 19 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Mr. Thorne"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: inside a small, rich, wood-paneled private room on a train, lit by a warm lamp; a boy of 12 (Kivi, brown hair, navy kippah, red scarf) sits stiffly, hands on his knees, a small blue notebook pressed to his chest; across a small table a tall man with silver hair in plain dark clothes (Mr. Thorne) taps a row of six old dark-silver keys with a silver ring; tiny marks glint inside each key (no readable letters); a tall man in black stands by the door facing it. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch19-2",
+   "line": "b7-ch19-2",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Dod Eitan",
+    "Captain Adel"
+   ],
+   "desc": "The door open; a calm police captain in a suit stands in it with two policemen, and in front of them a strong man with a short dark beard (Dod Eitan), white-faced, holds the boy tight. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch20-1",
+   "line": "b7-ch20-1",
+   "where": "Ch 20 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Yosef (1896)"
+   ],
+   "desc": "The most exciting moment: a boy of 12 (Yosef, thin, brown hair, a little cap, a long striped robe) sits in total darkness among heaps of old torn pages in a domed stone room; far above him one tiny white star shines through a narrow crack between the stones of the dome; his face is turned up to it, one tear on his cheek. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch20-2",
+   "line": "b7-ch20-2",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Noon light; thin gray smoke curls in through a small low opening in the outer wall and drifts over the piles of dry old pages, while the boy turns, alarmed."
+  },
+  {
+   "file": "ca-b7-ch21-1",
+   "line": "b7-ch21-1",
+   "where": "Ch 21 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "The Gray Coat",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13. The most exciting moment: a busy train station platform in the morning; police in plain clothes stand around two men in black and a very tall man in a long gray coat who limps; their hands are empty; behind them, the far window of the train car is open, and far away across green fields a man on a donkey rides off carrying something dark; a boy of 12 (Kivi, brown hair, navy kippah, red scarf) and a strong man with a short dark beard (Dod Eitan) watch from the train door. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch21-2",
+   "line": "b7-ch21-2",
+   "where": "Ch 21, small",
+   "shape": "3:2",
+   "cast": [
+    "Captain Adel"
+   ],
+   "desc": "A dark hotel room at night; light from the street falls on a middle-aged man with a gray mustache (Uncle Nouri) sitting on a chair by the window, a tear on his cheek, a small scrap of purple cloth on his knee; in the doorway, the outlines of a police captain, a strong man, and a boy. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch22-1",
+   "line": "b7-ch22-1",
+   "where": "Ch 22 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Ezra",
+    "Noam",
+    "Kivi",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: night, a hotel window; an old man with a white beard and a cane (Zeidy), an old caretaker with keys on a rope (Mr. Levi), a strong man (Dod Eitan) and four boys crowd close as one boy with glasses and a phone (Shimmy) holds two old building plans flat against the glass, one see-through over the other, street light shining through; under the middle of the drawing, faint gray lines show a small square room with no door (plain lines only, no letters or numbers readable). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch22-2",
+   "line": "b7-ch22-2",
+   "where": "Ch 22, small",
+   "shape": "3:2",
+   "cast": [
+    "Ezra"
+   ],
+   "desc": "A middle-aged man with a gray mustache and round belly (Uncle Nouri) holds up a small scrap of purple cloth in the light, his straw hat on his knees; a boy of 13 (Ezra) sits alone in the corner, looking at the floor. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch23-1",
+   "line": "b7-ch23-1",
+   "where": "Ch 23 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Ezra",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: early morning in an old stone shul in Cairo; a row of small high windows, and from the last one a single beam of purple light falls through the dusty air onto one worn white floor stone in front of the raised reading table; four boys in yarmulkes and a white-bearded old man with a cane (Zeidy) stand very still, looking at the round purple spot; an old caretaker with keys on a rope (Mr. Levi) looks up at the window, amazed (plain stones, no letters or writing). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch23-2",
+   "line": "b7-ch23-2",
+   "where": "Ch 23, small",
+   "shape": "3:2",
+   "cast": [
+    "Ezra",
+    "Captain Adel"
+   ],
+   "desc": "A boy of 13 (Ezra) gently straightens the straw hat on the head of his middle-aged uncle with a gray mustache (Uncle Nouri) at a hotel door at dawn; a tired, kind police officer in a plain coat (Captain Adel) waits on the stairs. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch24-1",
+   "line": "b7-ch24-1",
+   "where": "Ch 24 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Ezra",
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: a hotel room in late afternoon; a white-bearded old man with a cane (Zeidy) holds a small, very old leather account book open on a table; four boys lean in close, one pointing at a line written in small rounded letters among lines of plain handwriting; a strong man (Dod Eitan) holds up his forearm to show the length of a cubit (plain lines on the page, no letters or numbers readable). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch24-2",
+   "line": "b7-ch24-2",
+   "where": "Ch 24, small",
+   "shape": "3:2",
+   "cast": [
+    "Captain Adel"
+   ],
+   "desc": "A white car parked in a narrow old Cairo street, two plain-clothes police officers standing beside it; through the back window, a black case lies on the seat; in the background, the gate of an old stone shul. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch25-1",
+   "line": "b7-ch25-1",
+   "where": "Ch 25 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Zeidy",
+    "Yosef (1896)"
+   ],
+   "desc": "The most exciting moment: an old stone shul courtyard in Cairo long ago; black smoke rises over a high wall; a big city guard with a large mustache and a red cap climbs down a wooden ladder, helping a thin boy of 12 in a long striped robe (Yosef), who holds a wet cloth over his mouth; at the foot of the ladder, an old man with a white beard, a dark robe and a cane (Rabbi Aharon), sand on his hands, holds it steady; men with water jars run past (no letters or writing anywhere). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch25-2",
+   "line": "b7-ch25-2",
+   "where": "Ch 25, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Night, a small room with two candles; the old man with the white beard carefully coats a small wooden box with thick black pitch, while the boy in the striped robe watches; a small key lies on the table on a cloth, a hand-width apart from a torn old letter."
+  },
+  {
+   "file": "ca-b7-ch26-1",
+   "line": "b7-ch26-1",
+   "where": "Ch 26 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: a small underground stone room; a narrow shaft in the ceiling with pieces of polished copper set at angles, passing a beam of soft daylight down onto an old black iron door; in the door, in one row, seven small keyholes, each shaped like a different simple squiggle (not readable letters); two boys of 12-13 in yarmulkes, one with a rope tied around him, stare at the door, and a strong man with a climbing rope and flashlight stands behind them (no readable letters or writing). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch26-2",
+   "line": "b7-ch26-2",
+   "where": "Ch 26, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. Looking down into an old round stone well from above; a strong man with ropes climbs down first, a boy tied on climbs above him, and a second boy above that; at the top, two boys and a young plain-clothes policeman hold the rope, and an old man with a white beard sits on a chair nearby. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch27-1",
+   "line": "b7-ch27-1",
+   "where": "Ch 27 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Shimmy",
+    "Kivi",
+    "Noam",
+    "The Gray Coat",
+    "Mr. Thorne",
+    "Dod Eitan"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. The most exciting moment: a narrow, curved underground stone tunnel; at the far bend, a tall, thin man in a long gray coat (Grell) holds a flashlight, and a well-dressed man covered in dust, kneeling, with a ring on his finger (Thorne), holds open a small leather pouch of six small dark-silver keys; at the near end, by an old iron door, a strong man (Dod Eitan) stands in front of two boys, one of them (Noam) cupping his hands around his mouth to shout (no letters or writing anywhere). It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  },
+  {
+   "file": "ca-b7-ch27-2",
+   "line": "b7-ch27-2",
+   "where": "Ch 27, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Captain Adel",
+    "Zeidy"
+   ],
+   "desc": "Book 7: Kivi is 13, Noam is 14, Shimmy is 13. At the top of an old round stone well in a sunny courtyard, two boys and a young policeman lean over the edge, shouting down; an old man with a white beard leans on his cane beside them, calling into the well; more police officers run in through the gate. It is Chanukah time (winter): Cairo has mild sunny days and cool nights, light jackets, no heavy coats; Baltimore and Yerushalayim have cold nights and coats. No mosque, minaret, crescent or any other religion's building or symbol anywhere in view."
+  }
+ ]
+}
