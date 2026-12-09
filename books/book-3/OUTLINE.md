@@ -59,7 +59,7 @@ Every chapter has one wonder (listed under each chapter): Keeper craft (the iron
 
 ## Pesach and halacha in the story
 
-Bedikas chametz (Ch 6), biur chametz on Erev Pesach (Ch 16), the Seder (Ch 20), the second day of Yom Tov kept by the visitors from America while it is Chol HaMoed for the Israelis (Ch 21), Chol HaMoed travel (Ch 22-37), Shvi'i shel Pesach (Ch 38), Isru Chag (Ch 39-40). No phone or driving on Shabbos or Yom Tov; the chase stops for them, and that is part of the suspense.
+Bedikas chametz (Ch 6), biur chametz on Erev Pesach (Ch 16), the Seder (Ch 20), the second day of Yom Tov kept by the visitors from America while it is Chol HaMoed for the Israelis (Ch 21), Chol HaMoed travel (Ch 22-37), Shvi'i shel Pesach (Ch 38), Motzei Yom Tov and Erev Shabbos (Ch 39), Sunday morning after Shabbos (Ch 40, the flight home; never a flight on Shabbos). No phone or driving on Shabbos or Yom Tov; the chase stops for them, and that is part of the suspense.
 
 ## Depth pass (Builder-HZPD, 2026-12-03; binding for every chapter of this book)
 
@@ -236,7 +236,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** The desert night sky: more stars than Saadia can count. His father steers by them, as Jews of the desert always did.
 
 ### 14. Peppermint
-- **What happens:** At the hospital, Mr. Thorne visits with flowers and an offer to help with the police. Kivi smells peppermint again and decides it means nothing. Saba wakes: "רַק אַתֶּם" (only you): the police must hear everything about the theft, but the Keepers' trail is for Zeidy, Dod Eitan and the boys, never for a stranger, however kind.
+- **What happens:** At the hospital, Mr. Thorne visits with flowers and an offer to help with the police. Shimmy reaches for a peppermint, sees Dod Eitan's look, asks "Is it kosher for Pesach?", and puts it back. Kivi turns Yechiel's phone face down when Thorne looks at it. Kivi smells peppermint again (Thorne is eating one) and decides it means nothing. Saba wakes: "רַק אַתֶּם" (only you): the police must hear everything about the theft, but the Keepers' trail is for Zeidy, Dod Eitan and the boys, never for a stranger, however kind.
 - **Cliffhanger:** With a shaking hand Saba writes one word on the back of a get-well card, and falls asleep before he can explain it.
 - **New words (4):** רַק, אַתֶּם, מָתַי, מַדּוּעַ
 - **Review words:** פִּתְאֹם, נָגַע, שָׁבַר, רֵיק, הֵיכָל, סָגַר, בַּרְזֶל, מַעַל, קַר, עָפָר, יָרֵא, שָׁלָל, לָכַד
@@ -296,7 +296,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 
 ### 21. Second Day
 - **What happens:** For Noam and Yechiel it is Chol HaMoed; for Kivi, Shimmy and Zeidy it is the second day of Yom Tov. They cannot drive, so they learn the note line by line. It points to water in the desert, a cave above it, the place where David hid.
-- **Cliffhanger:** Motzei Yom Tov, Zeidy's phone rings. A quiet voice: "Thank you for the sefer, boys. My man is already on the road."
+- **Cliffhanger:** Yom Tov flows straight into Shabbos (candles lit before sunset, no break). Motzei Shabbos, after Havdalah, Zeidy's phone rings. A quiet voice: "Thank you for the sefer, boys. My man is already on the road."
 - **New words (4):** אוֹ, בְּלִי, לָכֵן, יַעַן
 - **Review words:** חַם, לְאַט, סָבִיב, תַּחַת, רַק, אַתֶּם, מָתַי, מַדּוּעַ, פָּנָה, נֶגֶד, בֵּין, עַתָּה, מוֹעֵד, קִדֵּשׁ, בֵּרַךְ, אָמֵן
 - **Code:** Decoding the note. Every word in it is already in the Notebook.
@@ -319,7 +319,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** The plane: an iron bird with its seats taken out, a hundred people sitting on the floor.
 
 ### 24. Ein Gedi
-- **What happens:** Dod Eitan reverses out of the trap. Ein Gedi: the waterfall pouring, ibex on the rocks, the bones of an animal by the path. Zeidy waits at the ranger station with a ranger and calls the police. The Gray Coat's men are already on the lower trail. Dod Eitan and the boys go up a side path Yechiel spots by watching the birds.
+- **What happens:** Dod Eitan reverses out of the trap. Ein Gedi: the waterfall pouring, ibex on the rocks, the bones of an animal by the path. Zeidy waits at the ranger station with a ranger and calls the police. The Gray Coat's men are already on the lower trail; the gray car turns and speeds away south ahead of them, never passing them. The police stop and hold the two men on the main path. Yechiel spots a side path by watching the birds; Gidon checks by radio and binoculars that it is clear, gives everyone a helmet, and they climb with one hand on a fixed chain hand-line. Dod Eitan, with his hurt arm, climbs last with his good hand on the chain; if it is not enough, he waits below. The chain ends for a few steps by the falls.
 - **Cliffhanger:** Above the waterfall, Kivi's foot slides off the wet rock.
 - **New words (4):** שָׁפַךְ, חָזַק, עֶצֶם, נָס
 - **Review words:** צִוָּה, עוֹר, כִּסָּה, בְּרִית, שֶׁקֶל, קָהָל, בָּכָה, חִנָּם, אוֹ, בְּלִי, לָכֵן, יַעַן, כָּבוֹד, בְּכוֹר, עָנָה, שָׁכַב
@@ -394,7 +394,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** The arrows are not painted. Saba scratched them into the rock, and they show only at dawn, when the low sun throws shadows into the scratches.
 
 ### 33. Down the Rope
-- **What happens:** The crack behind the nest is too narrow for a man. The ranger, who rappels to vulture nests for his work, puts Kivi in a harness and helmet; he and Dod Eitan hold the rope. Kivi is more afraid of heights than of anything, and for the first time he says so out loud. He davens, and goes. Halfway down, the wind turns him around.
+- **What happens:** The crack behind the nest is too narrow for a man. The ranger, who rappels to vulture nests for his work, puts Kivi in a harness and helmet on two ropes; each rope is tied to a rock, and he and Dod Eitan each hold one as well. Noam goes to the ambulance with a medic; Zeidy stays at the lookout with a policeman. Dod Eitan calls the police officer first, who says clearly: "Go. The road is closed. A patrol is climbing to you." Kivi is more afraid of heights than of anything, and for the first time he says so out loud. He davens, and goes. Halfway down, the wind turns him around.
 - **Cliffhanger:** A vulture lands one meter away, its wings wider than Kivi is tall.
 - **New words (4):** נָא, אֲבָל, בַּד, חָיָה
 - **Review words:** מִכְתָּב, רָחוֹק, נָסַע, יַחְדָּו, פָּנָה, נֶגֶד, בֵּין, עַתָּה, פֶּן, אָהַב, שָׁפַט, הִיא, גּוֹרָל, אָסַף, כַּמָּה, סָבַב, אָדֹם, בַּעַד
@@ -434,7 +434,7 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** Saadia in 1979 at the same nest, with the same family of vultures: they come back to the same cliff for years (real).
 
 ### 38. The Song at the Sea
-- **What happens:** Shvi'i shel Pesach in Rosh HaAyin. Saba reads about the sea splitting; Zeidy tells the boys what Chazal say about a simple maidservant at the sea who saw more than prophets. After the last day of Yom Tov (the visitors keep two days), the Collector calls to gloat. Kivi hears a ring tap on a table. Zeidy: "A Key can be won back. A boy cannot."
+- **What happens:** The day after Gamla (Erev Shvi'i shel Pesach) they are back in Rosh HaAyin. Shvi'i shel Pesach in Rosh HaAyin. Saba reads about the sea splitting; Zeidy tells the boys what Chazal say about a simple maidservant at the sea who saw more than prophets. After the last day of Yom Tov (the visitors keep two days), the Collector calls to gloat. Kivi hears a ring tap on a table. Zeidy: "A Key can be won back. A boy cannot."
 - **Cliffhanger:** Saba Saadia sends for Kivi: he wants to see him alone.
 - **New words (5):** שִׁפְחָה, שׁוֹר, פַּר, מִשְׁכָּן, טָמֵא
 - **Review words:** חַי, עוֹד, אָנֹכִי, הִגִּיד, כָּבוֹד, בְּכוֹר, עָנָה, שָׁכַב, הִשְׁתַּחֲוָה, גֵּר, עִבְרִית, כַּאֲשֶׁר, עָוֹן, אַתְּ, זָרַע, קֶבֶר, כִּתָּה
@@ -442,15 +442,15 @@ Every chapter opens in the middle of something and ends on a cliffhanger. Flashb
 - **Wonder:** Shvi'i shel Pesach. Saba Saadia leins the Song at the Sea in the old Yemenite tune his father sang in the plane.
 
 ### 39. What Saba Kept
-- **What happens:** Saba gives Yechiel the sefer to guard: a mitzvah and a job for life. Yechiel becomes a Keeper in training. To Kivi, Saba says the Key is not the treasure; the treasure is what it opens, and the Collector cannot read the door.
-- **Cliffhanger:** At the farewell, Mr. Thorne appears with a gift for the boys: a beautiful old book. Kivi feels cold, and does not know why.
+- **What happens:** Motzei Yom Tov, Saba gives Yechiel the sefer to guard: a mitzvah and a job for life. Yechiel becomes a Keeper in training. To Kivi, Saba says the Key is not the treasure; the treasure is what it opens, and the Collector cannot read the door.
+- **Cliffhanger:** At the farewell in the garden on Erev Shabbos morning (the flight is Sunday morning, after Shabbos), Mr. Thorne appears with a gift for the boys: a beautiful old book, which he tucks into Kivi's hands (no ring tap). Kivi feels cold, and does not know why.
 - **New words (2):** מִצְוָה, בַּעַל
 - **Review words:** צִוָּה, עוֹר, כִּסָּה, בְּרִית, שָׁפַךְ, חָזַק, עֶצֶם, נָס, סָבַב, אָדֹם, בַּעַד, חֶסֶד, פָּקַד, ־ָן, שִׁפְחָה, שׁוֹר, פַּר, מִשְׁכָּן, טָמֵא
 - **Code:** none
 - **Wonder:** Saba's gift for Yechiel: the silver filigree case, and a magnifying glass to read it.
 
 ### 40. On Wings of Eagles
-- **What happens:** Ben Gurion airport. Mr. Thorne waves from the crowd. The plane takes off, and this time Kivi looks out of the window at the land below. Saba's round loaf in his bag.
+- **What happens:** Sunday morning, after Shabbos: Ben Gurion airport. Mr. Thorne waves from the crowd. The plane takes off, and this time Kivi looks out of the window at the land below. Saba's round loaf in his bag.
 - **Cliffhanger:** In the seat pocket: a black card with a gold ד, and one word on the back: רַעַם (thunder).
 - **New words (2):** רַעַם, כִּכָּר
 - **Review words:** נִמְלַט, רָדַף, קָרוֹב, מִהֵר, קֶרֶב, בִּלְתִּי, אַיֵּה, נָא, אֲבָל, בַּד, חָיָה, זָרַע, קֶבֶר, כִּתָּה, מִצְוָה, בַּעַל
