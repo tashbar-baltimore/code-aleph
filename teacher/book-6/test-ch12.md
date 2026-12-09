@@ -19,7 +19,7 @@ Warm-up words: קִרְיָה, נָוֶה, צָעַק, עֵדֶר, הִשְׁכ�
 ---
 **Answer key**
 1. He put his face close and breathed warm air on the wall. White frost came up, and the letters stayed blue inside the white. (When the white went away, the letters went with it.)
-2. Mice, many of them, all at once, like a flock. They ran to the corner, into the dark. (Then the roof split. Dod Eitan pulled everyone to the strong corner wall.)
+2. Mice, many of them, all at once, like a flock that sees a wolf. They did not run outside; they ran into the corner. (Then the roof split. Dod Eitan pulled everyone into the strong corner, and the corner wall saved them.)
 3. peg
 4. פִּנָּה  (careful: פָּנִים is "face", פֶּה is "mouth")
 5. בְּרִיחַ  (careful: בָּרַח is "run away", בְּרִית is "covenant")
