@@ -18,7 +18,7 @@ Warm-up words: הִשְׁכִּים, גְּדִי, מָדַד, מָחֳרָת, �
 
 ---
 **Answer key**
-1. Forty feet (a man's steps; that is how people measured long ago). He started by the seventh pillar, the one nearest the door, and walked while Noam counted out loud. At forty he stopped on the threshing floor (גֹּרֶן).
+1. Forty feet (a man's steps; that is how people measured long ago). He started on the doorstep (סַף) of the hall, by the seventh pillar, and walked out into the courtyard while Noam counted out loud. At forty he stopped on the threshing floor (גֹּרֶן).
 2. Mr. Thorne told him to stand by the wall with his strong flashlight. When the threshing floor turned, the stone under Noam's feet dropped, and he fell into deep dark water. (Thorne stood close by, with a hand on a stone of the wall.)
 3. grain
 4. שְׂעֹרָה  (careful: שֵׂעָר is "hair", שַׁעַר is "gate")
