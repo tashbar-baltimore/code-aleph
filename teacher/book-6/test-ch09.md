@@ -18,7 +18,7 @@ Warm-up words: לְאֹם, רָצָה, זָר, שָׂחַק, שׁוּעָל, ה�
 
 ---
 **Answer key**
-1. In a small cloth bag under Kivi's tzitzis, close to his heart. In the box was a small, smooth black stone from the river. (It was as heavy as three keys.)
+1. In a small cloth bag in the pocket of Kivi's old coat, on the wall of the boys' room. He put them there before Shabbos and did not touch them on Shabbos; after havdalah he put the bag under his tzitzis. In the box was a small, smooth black stone from the river. (It was as heavy as three keys.)
 2. Many small red paths (goat paths) between the green mountains. They stood up like little walls and made shadows. (Only one path went up to the red tower. By it were five letters: י ז כ פ א, which in the Keepers' code say מַעֲלוֹת.)
 3. measure
 4. הִשְׁכִּים  (careful: שָׁכַב is "lie down", שָׁכַח is "forget")
