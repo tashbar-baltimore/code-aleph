@@ -19,7 +19,7 @@ Warm-up words: עָבַר, גְּבוּל, נָטָה, דָּרַךְ, מַלְ�
 ---
 **Answer key**
 1. It is the border (גְּבוּל). Past it, the tunnels go under the holy place, the Har HaBayis. A Keeper never goes there: not for a Key, not for a treasure.
-2. A sudden hard rainstorm up in the city, and somebody opened the old sluice gate that holds back the big water.
+2. A sudden hard rainstorm up in the city, and somebody opened the old water gate (sluice gate) that holds back the big water.
 3. smell
 4. אַף  (careful: אַל is "don't", אָב is "father")
 5. מַקֵּל  (careful: מָקוֹם is "place", מֶלֶךְ is "king")

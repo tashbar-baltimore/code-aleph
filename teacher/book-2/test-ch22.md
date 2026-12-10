@@ -19,7 +19,7 @@ Warm-up words: אִשָּׁה, בַּת, אָחוֹת, קָרָא, אֶלֶף, �
 ---
 **Answer key**
 1. Everybody in the shul in pajamas. (It made Ari smile a little.)
-2. Soft white dust. It came from the giant cave (an old quarry) under the Old City. (Yair dropped his siddur by Benny's feet and rubbed some off with his fingers.)
+2. Soft white dust. It came from the giant cave (an old quarry) under the Old City. (Yair crouched by Benny's feet and touched the floor, and the dust came off on his fingers.)
 3. stand
 4. הֵם  (careful: הוּא is "he", הַר is "mountain")
 5. אִישׁ  (careful: אֵשׁ is "fire", אִשָּׁה is "woman")

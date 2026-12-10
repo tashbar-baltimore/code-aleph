@@ -87,7 +87,7 @@ At the airport, Dod Eitan and Noam meet them; Ari is pale with bar mitzvah nerve
 - **Code:** a mini puzzle: which word did Zeidy change on the copy? The reader compares two lines.
 - **Wonder:** Zeidy taps Key 1 on the brass bed rail: it rings one thin, clear note, like a spoon on a glass. "Every Key sings its own note." (Paid off Ch 20, 33, 39.)
 
-### 3. The Map in the Scarf
+### 3. The Boy Who Carried the Light
 Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the dark, counting steps. After the war, Jews could not enter the Old City for 19 years, and the streets he knew were rubble. Only half the map is his; the other half went with "the boy who carried the light," Yosef Chai. The map's Hebrew labels show north (צָפוֹן) and the Hurva. The real map has a little tent (אֹהֶל) where the copy says שַׁעַר: in 1948, Reb Shmuel's bookbinder shop had a canvas awning, and the boys called it "the Ohel". Zeidy does not yet know if the shop still stands.
 - **Cliffhanger:** Dod Eitan reads a news alert: an old man's house in the Jewish Quarter was broken into last night. Yosef Chai Mizrachi.
 - **New:** עִבְרִי, יְהוּדִי, צָפוֹן, אַרְבָּעָה
@@ -95,7 +95,7 @@ Zeidy tells them a little: in 1948 he hid Key 2 under the Jewish Quarter, in the
 - **Code:** yes, the map's labels (north, four, the gate) placed on a simple drawing.
 - **Wonder:** Zeidy holds the map near the hot lamp: brown lines appear that were not there, a tiny ב beside the tent. Lemon-juice writing browns with heat. He also explains the glow paint from Ch 1.
 
-### 4. Flashback: The British Leave (May 13, 1948)
+### 4. Flashback: The Soldiers Leave (May 13, 1948)
 Mordechai, 11, and Yosef Chai, 12, watch the British soldiers march out of the Jewish Quarter at evening. Now the Quarter's few defenders stand alone, with the enemy army (אוֹיֵב, צָבָא) outside. Reb Shmuel the bookbinder pulls Mordechai into his cellar and shows him a small copper key with a ב on its head. "Can you keep a secret even when the sky is falling?"
 - **Cliffhanger:** a shell hits close by; the candle dies; in the dark, the old man presses the key into Mordechai's hand.
 - **New:** נְחֹשֶׁת, אוֹיֵב, צָבָא, חֲמִשָּׁה
@@ -111,7 +111,7 @@ Present. With Dod Eitan, the boys go to Yosef Chai's house in the Quarter; they 
 - **Code:** the password (the reader may guess; answer in Ch 6).
 - **Wonder:** Yosef Chai's door has an old glass pane, always a little foggy. Kivi notices faint marks in it (pay-off Ch 6).
 
-### 6. The Password
+### 6. The Word in the Glass
 Kivi notices what is on Yosef Chai's door: the word תִּקְוָה cut into the door glass (Yosef Chai cut it there after 1967, from the pasuk וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ), and a lamp that is always lit. He whispers to Zeidy: תִּקְוָה (hope). The door opens and the two old men hold each other and cry. Yosef Chai's half-map is safe: the thief missed it, because it is hidden where the two boys hid it in 1948, under the Hurva.
 - **Cliffhanger:** Yair, at the window, points: a tall man in a gray coat is standing on the roof across the alley, watching.
 - **New:** תִּקְוָה, אַתָּה, כֵּן, אַיִן
@@ -127,7 +127,7 @@ With Dod Eitan, the boys watch the Gray Coat from far off over the flat roofs of
 - **Code:** no (but a clue: the booking page).
 - **Wonder:** At dusk, thousands of bats pour out of a crack under an old dome and show the boys where Grell vanished: a hidden gap. (Bats sleep in old cisterns and cracks by day.)
 
-### 8. The Hurva
+### 8. The Shadow on the Step
 Noam catches Kivi's wrist. Next day, Benny gives the family a tour of the Hurva: built, burned, rebuilt (בָּנָה, חָדָשׁ). Kivi reads the stone plaque about 1948 and sees a tiny ב carved low on an old stone by the courtyard (חָצֵר) steps. Shimmy, chatting, tells Benny far too much.
 - **Cliffhanger:** the shamash mentions that "your guide" has booked a private visit to the old basement, tonight at eleven.
 - **New:** חָצֵר, עוֹלָם, בָּנָה, חָדָשׁ
