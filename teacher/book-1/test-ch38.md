@@ -19,7 +19,7 @@ Warm-up words: חוֹמָה, כְּלִי, אֹהֶל, מָלַךְ, מַטֶּ�
 ---
 **Answer key**
 1. Kivi lay flat on the bank and threw one end of his long red scarf across the ice. Grell grabbed it. Noam held Kivi's ankles, and they pulled.
-2. A plane ticket, Baltimore to Tel Aviv, for one month from today.
+2. A printed flight page (a plane ticket), Baltimore to Tel Aviv, for one month from today.
 3. blood
 4. שָׁמַיִם  (careful: מַיִם is "water," שֶׁמֶשׁ is "sun")
 5. גַּן  (or park)

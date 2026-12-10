@@ -1,4 +1,4 @@
-# Book 1, Chapter 39: What the Keepers Swear. Test
+# Book 1, Chapter 39: What the Keepers Promise. Test
 
 Name: ______________________
 
