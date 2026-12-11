@@ -16,8 +16,8 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 | 6 | ca-cast-book3-friends | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
 | 7 | ca-cast-book4-friends | Cast reference (not printed) | 3:2 | received 2026-12-09 (in art/pics) |
 | 8 | ca-b2-cover | Book 2 cover (front) | 2:3 | ordered |
-| 9 | ca-b3-cover | Book 3 cover (front) | 2:3 | ordered |
-| 10 | ca-b4-cover | Book 4 cover (front) | 2:3 | ordered |
+| 9 | ca-b3-cover | Book 3 cover (front) | 2:3 | received 2026-12-11 (in art/pics) |
+| 10 | ca-b4-cover | Book 4 cover (front) | 2:3 | received 2026-12-11 (in art/pics) |
 | 11 | ca-b5-cover | Book 5 cover (front) | 2:3 | ordered |
 
 ## Full prompts

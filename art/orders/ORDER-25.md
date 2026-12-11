@@ -11,7 +11,7 @@ Attach the approved reference pictures named in each prompt (art/pics). Every pi
 | 1 | ca-cast-book6-yona | Cast reference (not printed) | 3:2 | received 2026-12-10 (in art/pics) |
 | 2 | ca-cast-book6-gatekeeper | Cast reference (not printed) | 2:3 | received 2026-12-10 (in art/pics) |
 | 3 | ca-cast-book6-uri | Cast reference (not printed) | 3:2 | received 2026-12-10 (in art/pics) |
-| 4 | ca-cast-book6-uri-ages | Cast reference (not printed) | 3:2 | ordered |
+| 4 | ca-cast-book6-uri-ages | Cast reference (not printed) | 3:2 | received 2026-12-11 (in art/pics) |
 | 5 | ca-cast-book7-ezra | Cast reference (not printed) | 3:2 | received 2026-12-10 (in art/pics) |
 | 6 | ca-cast-book7-adel | Cast reference (not printed) | 3:2 | received 2026-12-10 (in art/pics) |
 | 7 | ca-cast-book7-1896 | Cast reference (not printed) | 3:2 | received 2026-12-10 (in art/pics) |
