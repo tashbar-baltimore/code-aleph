@@ -1,4 +1,4 @@
-# Order 20 · SENT 2026-12-03 by Builder-RZHT to the image account (Book 5). Waiting for pictures.
+# Order 20 · REPLACED by Order 31 (2026-12-13: Book 5 chapters were rewritten 12-09; the image account set this order aside).
 
 Book 5, Chapters 1-10. 20 pictures.
 

@@ -1,4 +1,4 @@
-# Order 22 · SENT 2026-12-03 by Builder-RZHT to the image account (Book 5). Waiting for pictures.
+# Order 22 · ON HOLD at the image account (2026-12-13): to be re-made from the rewritten Book 5 chapters in fresh orders of about 20.
 
 Book 5, Chapters 21-30. 39 pictures.
 
