@@ -1,0 +1,253 @@
+{
+ "number": "38",
+ "title": "Corrections for Books 2-4 (20 pictures: 18 changed prompts and 2 new)",
+ "note": "The Book 2-4 chapters were rewritten after Orders 08-19 were sent. These prompts replace the old ones for the same file names; 2 pictures are new.",
+ "pictures": [
+  {
+   "file": "ca-b2-ch19-3",
+   "line": "b2-ch19-3",
+   "where": "Ch 19, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Last page: old Zeidy at the candle-lit table, tired, looking down at his old hands; across from him Kivi, red scarf, leaning in with a serious face; Noam and Shimmy behind him, the laughing gone. Blank, for the designer: no writing anywhere.",
+   "note": "NEW (not in an earlier order)"
+  },
+  {
+   "file": "ca-b2-ch27-3",
+   "line": "b2-ch27-3",
+   "where": "Ch 27, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10, Shimmy is 9. Last page: the gray-mustached guard Avner shouting into his radio in the humming tunnel; water rising around the boys' ankles; behind them, far up the dark tunnel, a white rush of water coming. Blank, for the designer: no writing anywhere.",
+   "note": "NEW (not in an earlier order)"
+  },
+  {
+   "file": "ca-b2-ch20-1",
+   "line": "b2-ch20-1",
+   "where": "Ch 20 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9. A kitchen at dawn, one lamp; old Zeidy in a robe tapping a small key on the table edge; Kivi leaning in, holding his breath.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 9"
+  },
+  {
+   "file": "ca-b2-ch25-1",
+   "line": "b2-ch25-1",
+   "where": "Ch 25 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Mordechai"
+   ],
+   "desc": "May 1948, seen from a flat Old City roof: a thin boy in a cap lying flat behind a low wall, his father's arm over him, watching a huge white dome rising over the roofs sink into a great cloud of gray dust against a blue sky.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 10"
+  },
+  {
+   "file": "ca-b2-ch26-3",
+   "line": "b2-ch26-3",
+   "where": "Ch 26, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: an old black barred gate at the end of a low passage, a heavy lock hanging open, a long narrow shoe print in the mud, a shaking flashlight beam on it.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 10"
+  },
+  {
+   "file": "ca-b2-ch31-2",
+   "line": "b2-ch31-2",
+   "where": "Ch 31, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Yosef Chai",
+    "Young Mordechai"
+   ],
+   "desc": "In a line of men being led away, a father holds the face of Yosef Chai (black curls) in both hands; a soldier stands back; young Mordechai watches, clutching his cloth bag to his chest.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch33-3",
+   "line": "b2-ch33-3",
+   "where": "Ch 33, half page, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9. A young man in a baseball cap over his kippah, his white sneakers caked with gray mud, running up the steps into a dark alley, a long wet red scarf streaming from his hand; Kivi reaching after it.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch34-1",
+   "line": "b2-ch34-1",
+   "where": "Ch 34 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Dod Eitan",
+    "Yair",
+    "Benny the guide"
+   ],
+   "desc": "Book 2: Kivi is 9, Noam is 10. The Cardo at night, an old Roman street sunk below the modern street, a long row of tall stone columns, some broken; Benny in his cap running between them with the red scarf, Kivi and Yair racing down the stone stairs; at the side, Noam swinging over a low stone wall with Dod Eitan right behind him.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch36-1",
+   "line": "b2-ch36-1",
+   "where": "Ch 36 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Reb Shmuel",
+    "Young Mordechai"
+   ],
+   "desc": "A school classroom at night in 1948, moonlight through tall windows, men and boys from the Old City asleep on blankets on the floor; in the corner, a wounded old bookbinder with a bandaged leg on a mattress, handing his carved wooden cane with a lion-head handle to young Mordechai; by the door, in shadow, a man lying under a long coat with his hat over his face.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch37-3",
+   "line": "b2-ch37-3",
+   "where": "Ch 37, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9. A kitchen table at night, a family of men and boys around it planning, cups of tea untouched, old Zeidy in the middle with his cane, Kivi standing up at his place.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch38-2",
+   "line": "b2-ch38-2",
+   "where": "Ch 38, small",
+   "shape": "3:2",
+   "cast": [
+    "The Gray Coat"
+   ],
+   "desc": "A tall man in a long gray coat walking upright and unhurried across the flat roofs of the Old City at sunrise, past water tanks, his coat flapping.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b2-ch40-3",
+   "line": "b2-ch40-3",
+   "where": "Ch 40, half page, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "Book 2: Kivi is 9. Night on a flat Yerushalayim roof, old Zeidy with his cane and Kivi in a torn red scarf looking out at the dark Old City, one small lamp glowing in a far window.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 11"
+  },
+  {
+   "file": "ca-b3-ch4-2",
+   "line": "b3-ch4-2",
+   "where": "Ch 4, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up of a box of silver filigree, fine as lace, thousands of twisted silver wires making flowers and vines, a silver eagle with wide wings on the lid, light shining through it; inside, an old book with a cracked dark-brown leather cover.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 16"
+  },
+  {
+   "file": "ca-b3-ch9-1",
+   "line": "b3-ch9-1",
+   "where": "Ch 9 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Mori Zecharia",
+    "Young Saadia"
+   ],
+   "desc": "A small dark room in a Yemenite village, lit by one oil lamp on the floor; old Mori Zecharia (long gray beard, dark robe, head cloth) on a mat, carefully lifting the brown leather of a book's back cover with a small knife; fourteen-year-old Saadia and his father kneeling close, watching.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 16"
+  },
+  {
+   "file": "ca-b3-ch13-1",
+   "line": "b3-ch13-1",
+   "where": "Ch 13 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Mori Zecharia",
+    "Young Saadia"
+   ],
+   "desc": "A long line of Yemenite Jewish men and boys walking through a hot desert; old men riding donkeys, fathers carrying bundles, boys with white head cloths; in front, very old Mori Zecharia with his stick; fourteen-year-old Saadia near the back, holding his little brother Avraham's hand and looking back at a thin line of dust far behind.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 17"
+  },
+  {
+   "file": "ca-b3-ch14-3",
+   "line": "b3-ch14-3",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [
+    "Noam",
+    "Kivi",
+    "Shimmy",
+    "Mr. Thorne"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A tall man with silver hair and a short silver beard, in a light summer jacket, holding out a small round tin of peppermints in twisted wrappers to the boys; the white flowers already lie on the table behind him; Shimmy's hand pulling back from the tin; no ring is shown. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 17"
+  },
+  {
+   "file": "ca-b3-ch24-3",
+   "line": "b3-ch24-3",
+   "where": "Ch 24, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Dod Eitan",
+    "Yechiel"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A narrow rock path beside a roaring waterfall, wet with spray; an iron chain hand-line fixed along the rock, ending just before the falls; everyone in climbing helmets; the ranger in front, then Yechiel, Kivi (his foot slipping on wet rock, past the end of the chain), Noam right below him, Shimmy, and Dod Eitan last with a bandaged arm, his good hand on the chain. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 18"
+  },
+  {
+   "file": "ca-b3-ch31-3",
+   "line": "b3-ch31-3",
+   "where": "Ch 31, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Evening at a barbed-wire camp gate; a man in a clean white suit and white hat standing in a long shadow, one finger raised to his hat brim, a dark ring on his hand; a boy holding a wrapped bundle and pulling a small boy behind him.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 19"
+  },
+  {
+   "file": "ca-b3-ch39-1",
+   "line": "b3-ch39-1",
+   "where": "Ch 39 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Saba Saadia",
+    "Yechiel",
+    "Zeidy",
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "Book 3: Kivi is 10, Noam is 11, Shimmy is 10. A small lamp-lit room; a very old Yemenite man sitting up in bed, holding out an old leather-bound book in both hands to a boy of about ten; the boy's father, Zeidy, and three other boys (one on crutches by the door) crowded into the little room around the bed, watching. It is spring (Pesach) in Israel: light clothes, a light jacket at night or in the mountains.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 19"
+  },
+  {
+   "file": "ca-b4-ch2-1",
+   "line": "b4-ch2-1",
+   "where": "Ch 2 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy",
+    "Saba Benny"
+   ],
+   "desc": "Book 4: Kivi is 11, Noam is 12. Night, after the storm: Kivi kneeling in the small fishing boat with a big flashlight, Noam beside him, a net falling open to show a small packet of folded yellow pages; Zeidy with his cane on the pier behind them, and a gray-bearded fisherman running up the pier. It is summer in Israel: light summer clothes (white shirts, no coats or scarves) unless the picture says otherwise.",
+   "note": "CORRECTED: replaces the prompt for this file in Order 12"
+  }
+ ]
+}
