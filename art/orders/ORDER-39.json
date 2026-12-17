@@ -1,0 +1,302 @@
+{
+ "number": "39",
+ "title": "Book 1: 24 more pictures, one per chapter with the longest run of picture-less pages (HoS 2026-12-10 audit)",
+ "note": "Made with tools/layout/pictures_to_order.py from each Book 1 chapter's own \"## Pictures\" section (the newest lines; PICTURES.md is older), then cleaned by hand. Each id is ca-b1-chC-K, K = the line's number in that chapter's list.",
+ "pictures": [
+  {
+   "file": "ca-b1-ch1-3",
+   "line": "b1-ch1-3",
+   "where": "Ch 1, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "The Gray Coat"
+   ],
+   "desc": "The pitch-dark shul, lit only by faint snow-light from the window; Kivi (small navy kippah, red scarf) crouches under the table and stretches his fingers up the cold wall toward a small red alarm button, while across the room the tall man in the long gray coat stands frozen, listening, his flashlight off; in the far doorway of the back room, the dim shape of Zeidy with his carved cane is coming."
+  },
+  {
+   "file": "ca-b1-ch3-3",
+   "line": "b1-ch3-3",
+   "where": "Ch 3, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Dusk, an hour before Shabbos; Kivi (small navy kippah) peeks between the curtains of Zeidy's front window at a long gray car parked across the snowy street, snow piled on its roof, its wipers stopped, as a police car rolls slowly past it."
+  },
+  {
+   "file": "ca-b1-ch4-4",
+   "line": "b1-ch4-4",
+   "where": "Ch 4, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy"
+   ],
+   "desc": "The smooth white back yard at dawn, the line of huge boot prints stopping under the window with none going away; Zeidy (Shabbos hat, long dark coat, carved cane) pulls Kivi (red scarf) and Noam (green jacket) tight against his coat, all three staring at the house's back door, standing open onto the dark."
+  },
+  {
+   "file": "ca-b1-ch8-4",
+   "line": "b1-ch8-4",
+   "where": "Ch 8, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy"
+   ],
+   "desc": "The warm, lit shul just after Shabbos, a braided havdalah candle hissing out in a silver cup; the door opens on the snowy night and Zeidy (black hat, long dark coat, carved cane) steps in stamping snow off his boots, as Kivi (red scarf) crashes into him in a hug so hard the cane nearly flies."
+  },
+  {
+   "file": "ca-b1-ch9-4",
+   "line": "b1-ch9-4",
+   "where": "Ch 9, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Rebbe"
+   ],
+   "desc": "The cold, low stone basement of the old shul; past the brick matzah oven with its black mouth, Kivi (red scarf) stares at a short wooden door in the darkest corner, lower than his head, with an old iron latch; Noam (green jacket) and Shimmy (round glasses, gray hoodie) beside him, the class and Rebbe farther back."
+  },
+  {
+   "file": "ca-b1-ch10-3",
+   "line": "b1-ch10-3",
+   "where": "Ch 10, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "A narrow old wooden staircase in a dim stone basement; Kivi (red scarf), Noam (green jacket) and Shimmy (round glasses, gray hoodie) kneel side by side with their fingers under the front edge of one worn step, pulling together as it creaks up just a crack."
+  },
+  {
+   "file": "ca-b1-ch13-4",
+   "line": "b1-ch13-4",
+   "where": "Ch 13, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Night; the house's front door is thrown open and cold air rushes in; Shimmy (round glasses, gray hoodie) runs down the snowy front walk shouting into the empty dark street, Zeidy (black hat, long dark coat, carved cane) on the step behind him, Kivi and Noam in the lit doorway, a car waiting at the curb with its headlights on."
+  },
+  {
+   "file": "ca-b1-ch14-4",
+   "line": "b1-ch14-4",
+   "where": "Ch 14, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy"
+   ],
+   "desc": "Sunset on a snowy old pier; Kivi (red scarf), Noam (green jacket) and Shimmy (round glasses, gray hoodie) stop short and stare, Shimmy's eyes huge, at an old three-masted wooden ship locked in lumpy gray harbor ice right beside them, icicles hanging from its ropes; Zeidy leans on his carved cane beside them, a folding chair under his arm."
+  },
+  {
+   "file": "ca-b1-ch15-4",
+   "line": "b1-ch15-4",
+   "where": "Ch 15, small",
+   "shape": "1:1",
+   "cast": [
+    "Noam",
+    "The Gray Coat"
+   ],
+   "desc": "Close-up at dusk under an old pier, above black water: two hands gripping the same short metal pipe sealed with old yellow wax, one Noam's small hand, red with cold, in a green jacket sleeve, the other a big bare man's hand with a jagged white scar across the back."
+  },
+  {
+   "file": "ca-b1-ch18-4",
+   "line": "b1-ch18-4",
+   "where": "Ch 18, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Gray dawn in Zeidy's quiet front hall; Kivi in his socks, a small worn black Tehillim in his hand, stares at an empty coat hook by the door and the empty corner where Zeidy's carved cane always stands."
+  },
+  {
+   "file": "ca-b1-ch19-4",
+   "line": "b1-ch19-4",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam"
+   ],
+   "desc": "In the back room, Noam (green jacket) sits on the cot and presses two fingers together, grinning through his worry, while Kivi (red scarf) leans close over Zeidy's handwritten note on the blanket, the little black Tehillim beside it (the note left blank for the designer)."
+  },
+  {
+   "file": "ca-b1-ch21-3",
+   "line": "b1-ch21-3",
+   "where": "Ch 21, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "Under the big dining room table at night, inside the hanging white tablecloth, Kivi (red scarf), Noam (green jacket) and Shimmy (round glasses) freeze and hold their breath as a passing car's headlights slide across the cloth and stop, glowing on it like a searchlight; a notebook and Zeidy's carved lion-head cane lie on the floor between them."
+  },
+  {
+   "file": "ca-b1-ch24-4",
+   "line": "b1-ch24-4",
+   "where": "Ch 24, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "A low old brick passage lit by a flashlight; Kivi (red scarf) crouches by a flat floor stone tipped up like a seesaw, a rusty chain running from it up into the wall, while behind him Noam (green jacket) and Shimmy (round glasses, gray hoodie) grip the bars of a heavy iron gate that has swung shut."
+  },
+  {
+   "file": "ca-b1-ch25-4",
+   "line": "b1-ch25-4",
+   "where": "Ch 25, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy"
+   ],
+   "desc": "A long, low tunnel of old bricks lit by one flashlight; rain pours down in silver streams through small square iron grates in the roof; Noam (green jacket) holds his hand under one stream, Kivi (red scarf) beside him holding Zeidy's carved cane, Shimmy (round glasses) with the flashlight, the rushing water only at their ankles."
+  },
+  {
+   "file": "ca-b1-ch27-4",
+   "line": "b1-ch27-4",
+   "where": "Ch 27, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Abba"
+   ],
+   "desc": "Night and falling snow over the city; a tall, thin old stone clock tower with a flat top rises out of the snow, its four round clock faces all dark and blank; at its foot Abba (short brown beard, glasses, navy parka) leads Kivi (red scarf, holding Zeidy's carved cane), Noam (green jacket) and Shimmy (round glasses) toward the door."
+  },
+  {
+   "file": "ca-b1-ch28-4",
+   "line": "b1-ch28-4",
+   "where": "Ch 28, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Abba",
+    "The Gray Coat"
+   ],
+   "desc": "At the top of the clock tower among giant turning iron gears and hanging chains, moonlight through the huge glass clock face (left blank); Abba (short brown beard, glasses, navy parka) steps in front of Kivi, Noam and Shimmy with one arm out, facing tall Grell in his long gray coat and low hat, whose scarred hand has slid inside his coat."
+  },
+  {
+   "file": "ca-b1-ch29-4",
+   "line": "b1-ch29-4",
+   "where": "Ch 29, half page",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Noam",
+    "Kivi",
+    "Abba"
+   ],
+   "desc": "Night on a cold, clear harbor dock beside a long dark brick warehouse; blue police lights flash on the snow as a police officer (blank badge) cuts the padlock on its side door with huge cutters, a second officer holding a bright flashlight; from a car parked close by, Abba (short brown beard, glasses) and the three boys watch through the windshield."
+  },
+  {
+   "file": "ca-b1-ch32-4",
+   "line": "b1-ch32-4",
+   "where": "Ch 32, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "From inside Zeidy's dark house in a howling blizzard at night, Kivi's face pressed to the cold window as a huge branch tears off the tree outside and slams into the deep snow, parked cars half swallowed in white, the streetlights gone black."
+  },
+  {
+   "file": "ca-b1-ch33-4",
+   "line": "b1-ch33-4",
+   "where": "Ch 33, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Abba"
+   ],
+   "desc": "A blizzard at night, the snow waist-deep and glowing white; Abba (short brown beard, glasses, navy parka) stamps a path ahead; behind him Zeidy (black hat, long dark coat, carved cane) leans on Kivi's shoulder, with Noam, Shimmy and Shimmy's father (a bearded man in a black hat and heavy coat) following; ahead, a dark brick shul rises out of the storm."
+  },
+  {
+   "file": "ca-b1-ch34-4",
+   "line": "b1-ch34-4",
+   "where": "Ch 34, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Abba"
+   ],
+   "desc": "The dark shul, lit only by a faint white snow-glow from the windows; Kivi (red scarf) holds the sleeve of Abba (short brown beard, glasses, navy parka) and whispers his plan, Noam, Shimmy, Zeidy (black hat, carved cane) and Shimmy's father (a bearded man in a black hat) huddled close; across the room the back door stands half open, snow blowing in."
+  },
+  {
+   "file": "ca-b1-ch35-4",
+   "line": "b1-ch35-4",
+   "where": "Ch 35, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Abba",
+    "The Gray Coat"
+   ],
+   "desc": "In the dark shul, tall thin Grell, coatless in a dark sweater and socks, leans down close to Kivi with a lowered flashlight in his scarred hand; Kivi (red scarf) looks straight back at him, Abba (short brown beard, glasses) with an arm around him; across the shul, four flashlights still blaze at an empty back door."
+  },
+  {
+   "file": "ca-b1-ch36-4",
+   "line": "b1-ch36-4",
+   "where": "Ch 36, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Zeidy",
+    "Abba",
+    "The Gray Coat"
+   ],
+   "desc": "Red and blue police lights sweep across the snowy shul windows as tall Grell, in a dark sweater and socks, snatches his long gray coat off a hook, scoops up his boots and dashes out the back door into the storm, the coat flapping like a wing; Zeidy (long dark coat) sinks onto a bench gripping his carved cane, Abba and Kivi beside him."
+  },
+  {
+   "file": "ca-b1-ch38-4",
+   "line": "b1-ch38-4",
+   "where": "Ch 38, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "The Gray Coat"
+   ],
+   "desc": "In the dark shul, Shimmy (round glasses, gray hoodie) swings a big flashlight beam straight into tall Grell's eyes, Grell in his long gray coat throwing up his arm, while Kivi (red scarf) and Noam (green jacket) duck under it toward the back door; Zeidy by the wall."
+  },
+  {
+   "file": "ca-b1-ch39-4",
+   "line": "b1-ch39-4",
+   "where": "Ch 39, half page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Abba"
+   ],
+   "desc": "Zeidy's dim study by the green lamp; Zeidy reaches into the back of his old closet and presses one board with his thumb, and the whole back of the closet swings open like a little door onto a tiny hidden space; Kivi, Noam and Shimmy, sitting on the floor, gasp, Abba (short brown beard, glasses) by the door."
+  }
+ ]
+}
