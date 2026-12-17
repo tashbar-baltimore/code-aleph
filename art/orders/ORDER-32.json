@@ -1,0 +1,204 @@
+{
+ "number": "32",
+ "title": "Book 5, Chapters 11-17",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-5/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b5-ch11-1",
+   "line": "b5-ch11-1",
+   "where": "Ch 11 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A warm kitchen at night in a Yerushalayim apartment; a phone lies on the table on speaker; Zeidy, white beard, sits with his hands folded on a closed Tehillim, eyes clear and calm; Noam stands with fists clenched; Shimmy sits very straight on the couch; Kivi holds a small green book with a hole in its cover against his chest; Dod Eitan, army-green jacket, leans over the phone. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch11-2",
+   "line": "b5-ch11-2",
+   "where": "Ch 11, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 5: Kivi is 12. Kivi alone on a long balcony at night, looking across a dark valley at the glowing gold walls of the Old City and one tall square stone tower. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch12-1",
+   "line": "b5-ch12-1",
+   "where": "Ch 12 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "The Gray Coat",
+    "Dod Eitan",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12. Night at the Tower of David, its ancient square stone tower lit with a huge moving light-picture of golden wheat; a quiet crowd stands watching; under the great arch of the Jaffa Gate, a tall man in a long gray coat takes a small green book from Kivi's two hands; beside him, Tzuriel, red-haired and pale, walks past Kivi, their sleeves touching; Dod Eitan stands one step behind Kivi. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch12-2",
+   "line": "b5-ch12-2",
+   "where": "Ch 12, small",
+   "shape": "3:2",
+   "cast": [
+    "Noam",
+    "Shimmy",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Noam is 13, Shimmy is 12. A kitchen table late at night; Tzuriel in an oversized shirt eats soup; Zeidy's hand rests on his back; Noam sits close beside him; Shimmy is asleep on a couch with a phone on his chest. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch13-1",
+   "line": "b5-ch13-1",
+   "where": "Ch 13 opener, full page",
+   "shape": "2:3",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. Night inside the courtyard of the Tower of David: an old guard with a white beard and a ring of keys holds a flashlight; its beam falls on the bottom row of huge ancient stones, each with a smooth flat band around its edges; Kivi, Noam and Shimmy walk along the row, Noam's hand flat on a stone; Dod Eitan stands close behind them. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch13-2",
+   "line": "b5-ch13-2",
+   "where": "Ch 13, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 5: Kivi is 12. Kivi's open palm holding a dull oval metal soldier's tag on a broken chain, a little sand on it. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch14-1",
+   "line": "b5-ch14-1",
+   "where": "Ch 14 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A long hospital hallway late at night; old Zeidy on a bench by a dark window, his carved lion-head cane across his knees, telling a story; Kivi beside him, Noam sitting on the floor against the wall, Shimmy leaning in; Dod Eitan by two closed doors where a policeman stands; in the window, far off, the golden lit wall of the Old City. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch14-2",
+   "line": "b5-ch14-2",
+   "where": "Ch 14, half page",
+   "shape": "3:2",
+   "cast": [
+    "Young Mordechai",
+    "Reb Shmuel"
+   ],
+   "desc": "Flashback, small: night in 1948; a long line of tired old men and children walking out through a stone city gate; an eleven-year-old boy in a too-big cap carries a small cloth bag on his back; beside him an old man with a gray beard on two wooden crutches, and a smaller boy holding the old man's sleeve."
+  },
+  {
+   "file": "ca-b5-ch14-3",
+   "line": "b5-ch14-3",
+   "where": "Ch 14, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An empty hospital bed with the blanket folded back; in the hollow of the pillow, one small round white candy in clear paper."
+  },
+  {
+   "file": "ca-b5-ch15-1",
+   "line": "b5-ch15-1",
+   "where": "Ch 15 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "June 1967, a very narrow alley between old houses ending at the huge golden stones of the Kosel, close enough to touch, small green plants in the cracks; dusty young soldiers stand and sit along the wall, some with foreheads on the stones, some davening; in front, a young soldier, Binyamin, sits on the ground with his torn shirt collar in his hands."
+  },
+  {
+   "file": "ca-b5-ch15-2",
+   "line": "b5-ch15-2",
+   "where": "Ch 15, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "Two dusty soldiers sitting side by side on old stones; the one with a kind, tired face places a small knot of white cloth into the other's open palm."
+  },
+  {
+   "file": "ca-b5-ch15-3",
+   "line": "b5-ch15-3",
+   "where": "Ch 15, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: narrow stone steps in an empty alley; a smiling man in a tan jacket with many pockets, a camera around his neck and a ring of keys on his belt, steps out of a doorway."
+  },
+  {
+   "file": "ca-b5-ch16-1",
+   "line": "b5-ch16-1",
+   "where": "Ch 16 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Tzuriel",
+    "Binyamin"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A small, dim hospital room at night, one lamp; an old man with a white face lies in bed, eyes open; Kivi holds up an open notebook with three rows of small blank shapes inside its cover (the designer sets the Alef-Beis there), pointing with one finger; Tzuriel, red-haired, in pajamas under a coat, holds the old man's left hand; Zeidy stands at the foot of the bed with his cane; Shimmy writes on a scrap of paper; Noam leans in; a doctor's white sleeve and clipboard at the edge of the picture. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch16-2",
+   "line": "b5-ch16-2",
+   "where": "Ch 16, small",
+   "shape": "1:1",
+   "cast": [
+    "Binyamin"
+   ],
+   "desc": "Close-up of an old man's right hand on a white blanket, slowly opening, empty, with deep lines across the palm. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch16-3",
+   "line": "b5-ch16-3",
+   "where": "Ch 16, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: a man in a white coat and a face mask, holding a clipboard, in a doorway."
+  },
+  {
+   "file": "ca-b5-ch17-1",
+   "line": "b5-ch17-1",
+   "where": "Ch 17 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Zeidy",
+    "The Gray Coat",
+    "Tzuriel",
+    "Binyamin"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13. A small hospital room at night with a red light flashing over the door; Noam, with his whole hand on a red button on the wall above the bed; old Zeidy on his feet beside his chair, calling out toward the door; Kivi pointing at a man in a white doctor's coat and face mask who stands with his back to the door; on the clipboard, the man's thin pale hand with a jagged white scar across its back; the old man in bed stares at the hand, wide-eyed; Tzuriel holds his grandfather's hand. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch17-2",
+   "line": "b5-ch17-2",
+   "where": "Ch 17, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "A long empty hospital hallway; on the floor by a stairwell door lies a neatly folded white coat with a hospital card on top."
+  },
+  {
+   "file": "ca-b5-ch17-3",
+   "line": "b5-ch17-3",
+   "where": "Ch 17, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: an old black-and-white photo seen from above: a small stone courtyard with a round stone well, steps with one broken step, and a twisted tree in the corner; one long straight dark line runs across the stone floor."
+  }
+ ]
+}

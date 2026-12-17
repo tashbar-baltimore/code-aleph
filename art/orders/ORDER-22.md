@@ -1,4 +1,4 @@
-# Order 22 · ON HOLD at the image account (2026-12-13): to be re-made from the rewritten Book 5 chapters in fresh orders of about 20.
+# Order 22 · REPLACED by Orders 33-35 (2026-12-17: made fresh from the rewritten Book 5 chapters; the image account set this order aside).
 
 Book 5, Chapters 21-30. 39 pictures.
 

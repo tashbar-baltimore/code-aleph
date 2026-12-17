@@ -1,0 +1,198 @@
+{
+ "number": "33",
+ "title": "Book 5, Chapters 18-23",
+ "note": "Made with tools/layout/pictures_to_order.py from books/book-5/PICTURES.md (the written chapters).",
+ "pictures": [
+  {
+   "file": "ca-b5-ch18-1",
+   "line": "b5-ch18-1",
+   "where": "Ch 18 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A small neat bedroom in an old stone apartment; a deep dark wooden picture frame lies face down on a bed, its back board lifted off; a gray-mustached man in ordinary clothes and thin gloves watches; Kivi lifts out a folded yellow paper by one corner; Tzuriel, Noam and Shimmy lean in; on the wall above the bed, a pale square where the picture hung. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch18-2",
+   "line": "b5-ch18-2",
+   "where": "Ch 18, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up: an old hand-drawn pencil map of narrow streets and ruined courtyards; under a round wooden-handled magnifying glass, one street turns out to be a row of tiny letters (drawn as tiny marks, no readable text); one small X on the map, seen through the glass, is a single tiny letter-shape (blank, for the designer)."
+  },
+  {
+   "file": "ca-b5-ch18-3",
+   "line": "b5-ch18-3",
+   "where": "Ch 18, small",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "An old black-and-white photo of a young man's right hand spread flat on huge rough stones with small plants in the cracks."
+  },
+  {
+   "file": "ca-b5-ch19-1",
+   "line": "b5-ch19-1",
+   "where": "Ch 19 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Shimmy",
+    "Zeidy",
+    "Tzuriel"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13, Shimmy is 12. A warm kitchen in the afternoon; an old hand-drawn map spread on the table under a lamp; Zeidy with a round wooden magnifying glass; Kivi and Noam standing and facing each other across the table, angry; Shimmy between them holding a phone; Tzuriel, red-haired, sitting on the windowsill with his knees up, speaking. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch19-2",
+   "line": "b5-ch19-2",
+   "where": "Ch 19, small",
+   "shape": "3:2",
+   "cast": [
+    "Shimmy",
+    "Nissim"
+   ],
+   "desc": "Book 5: Shimmy is 12. A street corner in Yerushalayim; a very old small man with a white mustache, white apron and cap taps a big round copper falafel pot with a spoon; Shimmy walks away eating a falafel in a pita. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch19-3",
+   "line": "b5-ch19-3",
+   "where": "Ch 19, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Nissim"
+   ],
+   "desc": "Last page: seen from a high window, the old falafel man bends over a small old phone, his hand over his mouth. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch20-1",
+   "line": "b5-ch20-1",
+   "where": "Ch 20 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "June 1967, the ruined Jewish Quarter in golden afternoon light; piles of white stones with grass and thorns, stairs that end in the air, doorways open on nothing; a young dusty soldier, Binyamin, walks alone through it, his rifle on his shoulder."
+  },
+  {
+   "file": "ca-b5-ch20-2",
+   "line": "b5-ch20-2",
+   "where": "Ch 20, small",
+   "shape": "3:2",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "A small stone courtyard with a round stone well, steps with one broken step, and a twisted old tree like a man bowing; the young soldier sits on the edge of the well with a small gray cloth bundle in his lap; on the roof above, half hidden, a man in a yellow sun hat points a camera down."
+  },
+  {
+   "file": "ca-b5-ch20-3",
+   "line": "b5-ch20-3",
+   "where": "Ch 20, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Young Binyamin"
+   ],
+   "desc": "Last page: a young soldier's right hand opening in the evening light; in the palm, a small old silver key, its head turned away."
+  },
+  {
+   "file": "ca-b5-ch21-1",
+   "line": "b5-ch21-1",
+   "where": "Ch 21 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Nissim"
+   ],
+   "desc": "A small sunny stone square in the Old City; old men with canes and black hats on benches in the shade, two playing a game with black and white stones; little boys in kippahs and tzitzis running and riding a scooter around young trees; in one corner an old twisted tree that leans like a man bowing, and beside it a round stone well top under a metal grate; an old man in a white apron fills paper plates from a big round copper pot. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch21-2",
+   "line": "b5-ch21-2",
+   "where": "Ch 21, small",
+   "shape": "3:2",
+   "cast": [
+    "Tzuriel"
+   ],
+   "desc": "A long low block of old gray stone against a wall, cracked at one end, with two smooth shallow hollows worn side by side in its top; a red-haired boy lays his hand gently in one hollow. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch21-3",
+   "line": "b5-ch21-3",
+   "where": "Ch 21, small, last page",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 5: Kivi is 12. Last page: a small square iron plate lifted at the edge of the ground beside the stone; below it a broken stone step and black darkness; Kivi lies flat, shouting down into it. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch22-1",
+   "line": "b5-ch22-1",
+   "where": "Ch 22 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Noam",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12, Noam is 13. Inside a great round underground cistern cut in rock, its walls curving up like a dome, covered in old gray-white plaster; dark still water to a man's waist; Dod Eitan in the water, tying a rope around Noam, who sits pale and wet on a stone ledge holding his leg; Kivi holds up a small light; above them, far up, a small round hole of daylight with a rope hanging down. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch22-2",
+   "line": "b5-ch22-2",
+   "where": "Ch 22, small",
+   "shape": "1:1",
+   "cast": [],
+   "desc": "Close-up: a line of square Hebrew letters carved deep into old plaster above the ledge (blank, for the designer), with a shorter blank line under them (letters and a year, for the designer); below them, long fresh pale scratches in the plaster."
+  },
+  {
+   "file": "ca-b5-ch22-3",
+   "line": "b5-ch22-3",
+   "where": "Ch 22, small, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Last page: from below, the small round hole of daylight high above, with the dark shape of a head and shoulders leaning over it."
+  },
+  {
+   "file": "ca-b5-ch23-1",
+   "line": "b5-ch23-1",
+   "where": "Ch 23 opener, two-page spread (keep faces away from the center)",
+   "shape": "16:9",
+   "cast": [
+    "Kivi",
+    "Dod Eitan"
+   ],
+   "desc": "Book 5: Kivi is 12. A little stone square in the Old City at golden evening; a big round iron plate lies slid to one side next to a dark round hole; Dod Eitan, wet to his chest, a dark jacket over his shoulders, holds Kivi close; policemen in uniform and two ambulance men in orange; old men in caps stand on benches to see; a man with a big spoon in an apron; in the back, an ambulance with its doors open and a boy sitting inside with his foot up. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch23-2",
+   "line": "b5-ch23-2",
+   "where": "Ch 23, half page",
+   "shape": "3:2",
+   "cast": [
+    "Tzuriel"
+   ],
+   "desc": "A red-haired boy of about twelve (Tzuriel) stands beside a long gray old stone with two smooth hollows worn in its top and a crack at one end, his hand on it, while three other boys listen. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch23-3",
+   "line": "b5-ch23-3",
+   "where": "Ch 23, small",
+   "shape": "3:2",
+   "cast": [
+    "Kivi"
+   ],
+   "desc": "Book 5: Kivi is 12. Kivi in a white Shabbos shirt at an apartment window at dusk, looking out over the stone rooftops of Yerushalayim, as the last light fades and the street below is empty. It is late spring in Yerushalayim (Iyar and Sivan): light clothes, a light jacket at night."
+  },
+  {
+   "file": "ca-b5-ch23-4",
+   "line": "b5-ch23-4",
+   "where": "Ch 23, half page, last page",
+   "shape": "3:2",
+   "cast": [],
+   "desc": "Night, yellow street lamps; a pale clean square patch on the stone ground where something heavy stood; across the dust, two fresh tire tracks; boys' shadows at the edge."
+  }
+ ]
+}
